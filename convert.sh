@@ -2,7 +2,8 @@
 # Converts the downloaded shapefiles of the spatial units to GeoJSON and CSV.
 #
 # Usage: convert.sh TMP_FOLDER DATA_FOLDER geojson|split
-#   geojson  the units that cover the country once: municipalities, settlements, streets...
+#   geojson  the units that cover the country once: municipalities, settlements, streets...,
+#            and the national border
 #   split    the units the source used to publish mixed in one layer (ODO, VDV, VLV)
 set -euo pipefail
 
@@ -15,7 +16,8 @@ WHAT="${3}"
 #                the source's reference system) in place of the unit's own geometry, and the CSV
 #                gets it as its first two columns, X and Y (longitude, latitude; as in HS.csv).
 #                A unit without the coordinates is kept, without a geometry
-#   SOURCE       the zip ${TMP}RPE_*/RPE_SLO_<SOURCE>_<date>.zip, read in place
+#   SOURCE       the zip ${TMP}RPE_*/RPE_SLO_<SOURCE>_<date>.zip, read in place; or the path
+#                below TMP_FOLDER of a shapefile that does not come in such a zip
 #   OUTPUT       path below DATA_FOLDER without extension; its last part names the GeoJSON layer
 #   DESCRIPTION  description of the GeoJSON collection
 #   SHORT=FULL   fields to rename: a shapefile cuts field names to 10 characters. The full names
@@ -24,9 +26,10 @@ WHAT="${3}"
 #                as in the source of the addresses (HS.csv)
 #
 # Every field but FEATUREID (the ID again, with a prefix) is kept, in the source's order. The
-# first of them is the unit's unique ID: the output is sorted by it, because the source's order
-# of rows changes between publications. A zip may hold more than one layer (the streets without
-# geometry are a layer of their own): all of them go to the same output.
+# output is sorted by them, the first one first, because the source's order of rows changes
+# between publications: the first field of a spatial unit is its unique ID. A zip may hold more
+# than one layer (the streets without geometry are a layer of their own): all of them go to the
+# same output.
 function convert() {
 	local pointX="" pointY=""
 	if [ "$1" = "--point" ]; then
@@ -38,11 +41,16 @@ function convert() {
 	shift 3
 
 	local zips=("${TMP}"RPE_*/RPE_SLO_"${source}"_????????.zip)
-	if [ "${#zips[@]}" -ne 1 ] || [ ! -f "${zips[0]}" ]; then
-		echo "${source}: expected exactly one zip in ${TMP}, got: ${zips[*]}" >&2
+	local dataset
+	if [ -f "${TMP}${source}" ]; then
+		zips=("${TMP}${source}")
+		dataset="${zips[0]}"
+	elif [ "${#zips[@]}" -eq 1 ] && [ -f "${zips[0]}" ]; then
+		dataset="/vsizip/${zips[0]}"
+	else
+		echo "${source}: expected exactly one zip, or that file, in ${TMP}; got: ${zips[*]}" >&2
 		exit 1
 	fi
-	local dataset="/vsizip/${zips[0]}"
 
 	local info
 	info=$(ogrinfo -json -so "${dataset}")
@@ -51,7 +59,7 @@ function convert() {
 		exit 1
 	fi
 
-	local fields="" key="" renamed=0
+	local fields="" order="" renamed=0
 	local name type full rename
 	while read -r name type; do
 		[ "${name}" = "FEATUREID" ] && continue
@@ -62,7 +70,7 @@ function convert() {
 				renamed=$((renamed + 1))
 			fi
 		done
-		[ -z "${key}" ] && key="${full}"
+		order+=", \"${full}\""
 		if [ "${type}" = "Date" ]; then
 			# as text both formats get the same ISO date; CSV would write 2026/12/31 otherwise
 			fields+=", CAST(\"${name}\" AS TEXT) AS \"${full}\""
@@ -71,6 +79,7 @@ function convert() {
 		fi
 	done < <(jq -r '.layers[0].fields[] | "\(.name) \(.type)"' <<<"${info}")
 	fields="${fields#, }"
+	order="${order#, }"
 	if [ "${renamed}" -ne "$#" ]; then
 		echo "${source}: not all of the fields to rename ($*) are in ${zips[0]}" >&2
 		exit 1
@@ -101,8 +110,8 @@ function convert() {
 		sqlGeometry+="${sqlGeometry:+ UNION ALL }SELECT ${geometry}, ${fields} FROM \"${layer}\""
 		sqlPlain+="${sqlPlain:+ UNION ALL }SELECT ${fields} FROM \"${layer}\""
 	done < <(jq -r '.layers[].name' <<<"${info}")
-	sqlGeometry+=" ORDER BY \"${key}\""
-	sqlPlain+=" ORDER BY \"${key}\""
+	sqlGeometry+=" ORDER BY ${order}"
+	sqlPlain+=" ORDER BY ${order}"
 
 	local target="${DATA}${output}"
 	echo "${description}: ${source} -> ${target}.geojson, .csv"
@@ -146,6 +155,10 @@ geojson)
 		EID_SOLSKI=EID_SOLSKI_OKOLIS SESTAVLJEN=SESTAVLJENA_SIFRA
 	convert ULICE_ulice UL "Ulice" \
 		NAZIV_KRAT=NAZIV_KRATKO EID_NASELJ=EID_NASELJE SESTAVLJEN=SESTAVLJENA_SIFRA
+
+	# "Evidenca državne meje", not a part of the register of spatial units: a line for each stretch
+	# of the border, with the neighbouring country (SOSED) and its length in metres (L[m])
+	convert DRZAVNA_MEJA/EDM-mejna_crta.shp DRZAVNA_MEJA "Državna meja"
 	;;
 split)
 	convert PROSTORSKE_ENOTE_cetrtne_skupnosti ODO/ODO_CM "Četrtne skupnosti" \

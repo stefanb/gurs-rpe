@@ -84,13 +84,14 @@ function jgpCurl() {
 	fi
 }
 
-# pass numeric file ids and name as parameter
-function downloadFile() {
+# The service's API, below a group of its data: the answer names the URL to download from.
+# Pass the group's numeric id, the path below the group and the name to save as.
+function downloadFromGroup() {
 	mkdir -p "${DownloadDest}"
 	echo "Downloading ${DownloadDest}$3..."
 	local response urlWithToken
 	response=$(jgpCurl \
-		"${ServiceOrigin}/jgp-service-api/display-views/groups/$1/composite-products/$2/file?filterParam=DRZAVA&filterValue=1" \
+		"${ServiceOrigin}/jgp-service-api/display-views/groups/$1/$2" \
 		--compressed \
 		--fail \
 		--progress-bar) || {
@@ -112,10 +113,22 @@ function downloadFile() {
 		--progress-bar || (echo "Failed to download $3" && exit 1)
 }
 
+# a product the service puts together for the whole country:
+# pass numeric group and product ids and name as parameter
+function downloadFile() {
+	downloadFromGroup "$1" "composite-products/$2/file?filterParam=DRZAVA&filterValue=1" "$3"
+}
+
+# a file the service offers as it is: pass numeric group and file ids and name as parameter
+function downloadStaticFile() {
+	downloadFromGroup "$1" "files/$2" "$3"
+}
+
 # The documents GURS publishes next to the data. They are kept in git, so that a change of
 # any of them shows up in the update just like a change of the data.
 #   RPE/Struktura_RPE.xlsx        the fields of every layer: convert.sh takes the full names from it
 #   KN/Struktura_naslovi_HS.xlsx  the fields of the addresses, which HS.csv is cut from
+#   DRZ_MEJA/Drzavna_meja_obrazlozitev_zarisa_meje.docx  how the national border was drawn
 #   Preberi_me.docx               the general terms of use
 DocsOrigin="https://www.e-prostor.gov.si/fileadmin/struktura"
 
@@ -146,22 +159,26 @@ function extractDownloaded() {
 	mkdir -p "${TempDest}"
 
 	#----- extract: -------
-	for file in "${DownloadDest}"RPE_*.ZIP; do
+	for file in "${Downloads[@]}"; do
 		extdir=$(basename "$file" .ZIP)
 		echo "$extdir"
-		unzip -o -d "${TempDest}$extdir" "$file"
+		unzip -o -d "${TempDest}$extdir" "${DownloadDest}$file"
 	done
 	# for file in "${TempDest}"RPE_*/*.zip; do unzip -o -d "${TempDest}" "$file"; done
 
 	# $STATCMD -c '%y' ${TempDest}RPE_HS/KN_SLO_NASLOVI_HS_naslovi_hs_????????.csv | cut -d' ' -f1 >"${TempDest}timestamp.txt"
 }
 
-countTooOld=3
+# what is downloaded from the service, by the names it is kept under
+Downloads=(RPE_PE.ZIP RPE_UL.ZIP RPE_HS.ZIP DRZAVNA_MEJA.ZIP)
 
-if [ -f "${DownloadDest}RPE_PE.ZIP" ] && [ -f "${DownloadDest}RPE_UL.ZIP" ] && [ -f "${DownloadDest}RPE_HS.ZIP" ]; then
-	#check age of existing files
-	countTooOld=$(find "${DownloadDest}RPE_PE.ZIP" "${DownloadDest}RPE_UL.ZIP" "${DownloadDest}RPE_HS.ZIP" -mmin +${maxAge} | wc -l)
-fi
+# missing or older than max age
+countTooOld=0
+for file in "${Downloads[@]}"; do
+	if [ ! -f "${DownloadDest}${file}" ] || [ -n "$(find "${DownloadDest}${file}" -mmin +${maxAge})" ]; then
+		countTooOld=$((countTooOld + 1))
+	fi
+done
 
 # exit if all are newer than max age
 if [ "$countTooOld" -gt "0" ]; then
@@ -170,6 +187,8 @@ if [ "$countTooOld" -gt "0" ]; then
 	downloadFile 119 12 RPE_PE.ZIP
 	downloadFile 119 181 RPE_UL.ZIP
 	downloadFile 121 141 RPE_HS.ZIP
+	# "Evidenca državne meje": not a part of the register of spatial units
+	downloadStaticFile 117 493 DRZAVNA_MEJA.ZIP
 else
 	echo "No need to download anything (source files are already there and not older than $maxAge minutes)"
 fi
@@ -177,6 +196,7 @@ fi
 if [ -n "${DocsDest}" ]; then
 	downloadDoc RPE/Struktura_RPE.xlsx
 	downloadDoc KN/Struktura_naslovi_HS.xlsx
+	downloadDoc DRZ_MEJA/Drzavna_meja_obrazlozitev_zarisa_meje.docx
 	downloadDoc Preberi_me.docx
 fi
 
