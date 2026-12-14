@@ -1,6 +1,6 @@
 {
 "type": "FeatureCollection",
-"name": "UL",
+"name": "ULICE",
 "description": "Ulice",
 "bbox": [ 13.4984733, 45.4988229, 16.5300690, 46.7260712 ],                                                                        
 "features": [

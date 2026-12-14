@@ -1,6 +1,6 @@
 {
 "type": "FeatureCollection",
-"name": "VDV_VO",
+"name": "VOLILNI_OKRAJI",
 "description": "Državnozborski volilni okraji",
 "bbox": [ 13.3754641, 45.4214300, 16.5967003, 46.8766675 ],                                                                        
 "features": [

@@ -1,6 +1,6 @@
 {
 "type": "FeatureCollection",
-"name": "KR",
+"name": "KOHEZIJSKE_REGIJE",
 "description": "Kohezijske regije",
 "bbox": [ 13.3754641, 45.4214300, 16.5967003, 46.8766675 ],                                                                        
 "features": [

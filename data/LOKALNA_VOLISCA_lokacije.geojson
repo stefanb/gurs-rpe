@@ -1,6 +1,6 @@
 {
 "type": "FeatureCollection",
-"name": "VLV_LV_lokacije",
+"name": "LOKALNA_VOLISCA_lokacije",
 "description": "Lokacije lokalnih volišč",
 "bbox": [ 13.4275997, 45.4429881, 16.5230728, 46.8548710 ],                                                                        
 "features": [
