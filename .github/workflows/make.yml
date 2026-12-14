@@ -68,7 +68,7 @@ jobs:
 
     - name: update timestamp if needed
       run: |
-        if [[ $(git diff --stat) != '' ]]; then
+        if [[ $(git diff --stat -- data/) != '' ]]; then
           echo 'git dirty, updating timestamp'
           date +%s > "data/timestamp.txt"
         else
@@ -92,5 +92,5 @@ jobs:
         github-token: ${{ secrets.GITHUB_TOKEN }}
         push-branch: 'master'
         commit-message: 'Data update 🤖'
-        files: data/
+        files: data/ docs/
         name: GURS RPE update bot

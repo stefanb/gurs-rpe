@@ -2,6 +2,7 @@
 set -e
 DownloadDest="${1}"
 TempDest="${2}"
+DocsDest="${3:-}"
 maxAge=240
 
 SEDCMD="sed"
@@ -111,6 +112,34 @@ function downloadFile() {
 		--progress-bar || (echo "Failed to download $3" && exit 1)
 }
 
+# The documents GURS publishes next to the data. They are kept in git, so that a change of
+# either shows up in the update just like a change of the data.
+#   RPE/Struktura_RPE.xlsx  the fields of every layer: convert.sh takes the full names from it
+#   Preberi_me.docx         the general terms of use
+DocsOrigin="https://www.e-prostor.gov.si/fileadmin/struktura"
+
+# pass the document's path below DocsOrigin
+function downloadDoc() {
+	local name
+	name=$(basename "$1")
+	mkdir -p "${DownloadDest}" "${DocsDest}"
+	echo "Downloading ${DocsDest}${name}..."
+	jgpCurl "${DocsOrigin}/$1" \
+		--compressed \
+		--output "${DownloadDest}${name}" \
+		--fail \
+		--progress-bar || {
+		echo "Failed to download ${name}" >&2
+		exit 1
+	}
+	# both are zip containers: an error page served in their place must not get into git
+	unzip -tq "${DownloadDest}${name}" >/dev/null || {
+		echo "${name}: what was downloaded is not a document" >&2
+		exit 1
+	}
+	cp "${DownloadDest}${name}" "${DocsDest}${name}"
+}
+
 function extractDownloaded() {
 	rm -rf "${TempDest}" || true
 	mkdir -p "${TempDest}"
@@ -144,6 +173,10 @@ else
 	echo "No need to download anything (source files are already there and not older than $maxAge minutes)"
 fi
 
+if [ -n "${DocsDest}" ]; then
+	downloadDoc RPE/Struktura_RPE.xlsx
+	downloadDoc Preberi_me.docx
+fi
 
 extractDownloaded
 
