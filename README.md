@@ -14,28 +14,33 @@
 | Naselja / Settlements                            |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/NA.geojson)         | [NA.geojson](data/NA.geojson)             | [NA.csv](data/NA.csv)             |
 | Upravne enote / Administrative units             |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/UE.geojson)         | [UE.geojson](data/UE.geojson)             | [UE.csv](data/UE.csv)             |
 | Statistične regije / Statistical regions         |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/SR.geojson)         | [SR.geojson](data/SR.geojson)             | [SR.csv](data/SR.csv)             |
-| Ožji deli občin / Municipality subdivisions      |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO.geojson)        | [ODO.geojson](data/ODO.geojson)           | [ODO.csv](data/ODO.csv)           |
-| Ožji deli občin / Municipality subdivisions      | mestne četrti      | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO/ODO_CM.geojson) | [ODO_CM.geojson](data/ODO/ODO_CM.geojson) | [ODO_CM.csv](data/ODO/ODO_CM.csv) |
+| Kohezijske regije / Cohesion regions             |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/KR.geojson)         | [KR.geojson](data/KR.geojson)             | [KR.csv](data/KR.csv)             |
+| Ožji deli občin / Municipality subdivisions      | stanje 2024        | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO.geojson)        | [ODO.geojson](data/ODO.geojson)           | [ODO.csv](data/ODO.csv)           |
+| Ožji deli občin / Municipality subdivisions      | četrtne skupnosti  | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO/ODO_CM.geojson) | [ODO_CM.geojson](data/ODO/ODO_CM.geojson) | [ODO_CM.csv](data/ODO/ODO_CM.csv) |
 | Ožji deli občin / Municipality subdivisions      | krajevne skupnosti | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO/ODO_CK.geojson) | [ODO_CK.geojson](data/ODO/ODO_CK.geojson) | [ODO_CK.csv](data/ODO/ODO_CK.csv) |
-| Ožji deli občin / Municipality subdivisions      | vaške četrti       | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO/ODO_CV.geojson) | [ODO_CV.geojson](data/ODO/ODO_CV.geojson) | [ODO_CV.csv](data/ODO/ODO_CV.csv) |
+| Ožji deli občin / Municipality subdivisions      | vaške skupnosti    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/ODO/ODO_CV.geojson) | [ODO_CV.geojson](data/ODO/ODO_CV.geojson) | [ODO_CV.csv](data/ODO/ODO_CV.csv) |
 | Ulice / Streets                                  |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/UL.geojson)         | [UL.geojson](data/UL.geojson)             | [UL.csv](data/UL.csv)             |
 | Poštni okoliši / Postal districts                |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/PT.geojson)         | [PT.geojson](data/PT.geojson)             | [PT.csv](data/PT.csv)             |
 | Šolski okoliši / School districts                |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/SL.geojson)         | [SL.geojson](data/SL.geojson)             | [SL.csv](data/SL.csv)             |
-| Enote državnozborskih volitev / Voting districts |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VDV.geojson)        | [VDV.geojson](data/VDV.geojson)           | [VDV.csv](data/VDV.csv)           |
+| Enote državnozborskih volitev / Voting districts | stanje 2024        | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VDV.geojson)        | [VDV.geojson](data/VDV.geojson)           | [VDV.csv](data/VDV.csv)           |
 | Enote državnozborskih volitev / Voting districts | volilne enote      | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VDV/VDV_VE.geojson) | [VDV_VE.geojson](data/VDV/VDV_VE.geojson) | [VDV_VE.csv](data/VDV/VDV_VE.csv) |
 | Enote državnozborskih volitev / Voting districts | volilni okraji     | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VDV/VDV_VO.geojson) | [VDV_VO.geojson](data/VDV/VDV_VO.geojson) | [VDV_VO.csv](data/VDV/VDV_VO.csv) |
 | Enote državnozborskih volitev / Voting districts | volišča            | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VDV/VDV_VD.geojson) | [VDV_VD.geojson](data/VDV/VDV_VD.geojson) | [VDV_VD.csv](data/VDV/VDV_VD.csv) |
-| Enote lokalnih volitev / Voting districts        |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VLV.geojson)        | [VLV.geojson](data/VLV.geojson)           | [VLV.csv](data/VLV.csv)           |
+| Enote lokalnih volitev / Voting districts        | stanje 2024        | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VLV.geojson)        | [VLV.geojson](data/VLV.geojson)           | [VLV.csv](data/VLV.csv)           |
 | Enote lokalnih volitev / Voting districts        | volilne enote      | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VLV/VLV_LE.geojson) | [VLV_LE.geojson](data/VLV/VLV_LE.geojson) | [VLV_LE.csv](data/VLV/VLV_LE.csv) |
 | Enote lokalnih volitev / Voting districts        | volišča            | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/VLV/VLV_LV.geojson) | [VLV_LV.geojson](data/VLV/VLV_LV.geojson) | [VLV_LV.csv](data/VLV/VLV_LV.csv) |
-| Prostorski okoliši / Spatial districts           |                    | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/PO.geojson)         | [PO.geojson](data/PO.geojson)             | [PO.csv](data/PO.csv)             |
+| Prostorski okoliši / Spatial districts           | stanje 2024        | [Map](https://geojson.io/#id=github:stefanb/gurs-rpe/blob/master/data/PO.geojson)         | [PO.geojson](data/PO.geojson)             | [PO.csv](data/PO.csv)             |
 | Hišne številke / House numbers                   |                    |                                                                                           |                                           |  [HS.csv](data/HS.csv)            |
+
+Vrstice z oznako »stanje 2024« niso več v viru podatkov in se ne osvežujejo / Rows marked »stanje 2024« are no longer in the source of data and are not updated.
 
 <!-- 
 https://www.e-prostor.gov.si/fileadmin/struktura/sifrant_rpe_enot.htm 
 -->
 
 Atributi so opisani v [RPE_struktura.pdf](https://www.e-prostor.gov.si/fileadmin/struktura/RPE_struktura.pdf) / Attributes are described in [RPE_struktura.pdf](https://www.e-prostor.gov.si/fileadmin/struktura/RPE_struktura.pdf) (only in slovenian).
+
+V datotekah, ki se osvežujejo, so imena atributov kot v viru (shapefile, največ 10 znakov), le identifikatorji `EID_*` imajo polna imena, enaka kot v [HS.csv](data/HS.csv) / In the files that are updated the attributes are named as in the source (shapefile, at most 10 characters), only the `EID_*` identifiers carry their full names, the same as in [HS.csv](data/HS.csv).
 
 ## Surovi podatki / Raw data
 
@@ -72,10 +77,13 @@ Vir od novembra 2026 odgovarja le slovenskim naslovom IP. Od drugod (npr. GitHub
 
 Brez njih gre zajem neposredno na vir / Without them the source is asked directly.
 
-Primer ukaza za pretvorbo posamezne zbirke podatkov / Example command for individual data conversion:
+Posamezni koraki / Individual steps:
 
 ```bash
-$ SHAPE_ENCODING=CP1250 ogr2ogr -progress -t_srs "EPSG:4326" \
-  -f "GeoJSON" ./data/OB.geojson ./data/temp/OB \
-  -lco RFC7946=YES -lco WRITE_BBOX=YES -mapFieldType Date=String
+$ make download  # prenos iz vira / download from the source
+$ make hscsv     # HS.csv
+$ make geojson   # OB, NA, UE, SR, KR, PT, SL, UL
+$ make split     # ODO/*, VDV/*, VLV/*
 ```
+
+Pretvorbo v GeoJSON in CSV opravi [convert.sh](convert.sh) / The conversion to GeoJSON and CSV is done by [convert.sh](convert.sh).

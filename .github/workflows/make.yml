@@ -60,11 +60,11 @@ jobs:
     - name: Run make Housenumber cvs
       run: make hscsv
 
-    # - name: Run make geojson
-    #   run: make geojson
+    - name: Run make geojson
+      run: make geojson
 
-    # - name: Run make split
-    #   run: make split
+    - name: Run make split
+      run: make split
 
     - name: update timestamp if needed
       run: |
