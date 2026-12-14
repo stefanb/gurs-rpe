@@ -32,9 +32,14 @@
 https://www.e-prostor.gov.si/fileadmin/struktura/sifrant_rpe_enot.htm 
 -->
 
-Atributi so opisani v [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) ([kopija](docs/Struktura_RPE.xlsx)) / Attributes are described in [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) ([copy](docs/Struktura_RPE.xlsx), only in slovenian).
+Atributi so opisani v / Attributes are described in (only in slovenian):
+
+- prostorske enote in ulice / spatial units and streets: [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) ([kopija / copy](docs/Struktura_RPE.xlsx))
+- hišne številke / house numbers: [Struktura_naslovi_HS.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/KN/Struktura_naslovi_HS.xlsx) ([kopija / copy](docs/Struktura_naslovi_HS.xlsx))
 
 Vir (shapefile) imena atributov odreže na 10 znakov; tukaj imajo polna imena, kot jih navaja [Struktura_RPE.xlsx](docs/Struktura_RPE.xlsx) v stolpcu `IME`. Identifikatorji `EID_*` se imenujejo enako kot v [HS.csv](data/HS.csv) / The source (shapefile) cuts the attribute names to 10 characters; here they carry their full names as given in the column `IME` of [Struktura_RPE.xlsx](docs/Struktura_RPE.xlsx). The `EID_*` identifiers are named as in [HS.csv](data/HS.csv).
+
+[HS.csv](data/HS.csv) je izbor atributov vira z nespremenjenimi imeni. Izjema sta `X` in `Y`: zemljepisna dolžina in širina (WGS 84, EPSG:4326), preračunani iz koordinat `E` in `N` vira (D96/TM, EPSG:3794) / [HS.csv](data/HS.csv) is a selection of the source's attributes under their original names. The exceptions are `X` and `Y`: longitude and latitude (WGS 84, EPSG:4326), computed from the source's coordinates `E` and `N` (D96/TM, EPSG:3794).
 
 ## Surovi podatki / Raw data
 

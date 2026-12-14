@@ -113,9 +113,10 @@ function downloadFile() {
 }
 
 # The documents GURS publishes next to the data. They are kept in git, so that a change of
-# either shows up in the update just like a change of the data.
-#   RPE/Struktura_RPE.xlsx  the fields of every layer: convert.sh takes the full names from it
-#   Preberi_me.docx         the general terms of use
+# any of them shows up in the update just like a change of the data.
+#   RPE/Struktura_RPE.xlsx        the fields of every layer: convert.sh takes the full names from it
+#   KN/Struktura_naslovi_HS.xlsx  the fields of the addresses, which HS.csv is cut from
+#   Preberi_me.docx               the general terms of use
 DocsOrigin="https://www.e-prostor.gov.si/fileadmin/struktura"
 
 # pass the document's path below DocsOrigin
@@ -132,7 +133,7 @@ function downloadDoc() {
 		echo "Failed to download ${name}" >&2
 		exit 1
 	}
-	# both are zip containers: an error page served in their place must not get into git
+	# all of them are zip containers: an error page served in their place must not get into git
 	unzip -tq "${DownloadDest}${name}" >/dev/null || {
 		echo "${name}: what was downloaded is not a document" >&2
 		exit 1
@@ -175,6 +176,7 @@ fi
 
 if [ -n "${DocsDest}" ]; then
 	downloadDoc RPE/Struktura_RPE.xlsx
+	downloadDoc KN/Struktura_naslovi_HS.xlsx
 	downloadDoc Preberi_me.docx
 fi
 
