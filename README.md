@@ -34,7 +34,7 @@ https://www.e-prostor.gov.si/fileadmin/struktura/sifrant_rpe_enot.htm
 
 Atributi so opisani v [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) ([kopija](docs/Struktura_RPE.xlsx)) / Attributes are described in [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) ([copy](docs/Struktura_RPE.xlsx), only in slovenian).
 
-Imena atributov so kot v viru (shapefile, največ 10 znakov), le identifikatorji `EID_*` imajo polna imena, enaka kot v [HS.csv](data/HS.csv) / The attributes are named as in the source (shapefile, at most 10 characters), only the `EID_*` identifiers carry their full names, the same as in [HS.csv](data/HS.csv).
+Vir (shapefile) imena atributov odreže na 10 znakov; tukaj imajo polna imena, kot jih navaja [Struktura_RPE.xlsx](docs/Struktura_RPE.xlsx) v stolpcu `IME`. Identifikatorji `EID_*` se imenujejo enako kot v [HS.csv](data/HS.csv) / The source (shapefile) cuts the attribute names to 10 characters; here they carry their full names as given in the column `IME` of [Struktura_RPE.xlsx](docs/Struktura_RPE.xlsx). The `EID_*` identifiers are named as in [HS.csv](data/HS.csv).
 
 ## Surovi podatki / Raw data
 
