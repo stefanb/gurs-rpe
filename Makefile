@@ -25,7 +25,12 @@ hscsv:
 		"$(TMP)HS-full.csv" \
 		"$(wildcard $(TMP)RPE_HS/KN_SLO_NASLOVI_HS_naslovi_hs_????????.csv)"
 
-	csvcut -c X,Y,EID_HISNA_STEVILKA,HS_STEVILKA,HS_DODATEK,EID_NASELJE,EID_ULICA,EID_POSTNI_OKOLIS,EID_CETRTNA_SKUPNOST,EID_KRAJEVNA_SKUPNOST,EID_VASKA_SKUPNOST,EID_STAVBA,DATUM_SYS "$(TMP)HS-full.csv" > "$(DATAFOLDER)HS.csv"
+	csvcut -c X,Y,EID_HISNA_STEVILKA,HS_STEVILKA,HS_DODATEK,EID_NASELJE,EID_ULICA,EID_POSTNI_OKOLIS,EID_CETRTNA_SKUPNOST,EID_KRAJEVNA_SKUPNOST,EID_VASKA_SKUPNOST,EID_STAVBA,DATUM_SYS "$(TMP)HS-full.csv" > "$(TMP)HS-cut.csv"
+
+	# The source's row order changes between publications: sort by the unique ID
+	# (3rd column), so that the diff shows the real changes only
+	head -n 1 "$(TMP)HS-cut.csv" > "$(DATAFOLDER)HS.csv"
+	tail -n +2 "$(TMP)HS-cut.csv" | LC_ALL=C sort -t, -k3,3n >> "$(DATAFOLDER)HS.csv"
 
 	ls -la "$(DATAFOLDER)HS.csv"
 
