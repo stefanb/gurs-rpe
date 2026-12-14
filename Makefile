@@ -27,10 +27,10 @@ hscsv:
 
 	csvcut -c X,Y,EID_HISNA_STEVILKA,HS_STEVILKA,HS_DODATEK,EID_NASELJE,EID_ULICA,EID_POSTNI_OKOLIS,EID_CETRTNA_SKUPNOST,EID_KRAJEVNA_SKUPNOST,EID_VASKA_SKUPNOST,EID_STAVBA,DATUM_SYS "$(TMP)HS-full.csv" > "$(TMP)HS-cut.csv"
 
-	# The source's row order changes between publications: sort by the unique ID
-	# (3rd column), so that the diff shows the real changes only
-	head -n 1 "$(TMP)HS-cut.csv" > "$(DATAFOLDER)HS.csv"
-	tail -n +2 "$(TMP)HS-cut.csv" | LC_ALL=C sort -t, -k3,3n >> "$(DATAFOLDER)HS.csv"
+	# The source's row order changes between publications: sort by the unique ID,
+	# so that the diff shows the real changes only. Without --no-inference the sort
+	# takes minutes, without --blanks values such as "NA" would be emptied.
+	csvsort --no-inference --blanks -c EID_HISNA_STEVILKA "$(TMP)HS-cut.csv" > "$(DATAFOLDER)HS.csv"
 
 	ls -la "$(DATAFOLDER)HS.csv"
 
