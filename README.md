@@ -32,7 +32,7 @@
 https://www.e-prostor.gov.si/fileadmin/struktura/sifrant_rpe_enot.htm 
 -->
 
-Atributi so opisani v [RPE_struktura.pdf](https://www.e-prostor.gov.si/fileadmin/struktura/RPE_struktura.pdf) / Attributes are described in [RPE_struktura.pdf](https://www.e-prostor.gov.si/fileadmin/struktura/RPE_struktura.pdf) (only in slovenian).
+Atributi so opisani v [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) / Attributes are described in [Struktura_RPE.xlsx](https://www.e-prostor.gov.si/fileadmin/struktura/RPE/Struktura_RPE.xlsx) (only in slovenian).
 
 Imena atributov so kot v viru (shapefile, največ 10 znakov), le identifikatorji `EID_*` imajo polna imena, enaka kot v [HS.csv](data/HS.csv) / The attributes are named as in the source (shapefile, at most 10 characters), only the `EID_*` identifiers carry their full names, the same as in [HS.csv](data/HS.csv).
 
@@ -50,7 +50,7 @@ Datum / Date: <!--TS-->2020-07-15<!--/TS-->
 
 Dovoljenje / Licence: [CC-BY 4.0 SL](https://creativecommons.org/licenses/by/4.0/deed.sl) / [CC-BY 4.0 EN](https://creativecommons.org/licenses/by/4.0/deed)
 
-[Splošno pogoji uporabe](https://www.e-prostor.gov.si/fileadmin/struktura/preberi_me.pdf) / [General terms and conditions](https://www.e-prostor.gov.si/fileadmin/struktura/ANG/General_terms.pdf)
+[Splošno pogoji uporabe](https://www.e-prostor.gov.si/fileadmin/struktura/Preberi_me.docx) / [General terms and conditions](https://www.e-prostor.gov.si/fileadmin/struktura/General_terms.docx)
 
 [Vir podatkov](https://ipi.eprostor.gov.si/jgp/data) / [Source of data](https://ipi.eprostor.gov.si/jgp/data?lang=en)
 
