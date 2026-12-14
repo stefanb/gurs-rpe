@@ -15,7 +15,7 @@ download:
 
 .PHONY: hscsv
 hscsv:
-	rm -rf "$(DATAFOLDER)HS.csv" || true
+	rm -rf "$(DATAFOLDER)NASLOVI_HS.csv" || true
 	mkdir -p $(DATAFOLDER)
 
 	# https://gdal.org/drivers/vector/csv.html
@@ -31,9 +31,9 @@ hscsv:
 	# The source's row order changes between publications: sort by the unique ID,
 	# so that the diff shows the real changes only. Without --no-inference the sort
 	# takes minutes, without --blanks values such as "NA" would be emptied.
-	csvsort --no-inference --blanks -c EID_HISNA_STEVILKA "$(TMP)HS-cut.csv" > "$(DATAFOLDER)HS.csv"
+	csvsort --no-inference --blanks -c EID_HISNA_STEVILKA "$(TMP)HS-cut.csv" > "$(DATAFOLDER)NASLOVI_HS.csv"
 
-	ls -la "$(DATAFOLDER)HS.csv"
+	ls -la "$(DATAFOLDER)NASLOVI_HS.csv"
 
 .PHONY: geojson
 geojson:

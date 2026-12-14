@@ -83,7 +83,7 @@ jobs:
         ls -lah data/
         git status
         git diff --stat
-        git diff data/SR.csv
+        git diff data/STATISTICNE_REGIJE.csv
 
     # Git commit + push, see https://github.com/github-actions-x/commit
     - name: Publish changes to git

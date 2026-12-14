@@ -127,7 +127,7 @@ function downloadStaticFile() {
 # The documents GURS publishes next to the data. They are kept in git, so that a change of
 # any of them shows up in the update just like a change of the data.
 #   RPE/Struktura_RPE.xlsx        the fields of every layer: convert.sh takes the full names from it
-#   KN/Struktura_naslovi_HS.xlsx  the fields of the addresses, which HS.csv is cut from
+#   KN/Struktura_naslovi_HS.xlsx  the fields of the addresses, which NASLOVI_HS.csv is cut from
 #   DRZ_MEJA/Drzavna_meja_obrazlozitev_zarisa_meje.docx  how the national border was drawn
 #   Preberi_me.docx               the general terms of use
 DocsOrigin="https://www.e-prostor.gov.si/fileadmin/struktura"

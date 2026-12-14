@@ -14,7 +14,7 @@ WHAT="${3}"
 # convert [--point X_FIELD,Y_FIELD] SOURCE OUTPUT DESCRIPTION [SHORT=FULL...]
 #   --point      the geometry is a point made of these two fields of the source (coordinates in
 #                the source's reference system) in place of the unit's own geometry, and the CSV
-#                gets it as its first two columns, X and Y (longitude, latitude; as in HS.csv).
+#                gets it as its first two columns, X and Y (longitude, latitude; as in NASLOVI_HS.csv).
 #                A unit without the coordinates is kept, without a geometry
 #   SOURCE       the zip ${TMP}RPE_*/RPE_SLO_<SOURCE>_<date>.zip, read in place; or the path
 #                below TMP_FOLDER of a shapefile that does not come in such a zip
@@ -23,7 +23,7 @@ WHAT="${3}"
 #   SHORT=FULL   fields to rename: a shapefile cuts field names to 10 characters. The full names
 #                are those of GURS's description of the register, docs/Struktura_RPE.xlsx
 #                (column IME of the layer SI.GURS.RPE:<LAYER>); the EID_* ones are the same
-#                as in the source of the addresses (HS.csv)
+#                as in the source of the addresses (NASLOVI_HS.csv)
 #
 # Every field but FEATUREID (the ID again, with a prefix) is kept, in the source's order. The
 # output is sorted by them, the first one first, because the source's order of rows changes
@@ -138,22 +138,22 @@ function convert() {
 
 case "${WHAT}" in
 geojson)
-	convert PROSTORSKE_ENOTE_obcine OB "Občine" \
+	convert PROSTORSKE_ENOTE_obcine OBCINE "Občine" \
 		OZNAKA_MES=OZNAKA_MESTNE_OBCINE
-	convert PROSTORSKE_ENOTE_naselja NA "Naselja" \
+	convert PROSTORSKE_ENOTE_naselja NASELJA "Naselja" \
 		EID_NASELJ=EID_NASELJE NAZIV_KRAT=NAZIV_KRATKO EID_UPRAVN=EID_UPRAVNA_ENOTA \
 		ULICNI_SIS=ULICNI_SISTEM SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_upravne_enote UE "Upravne enote" \
+	convert PROSTORSKE_ENOTE_upravne_enote UPRAVNE_ENOTE "Upravne enote" \
 		EID_UPRAVN=EID_UPRAVNA_ENOTA
-	convert PROSTORSKE_ENOTE_statisticne_regije SR "Statistične regije" \
+	convert PROSTORSKE_ENOTE_statisticne_regije STATISTICNE_REGIJE "Statistične regije" \
 		EID_STATIS=EID_STATISTICNA_REGIJA EID_KOHEZI=EID_KOHEZIJSKA_REGIJA
-	convert PROSTORSKE_ENOTE_kohezijske_regije KR "Kohezijske regije" \
+	convert PROSTORSKE_ENOTE_kohezijske_regije KOHEZIJSKE_REGIJE "Kohezijske regije" \
 		EID_KOHEZI=EID_KOHEZIJSKA_REGIJA
-	convert PROSTORSKE_ENOTE_postni_okolisi PT "Poštni okoliši" \
+	convert PROSTORSKE_ENOTE_postni_okolisi POSTNI_OKOLISI "Poštni okoliši" \
 		EID_POSTNI=EID_POSTNI_OKOLIS
-	convert PROSTORSKE_ENOTE_solski_okolisi SL "Šolski okoliši" \
+	convert PROSTORSKE_ENOTE_solski_okolisi SOLSKI_OKOLISI "Šolski okoliši" \
 		EID_SOLSKI=EID_SOLSKI_OKOLIS SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert ULICE_ulice UL "Ulice" \
+	convert ULICE_ulice ULICE "Ulice" \
 		NAZIV_KRAT=NAZIV_KRATKO EID_NASELJ=EID_NASELJE SESTAVLJEN=SESTAVLJENA_SIFRA
 
 	# "Evidenca državne meje", not a part of the register of spatial units: a line for each stretch
@@ -161,31 +161,31 @@ geojson)
 	convert DRZAVNA_MEJA/EDM-mejna_crta.shp DRZAVNA_MEJA "Državna meja"
 	;;
 split)
-	convert PROSTORSKE_ENOTE_cetrtne_skupnosti ODO/ODO_CM "Četrtne skupnosti" \
+	convert PROSTORSKE_ENOTE_cetrtne_skupnosti CETRTNE_SKUPNOSTI "Četrtne skupnosti" \
 		EID_CETRTN=EID_CETRTNA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_krajevne_skupnosti ODO/ODO_CK "Krajevne skupnosti" \
+	convert PROSTORSKE_ENOTE_krajevne_skupnosti KRAJEVNE_SKUPNOSTI "Krajevne skupnosti" \
 		EID_KRAJEV=EID_KRAJEVNA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_vaske_skupnosti ODO/ODO_CV "Vaške skupnosti" \
+	convert PROSTORSKE_ENOTE_vaske_skupnosti VASKE_SKUPNOSTI "Vaške skupnosti" \
 		EID_VASKA_=EID_VASKA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
 
-	convert PROSTORSKE_ENOTE_volilne_enote_dz VDV/VDV_VE "Državnozborske volilne enote" \
+	convert PROSTORSKE_ENOTE_volilne_enote_dz VOLILNE_ENOTE_DZ "Državnozborske volilne enote" \
 		EID_VOLILN=EID_VOLILNA_ENOTA_DZ
-	convert PROSTORSKE_ENOTE_volilni_okraji VDV/VDV_VO "Državnozborski volilni okraji" \
+	convert PROSTORSKE_ENOTE_volilni_okraji VOLILNI_OKRAJI "Državnozborski volilni okraji" \
 		EID_VOLILN=EID_VOLILNI_OKRAJ EID_VOLIL0=EID_VOLILNA_ENOTA_DZ SESTAVLJEN=SESTAVLJENA_SIFRA
 	# the polling stations twice: the area each one serves, and the place where it is
 	# (E_VOLISCA, N_VOLISCA) as a point, with the same fields
 	dzVolisca=(EID_DZ_VOL=EID_DZ_VOLISCE EID_VOLILN=EID_VOLILNA_ENOTA_DZ EID_VOLIL0=EID_VOLILNI_OKRAJ
 		LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
-	convert PROSTORSKE_ENOTE_dz_volisca VDV/VDV_VD "Državnozborska volišča" "${dzVolisca[@]}"
+	convert PROSTORSKE_ENOTE_dz_volisca DZ_VOLISCA "Državnozborska volišča" "${dzVolisca[@]}"
 	convert --point E_VOLISCA,N_VOLISCA \
-		PROSTORSKE_ENOTE_dz_volisca VDV/VDV_VD_lokacije "Lokacije državnozborskih volišč" "${dzVolisca[@]}"
+		PROSTORSKE_ENOTE_dz_volisca DZ_VOLISCA_lokacije "Lokacije državnozborskih volišč" "${dzVolisca[@]}"
 
-	convert PROSTORSKE_ENOTE_lokalne_volilne_enote VLV/VLV_LE "Lokalne volilne enote" \
+	convert PROSTORSKE_ENOTE_lokalne_volilne_enote LOKALNE_VOLILNE_ENOTE "Lokalne volilne enote" \
 		EID_LOKALN=EID_LOKALNA_VOLILNA_ENOTA SESTAVLJEN=SESTAVLJENA_SIFRA
 	lokalnaVolisca=(EID_LOKALN=EID_LOKALNO_VOLISCE LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
-	convert PROSTORSKE_ENOTE_lokalna_volisca VLV/VLV_LV "Lokalna volišča" "${lokalnaVolisca[@]}"
+	convert PROSTORSKE_ENOTE_lokalna_volisca LOKALNA_VOLISCA "Lokalna volišča" "${lokalnaVolisca[@]}"
 	convert --point E_VOLISCA,N_VOLISCA \
-		PROSTORSKE_ENOTE_lokalna_volisca VLV/VLV_LV_lokacije "Lokacije lokalnih volišč" "${lokalnaVolisca[@]}"
+		PROSTORSKE_ENOTE_lokalna_volisca LOKALNA_VOLISCA_lokacije "Lokacije lokalnih volišč" "${lokalnaVolisca[@]}"
 	;;
 *)
 	echo "Usage: $0 TMP_FOLDER DATA_FOLDER geojson|split" >&2
