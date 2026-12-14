@@ -48,7 +48,13 @@ jobs:
 
 
     # Runs a single command using the runners shell
+    # ipi.eprostor.gov.si answers Slovenian IP addresses only, so the runner
+    # asks a reverse proxy in Slovenia instead (see getSource.sh)
     - name: Run make download
+      env:
+        EPROSTOR_PROXY_URL: ${{ secrets.EPROSTOR_PROXY_URL }}
+        EPROSTOR_PROXY_USER: ${{ secrets.EPROSTOR_PROXY_USER }}
+        EPROSTOR_PROXY_PASSWORD: ${{ secrets.EPROSTOR_PROXY_PASSWORD }}
       run: make download
 
     - name: Run make Housenumber cvs

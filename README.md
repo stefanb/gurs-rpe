@@ -63,6 +63,15 @@ Za osvežitev podatkov poženite / To refresh the data run:
 $ make
 ```
 
+Vir od novembra 2026 odgovarja le slovenskim naslovom IP. Od drugod (npr. GitHub Actions) gre zajem lahko prek obratnega posrednika (reverse proxy) v Sloveniji, ki zahteve posreduje na `https://ipi.eprostor.gov.si` / Since November 2026 the source answers Slovenian IP addresses only. From elsewhere (e.g. GitHub Actions) the download can go through a reverse proxy in Slovenia that forwards to `https://ipi.eprostor.gov.si`:
+
+| Spremenljivka okolja / Environment variable      | Pomen / Meaning                                                                |
+|--------------------------------------------------|--------------------------------------------------------------------------------|
+| `EPROSTOR_PROXY_URL`                             | Izvor posrednika, npr. / Origin of the proxy, e.g. `https://proxy.example.org` |
+| `EPROSTOR_PROXY_USER`, `EPROSTOR_PROXY_PASSWORD` | Prijava (HTTP basic auth) za posrednika / Login for the proxy                  |
+
+Brez njih gre zajem neposredno na vir / Without them the source is asked directly.
+
 Primer ukaza za pretvorbo posamezne zbirke podatkov / Example command for individual data conversion:
 
 ```bash

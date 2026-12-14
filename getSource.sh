@@ -20,23 +20,95 @@ MINGW*) machine=MinGw ;;
 esac
 echo Running on: "${machine}", using $SEDCMD and $STATCMD commands
 
+# The official JGP service. It answers 407 to curl's default User-Agent, and
+# since November 2026 it answers Slovenian IP addresses only.
+ServiceOrigin="https://ipi.eprostor.gov.si"
+UserAgent="gurs-rpe"
+
+# Optional reverse proxy on a Slovenian address that stands in for the service,
+# for running anywhere else (e.g. on GitHub's runners). Environment only, so
+# that the password never appears on a command line:
+#   EPROSTOR_PROXY_URL       the proxy's origin, e.g. https://proxy.example.org
+#   EPROSTOR_PROXY_USER      \ HTTP basic-auth login for the proxy,
+#   EPROSTOR_PROXY_PASSWORD  / sent to the proxy and to nothing else
+# Unset: the service is asked directly and no credentials are sent.
+ProxyOrigin="$(printf '%s' "${EPROSTOR_PROXY_URL:-}" | tr -d '[:space:]')"
+ProxyOrigin="${ProxyOrigin%/}"
+if [ -n "${ProxyOrigin}" ]; then
+	proxyOriginRe='^https?://[^/?#@]+$'
+	if ! [[ "${ProxyOrigin}" =~ ${proxyOriginRe} ]]; then
+		# the value is not echoed: it usually comes from a secret
+		echo "EPROSTOR_PROXY_URL: want an origin such as https://proxy.example.org, without path, query or credentials" >&2
+		exit 1
+	fi
+	echo "Using the reverse proxy from EPROSTOR_PROXY_URL in place of ${ServiceOrigin}"
+fi
+
+# curl config holding the proxy's login, for curl to read from stdin
+function proxyAuthConfig() {
+	printf 'user = "'
+	printf '%s' "${EPROSTOR_PROXY_USER:-}:${EPROSTOR_PROXY_PASSWORD:-}" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'
+	printf '"\n'
+}
+
+# curl for the JGP service: jgpCurl URL [curl options...]
+# With a proxy configured, a URL on the service's host is requested from the
+# proxy instead, with the proxy's login. That covers the download URL the
+# service hands out too, which names the service's own host (with ":443").
+# Any other URL is requested as it is and never sees that login.
+function jgpCurl() {
+	local url="$1"
+	shift
+	local proxied=""
+	local rest
+	if [ -n "${ProxyOrigin}" ]; then
+		case "${url}" in
+		"${ServiceOrigin}:443/"*)
+			rest=${url#"${ServiceOrigin}:443"}
+			url="${ProxyOrigin}${rest}"
+			proxied=1
+			;;
+		"${ServiceOrigin}/"*)
+			rest=${url#"${ServiceOrigin}"}
+			url="${ProxyOrigin}${rest}"
+			proxied=1
+			;;
+		esac
+	fi
+
+	if [ -n "${proxied}" ] && [ -n "${EPROSTOR_PROXY_USER:-}${EPROSTOR_PROXY_PASSWORD:-}" ]; then
+		proxyAuthConfig | curl --config - --user-agent "${UserAgent}" "$@" "${url}"
+	else
+		curl --user-agent "${UserAgent}" "$@" "${url}"
+	fi
+}
+
 # pass numeric file ids and name as parameter
 function downloadFile() {
 	mkdir -p "${DownloadDest}"
 	echo "Downloading ${DownloadDest}$3..."
-	urlWithToken=$(curl \
+	local response urlWithToken
+	response=$(jgpCurl \
+		"${ServiceOrigin}/jgp-service-api/display-views/groups/$1/composite-products/$2/file?filterParam=DRZAVA&filterValue=1" \
 		--compressed \
 		--fail \
-		--progress-bar \
-		"https://ipi.eprostor.gov.si/jgp-service-api/display-views/groups/$1/composite-products/$2/file?filterParam=DRZAVA&filterValue=1" | jq -r ".url")
+		--progress-bar) || {
+		echo "Failed to get the download URL of $3" >&2
+		echo "  (401: check EPROSTOR_PROXY_USER / EPROSTOR_PROXY_PASSWORD; 403: the service answers Slovenian IP addresses only, set EPROSTOR_PROXY_URL)" >&2
+		exit 1
+	}
+	urlWithToken=$(jq -r '.url // empty' <<<"${response}")
+	if [ -z "${urlWithToken}" ]; then
+		echo "No download URL for $3 in the service's answer" >&2
+		exit 1
+	fi
 
 	echo "urlWithToken: $urlWithToken"
-	curl \
+	jgpCurl "$urlWithToken" \
 		--compressed \
 		--output "${DownloadDest}$3" \
 		--fail \
-		--progress-bar \
-		"$urlWithToken" || (echo "Failed to download $3" && exit 1)
+		--progress-bar || (echo "Failed to download $3" && exit 1)
 }
 
 function extractDownloaded() {
