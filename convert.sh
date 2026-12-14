@@ -10,7 +10,11 @@ TMP="${1}"
 DATA="${2}"
 WHAT="${3}"
 
-# convert SOURCE OUTPUT DESCRIPTION [SHORT=FULL...]
+# convert [--point X_FIELD,Y_FIELD] SOURCE OUTPUT DESCRIPTION [SHORT=FULL...]
+#   --point      the geometry is a point made of these two fields of the source (coordinates in
+#                the source's reference system) in place of the unit's own geometry, and the CSV
+#                gets it as its first two columns, X and Y (longitude, latitude; as in HS.csv).
+#                A unit without the coordinates is kept, without a geometry
 #   SOURCE       the zip ${TMP}RPE_*/RPE_SLO_<SOURCE>_<date>.zip, read in place
 #   OUTPUT       path below DATA_FOLDER without extension; its last part names the GeoJSON layer
 #   DESCRIPTION  description of the GeoJSON collection
@@ -24,6 +28,12 @@ WHAT="${3}"
 # of rows changes between publications. A zip may hold more than one layer (the streets without
 # geometry are a layer of their own): all of them go to the same output.
 function convert() {
+	local pointX="" pointY=""
+	if [ "$1" = "--point" ]; then
+		pointX="${2%%,*}"
+		pointY="${2#*,}"
+		shift 2
+	fi
 	local source="$1" output="$2" description="$3"
 	shift 3
 
@@ -66,9 +76,29 @@ function convert() {
 		exit 1
 	fi
 
+	local geometry="geometry" sourceSrs=()
+	if [ -n "${pointX}" ]; then
+		local numeric srs
+		numeric=$(jq --arg x "${pointX}" --arg y "${pointY}" \
+			'[.layers[0].fields[] | select((.name == $x or .name == $y) and (.type == "Real" or .type == "Integer"))] | length' <<<"${info}")
+		if [ "${pointX}" = "${pointY}" ] || [ "${numeric}" -ne 2 ]; then
+			echo "${source}: no numeric fields ${pointX} and ${pointY} to make the points of in ${zips[0]}" >&2
+			exit 1
+		fi
+		# A point made in SQL carries no reference system: it is the layer's. Its definition is
+		# passed on whole, as not every GDAL finds the EPSG code for it
+		srs=$(jq -r '.layers[0].geometryFields[0].coordinateSystem.wkt // empty' <<<"${info}")
+		if [ -z "${srs}" ]; then
+			echo "${source}: ${zips[0]} has no reference system for the points to be in" >&2
+			exit 1
+		fi
+		geometry="MakePoint(\"${pointX}\", \"${pointY}\") AS geometry"
+		sourceSrs=(-s_srs "${srs}")
+	fi
+
 	local sqlGeometry="" sqlPlain="" layer
 	while read -r layer; do
-		sqlGeometry+="${sqlGeometry:+ UNION ALL }SELECT geometry, ${fields} FROM \"${layer}\""
+		sqlGeometry+="${sqlGeometry:+ UNION ALL }SELECT ${geometry}, ${fields} FROM \"${layer}\""
 		sqlPlain+="${sqlPlain:+ UNION ALL }SELECT ${fields} FROM \"${layer}\""
 	done < <(jq -r '.layers[].name' <<<"${info}")
 	sqlGeometry+=" ORDER BY \"${key}\""
@@ -81,12 +111,20 @@ function convert() {
 
 	ogr2ogr -f "GeoJSON" "${target}.geojson" "${dataset}" \
 		-dialect sqlite -sql "${sqlGeometry}" \
-		-t_srs "EPSG:4326" -nln "$(basename "${output}")" \
+		${sourceSrs[@]+"${sourceSrs[@]}"} -t_srs "EPSG:4326" -nln "$(basename "${output}")" \
 		-lco RFC7946=YES -lco WRITE_BBOX=YES -lco DESCRIPTION="${description}"
 
-	ogr2ogr -f "CSV" "${target}.csv" "${dataset}" \
-		-dialect sqlite -sql "${sqlPlain}" \
-		-lco WRITE_BOM=YES -lco STRING_QUOTING=IF_NEEDED
+	if [ -n "${pointX}" ]; then
+		# 9 significant digits are the 7 decimals of the GeoJSON
+		OGR_WKT_PRECISION=9 ogr2ogr -f "CSV" "${target}.csv" "${dataset}" \
+			-dialect sqlite -sql "${sqlGeometry}" \
+			"${sourceSrs[@]}" -t_srs "EPSG:4326" \
+			-lco GEOMETRY=AS_XY -lco WRITE_BOM=YES -lco STRING_QUOTING=IF_NEEDED
+	else
+		ogr2ogr -f "CSV" "${target}.csv" "${dataset}" \
+			-dialect sqlite -sql "${sqlPlain}" \
+			-lco WRITE_BOM=YES -lco STRING_QUOTING=IF_NEEDED
+	fi
 }
 
 case "${WHAT}" in
@@ -121,14 +159,20 @@ split)
 		EID_VOLILN=EID_VOLILNA_ENOTA_DZ
 	convert PROSTORSKE_ENOTE_volilni_okraji VDV/VDV_VO "Državnozborski volilni okraji" \
 		EID_VOLILN=EID_VOLILNI_OKRAJ EID_VOLIL0=EID_VOLILNA_ENOTA_DZ SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_dz_volisca VDV/VDV_VD "Državnozborska volišča" \
-		EID_DZ_VOL=EID_DZ_VOLISCE EID_VOLILN=EID_VOLILNA_ENOTA_DZ EID_VOLIL0=EID_VOLILNI_OKRAJ \
-		LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA
+	# the polling stations twice: the area each one serves, and the place where it is
+	# (E_VOLISCA, N_VOLISCA) as a point, with the same fields
+	dzVolisca=(EID_DZ_VOL=EID_DZ_VOLISCE EID_VOLILN=EID_VOLILNA_ENOTA_DZ EID_VOLIL0=EID_VOLILNI_OKRAJ
+		LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
+	convert PROSTORSKE_ENOTE_dz_volisca VDV/VDV_VD "Državnozborska volišča" "${dzVolisca[@]}"
+	convert --point E_VOLISCA,N_VOLISCA \
+		PROSTORSKE_ENOTE_dz_volisca VDV/VDV_VD_lokacije "Lokacije državnozborskih volišč" "${dzVolisca[@]}"
 
 	convert PROSTORSKE_ENOTE_lokalne_volilne_enote VLV/VLV_LE "Lokalne volilne enote" \
 		EID_LOKALN=EID_LOKALNA_VOLILNA_ENOTA SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_lokalna_volisca VLV/VLV_LV "Lokalna volišča" \
-		EID_LOKALN=EID_LOKALNO_VOLISCE LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA
+	lokalnaVolisca=(EID_LOKALN=EID_LOKALNO_VOLISCE LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
+	convert PROSTORSKE_ENOTE_lokalna_volisca VLV/VLV_LV "Lokalna volišča" "${lokalnaVolisca[@]}"
+	convert --point E_VOLISCA,N_VOLISCA \
+		PROSTORSKE_ENOTE_lokalna_volisca VLV/VLV_LV_lokacije "Lokacije lokalnih volišč" "${lokalnaVolisca[@]}"
 	;;
 *)
 	echo "Usage: $0 TMP_FOLDER DATA_FOLDER geojson|split" >&2

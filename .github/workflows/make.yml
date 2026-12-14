@@ -68,7 +68,8 @@ jobs:
 
     - name: update timestamp if needed
       run: |
-        if [[ $(git diff --stat -- data/) != '' ]]; then
+        # git status and not git diff: a new file is a change too
+        if [[ $(git status --porcelain -- data/) != '' ]]; then
           echo 'git dirty, updating timestamp'
           date +%s > "data/timestamp.txt"
         else
