@@ -1,6 +1,6 @@
 # GURS - Register prostorskih enot / Register of spatial units
 
-[![Daily update](https://github.com/stefanb/gurs-rpe/workflows/Daily%20update/badge.svg)](https://github.com/stefanb/gurs-rpe/actions)
+[![Weekly update](https://github.com/stefanb/gurs-rpe/actions/workflows/make.yml/badge.svg)](https://github.com/stefanb/gurs-rpe/actions/workflows/make.yml)
 
 [![Zemljevid / Map](preview.jpg)](https://umap.openstreetmap.fr/sl/map/obcine-v-sloveniji_440646)
 
