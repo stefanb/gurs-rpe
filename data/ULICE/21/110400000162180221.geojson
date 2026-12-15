@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162180221",
+    "SIFRA": 58,
+    "NAZIV": "Ulica Dolomitskega odreda",
+    "NAZIV_KRATKO": "Ulica Dolomitskega odreda",
+    "EID_OBCINA": "110200000110270597",
+    "EID_NASELJE": "110300000101141798",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 640090058
+  },
+  "bbox": [14.22856, 45.9216305, 14.2289247, 45.9221915],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.22856, 45.9216305],
+      [14.2288979, 45.9216376],
+      [14.2289247, 45.9221915]
+    ]
+  }
+}

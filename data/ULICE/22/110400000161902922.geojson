@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161902922",
+    "SIFRA": 7,
+    "NAZIV": "Klanec",
+    "NAZIV_KRATKO": "Klanec",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Salita",
+    "SESTAVLJENA_SIFRA": 400050007
+  },
+  "bbox": [13.6477578, 45.5283111, 13.6482237, 45.5288792],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6482237, 45.5283111],
+      [13.6477578, 45.5288792]
+    ]
+  }
+}

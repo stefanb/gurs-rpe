@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162549086",
+    "SIFRA": 65,
+    "NAZIV": "Dalmatinova ulica",
+    "NAZIV_KRATKO": "Dalmatinova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200065
+  },
+  "bbox": [15.6826419, 46.5432628, 15.6830513, 46.5449613],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6830513, 46.5432628],
+      [15.6828202, 46.5442091],
+      [15.6826419, 46.5449613]
+    ]
+  }
+}

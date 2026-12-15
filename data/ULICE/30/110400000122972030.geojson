@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000122972030",
+    "SIFRA": 25,
+    "NAZIV": "Prade - cesta XVIII",
+    "NAZIV_KRATKO": "Prade - cesta XVIII",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101024051",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Prade - Strada XVIII",
+    "SESTAVLJENA_SIFRA": 500700025
+  },
+  "bbox": [13.7777857, 45.5382092, 13.7786262, 45.5384965],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [13.7784698, 45.5384965],
+        [13.7784693, 45.538494],
+        [13.7784227, 45.5382237]
+      ],
+      [
+        [13.7786262, 45.5382092],
+        [13.7784227, 45.5382216],
+        [13.7777857, 45.5382626]
+      ]
+    ]
+  }
+}

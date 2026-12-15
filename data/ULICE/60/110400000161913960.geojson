@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161913960",
+    "SIFRA": 17,
+    "NAZIV": "Udarna ulica",
+    "NAZIV_KRATKO": "Udarna ulica",
+    "EID_OBCINA": "110200000110277253",
+    "EID_NASELJE": "110300000173578083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 410230017
+  },
+  "bbox": [14.081492, 46.4258468, 14.0835906, 46.4259772],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.081492, 46.4258468],
+      [14.0819609, 46.425879],
+      [14.0835906, 46.4259772]
+    ]
+  }
+}

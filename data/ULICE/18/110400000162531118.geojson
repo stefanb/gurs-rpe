@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162531118",
+    "SIFRA": 12,
+    "NAZIV": "Mirna ulica",
+    "NAZIV_KRATKO": "Mirna ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101475220",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600040012
+  },
+  "bbox": [15.6670765, 46.4636709, 15.6682541, 46.4646347],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6670765, 46.4646347],
+      [15.6682541, 46.4636709]
+    ]
+  }
+}

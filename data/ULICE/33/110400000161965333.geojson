@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161965333",
+    "SIFRA": 116,
+    "NAZIV": "Santorijeva ulica",
+    "NAZIV_KRATKO": "Santorijeva ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Santorio",
+    "SESTAVLJENA_SIFRA": 500410116
+  },
+  "bbox": [13.7263831, 45.5474316, 13.726746, 45.5484024],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7266955, 45.5484024],
+      [13.726746, 45.5480222],
+      [13.7266225, 45.5479344],
+      [13.7266082, 45.5479117],
+      [13.7266015, 45.5478856],
+      [13.7263831, 45.5474316]
+    ]
+  }
+}

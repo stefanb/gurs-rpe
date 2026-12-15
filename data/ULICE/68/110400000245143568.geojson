@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143568",
+    "SIFRA": 1609,
+    "NAZIV": "Pomladna pot",
+    "NAZIV_KRATKO": "Pomladna pot",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2025-06-09",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111609
+  },
+  "bbox": [14.5823685, 46.0708407, 14.5830497, 46.0724171],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5826774, 46.0708407],
+      [14.5829249, 46.0718416],
+      [14.5830497, 46.0723264],
+      [14.5823685, 46.0724171]
+    ]
+  }
+}

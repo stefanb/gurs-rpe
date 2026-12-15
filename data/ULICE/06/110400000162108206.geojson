@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162108206",
+    "SIFRA": 43,
+    "NAZIV": "Šmalčeva ulica",
+    "NAZIV_KRATKO": "Šmalčeva ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090043
+  },
+  "bbox": [14.40251, 46.1454731, 14.4034348, 46.1456897],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4034348, 46.1454731],
+      [14.4029204, 46.1456016],
+      [14.4026319, 46.1456775],
+      [14.40251, 46.1456897]
+    ]
+  }
+}

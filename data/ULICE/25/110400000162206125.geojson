@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162206125",
+    "SIFRA": 9,
+    "NAZIV": "Čopova ulica",
+    "NAZIV_KRATKO": "Čopova ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060009
+  },
+  "bbox": [16.1725021, 46.6534629, 16.1731805, 46.6565039],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1731805, 46.6565039],
+      [16.1727381, 46.6546563],
+      [16.1725021, 46.6534629]
+    ]
+  }
+}

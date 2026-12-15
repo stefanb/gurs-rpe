@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000142809014",
+    "SIFRA": 6,
+    "NAZIV": "Nedeljska vas",
+    "NAZIV_KRATKO": "Nedeljska vas",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101029019",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520190006
+  },
+  "bbox": [14.3484337, 46.2717555, 14.350461, 46.2718118],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.350461, 46.2717849],
+      [14.3499171, 46.2718118],
+      [14.3494427, 46.2718031],
+      [14.3490287, 46.2717888],
+      [14.3484337, 46.2717555]
+    ]
+  }
+}

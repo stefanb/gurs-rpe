@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161770162",
+    "SIFRA": 228,
+    "NAZIV": "Ulica Dušana Finžgarja",
+    "NAZIV_KRATKO": "Ulica Dušana Finžgarja",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030228
+  },
+  "bbox": [15.2757084, 46.2523523, 15.2758552, 46.2530453],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2757084, 46.2523523],
+      [15.2757223, 46.2524325],
+      [15.2757607, 46.2526068],
+      [15.2758036, 46.2527898],
+      [15.275838, 46.2529612],
+      [15.2758552, 46.2530453]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000131160163",
+    "SIFRA": 135,
+    "NAZIV": "Ulica Franca Rozmana-Staneta",
+    "NAZIV_KRATKO": "Ulica Franca Rozmana-Staneta",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140135
+  },
+  "bbox": [14.3509433, 46.2465088, 14.3532414, 46.2481696],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3532414, 46.2465088],
+      [14.3531424, 46.2465702],
+      [14.3525653, 46.2470071],
+      [14.3519163, 46.2474869],
+      [14.351556, 46.2477453],
+      [14.3510871, 46.2481084],
+      [14.3509433, 46.2481696]
+    ]
+  }
+}

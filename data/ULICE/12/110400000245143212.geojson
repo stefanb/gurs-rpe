@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143212",
+    "SIFRA": 39,
+    "NAZIV": "Ulica Marjana Osoleta",
+    "NAZIV_KRATKO": "Ulica Marjana Osoleta",
+    "EID_OBCINA": "110200000110276875",
+    "EID_NASELJE": "110300000101349862",
+    "DATUM_SYS": "2024-06-19",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1440200039
+  },
+  "bbox": [15.3940405, 46.3634933, 15.3967738, 46.3652081],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.3962937, 46.3652081],
+      [15.3967738, 46.3645709],
+      [15.395619, 46.3641366],
+      [15.3940405, 46.3634933]
+    ]
+  }
+}

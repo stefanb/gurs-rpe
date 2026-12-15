@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161796043",
+    "SIFRA": 2,
+    "NAZIV": "Cesta Josipa Ribičiča",
+    "NAZIV_KRATKO": "Cesta Josipa Ribičiča",
+    "EID_OBCINA": "110200000110266488",
+    "EID_NASELJE": "110300000100880388",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 130450002
+  },
+  "bbox": [14.3266032, 45.8117836, 14.3295244, 45.8123623],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3266032, 45.8117836],
+      [14.3274825, 45.8118836],
+      [14.3295244, 45.8123623]
+    ]
+  }
+}

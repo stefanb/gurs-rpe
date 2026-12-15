@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239728838",
+    "SIFRA": 32,
+    "NAZIV": "Vzhodna ulica",
+    "NAZIV_KRATKO": "Vzhodna ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480659",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600120032
+  },
+  "bbox": [15.6534832, 46.4976219, 15.6540506, 46.4987778],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6540506, 46.4976219],
+      [15.6538446, 46.4981102],
+      [15.6534832, 46.4987778]
+    ]
+  }
+}

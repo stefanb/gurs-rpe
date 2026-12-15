@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161792562",
+    "SIFRA": 27,
+    "NAZIV": "Šercerjeva ulica",
+    "NAZIV_KRATKO": "Šercerjeva ulica",
+    "EID_OBCINA": "110200000110266488",
+    "EID_NASELJE": "110300000100872872",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 130090027
+  },
+  "bbox": [14.3643434, 45.7865804, 14.3644419, 45.7882657],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3643434, 45.7882657],
+      [14.3644419, 45.7875898],
+      [14.3644375, 45.7865804]
+    ]
+  }
+}

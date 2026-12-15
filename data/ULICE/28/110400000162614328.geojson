@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162614328",
+    "SIFRA": 652,
+    "NAZIV": "Wattova ulica",
+    "NAZIV_KRATKO": "Wattova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200652
+  },
+  "bbox": [15.6363452, 46.549997, 15.6370929, 46.55152],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6370929, 46.55152],
+      [15.6368826, 46.5510917],
+      [15.6363452, 46.549997]
+    ]
+  }
+}

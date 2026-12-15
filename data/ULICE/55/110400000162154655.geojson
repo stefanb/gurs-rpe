@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162154655",
+    "SIFRA": 1325,
+    "NAZIV": "Ulica Zore Majcnove",
+    "NAZIV_KRATKO": "Ulica Zore Majcnove",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111325
+  },
+  "bbox": [14.5332957, 46.0252306, 14.5343043, 46.0260837],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5343043, 46.0260837],
+      [14.5339805, 46.0258049],
+      [14.5337003, 46.0255928],
+      [14.5335419, 46.0254427],
+      [14.5332957, 46.0252306]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162288180",
+    "SIFRA": 25,
+    "NAZIV": "Kidričevo nabrežje",
+    "NAZIV_KRATKO": "Kidričevo nabrežje",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Riva Boris Kidrič",
+    "SESTAVLJENA_SIFRA": 900060025
+  },
+  "bbox": [13.566474, 45.526319, 13.5677495, 45.5282012],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5677495, 45.5282012],
+      [13.5674786, 45.528036],
+      [13.5674482, 45.5279989],
+      [13.567303, 45.5277107],
+      [13.5671996, 45.5275052],
+      [13.5671329, 45.5273867],
+      [13.566474, 45.526319]
+    ]
+  }
+}

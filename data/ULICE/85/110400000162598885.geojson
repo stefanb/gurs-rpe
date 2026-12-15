@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162598885",
+    "SIFRA": 509,
+    "NAZIV": "Tekstilska ulica",
+    "NAZIV_KRATKO": "Tekstilska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200509
+  },
+  "bbox": [15.6737764, 46.5534155, 15.6754348, 46.5539029],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6737764, 46.5539029],
+      [15.6754348, 46.5534155]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161811297",
+    "SIFRA": 54,
+    "NAZIV": "Roška ulica",
+    "NAZIV_KRATKO": "Roška ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100054
+  },
+  "bbox": [14.5903649, 46.1393961, 14.5921867, 46.1401031],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5903649, 46.1393961],
+      [14.592132, 46.1395136],
+      [14.5921772, 46.1395228],
+      [14.5921867, 46.1399907],
+      [14.5921666, 46.1401031]
+    ]
+  }
+}

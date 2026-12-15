@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162148251",
+    "SIFRA": 660,
+    "NAZIV": "Murnikova ulica",
+    "NAZIV_KRATKO": "Murnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110660
+  },
+  "bbox": [14.4980568, 46.0439365, 14.4985343, 46.0455692],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4985343, 46.0455692],
+      [14.4985331, 46.0455652],
+      [14.4983961, 46.0450616],
+      [14.4981819, 46.044305],
+      [14.4980568, 46.0439365]
+    ]
+  }
+}

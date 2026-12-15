@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161900983",
+    "SIFRA": 73,
+    "NAZIV": "Ulica Alojza Valenčiča",
+    "NAZIV_KRATKO": "Ulica Alojza Valenčiča",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Alojz Valenčič",
+    "SESTAVLJENA_SIFRA": 400040073
+  },
+  "bbox": [13.6609629, 45.5305554, 13.6625485, 45.5311149],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6609629, 45.5305554],
+      [13.6617284, 45.5307361],
+      [13.6625485, 45.5311149]
+    ]
+  }
+}

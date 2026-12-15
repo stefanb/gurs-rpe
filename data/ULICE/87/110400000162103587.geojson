@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162103587",
+    "SIFRA": 1,
+    "NAZIV": "Arharjeva ulica",
+    "NAZIV_KRATKO": "Arharjeva ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090001
+  },
+  "bbox": [14.4025691, 46.1445012, 14.4035945, 46.1446021],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4035945, 46.1446021],
+      [14.4031003, 46.1445422],
+      [14.4025691, 46.1445012]
+    ]
+  }
+}

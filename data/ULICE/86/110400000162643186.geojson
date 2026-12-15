@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162643186",
+    "SIFRA": 10,
+    "NAZIV": "Ob Sloveniki",
+    "NAZIV_KRATKO": "Ob Sloveniki",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480147",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600100010
+  },
+  "bbox": [15.6586814, 46.4736765, 15.6603222, 46.4743255],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6603222, 46.4736765],
+      [15.6586814, 46.4743255]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161888915",
+    "SIFRA": 32,
+    "NAZIV": "Ulica IV. armije",
+    "NAZIV_KRATKO": "Ulica IV. armije",
+    "EID_OBCINA": "110200000110277170",
+    "EID_NASELJE": "110300000100970965",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 380150032
+  },
+  "bbox": [14.247724, 45.5615743, 14.2500616, 45.5624472],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.247724, 45.5615743],
+      [14.2500616, 45.5624472]
+    ]
+  }
+}

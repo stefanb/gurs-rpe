@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162151982",
+    "SIFRA": 418,
+    "NAZIV": "Kermaunerjeva ulica",
+    "NAZIV_KRATKO": "Kermaunerjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110418
+  },
+  "bbox": [14.5027407, 46.0297787, 14.5073457, 46.030474],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5027407, 46.0297787],
+      [14.5027468, 46.0297795],
+      [14.504318, 46.0300072],
+      [14.5054553, 46.0301774],
+      [14.5066028, 46.0303442],
+      [14.5073457, 46.030474]
+    ]
+  }
+}

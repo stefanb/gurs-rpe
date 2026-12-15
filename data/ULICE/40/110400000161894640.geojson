@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161894640",
+    "SIFRA": 40,
+    "NAZIV": "Muzčeva ulica",
+    "NAZIV_KRATKO": "Muzčeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Luka Muzec",
+    "SESTAVLJENA_SIFRA": 400040040
+  },
+  "bbox": [13.6601013, 45.5374086, 13.6602447, 45.5378971],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6601013, 45.5374086],
+      [13.6601014, 45.5374097],
+      [13.6601129, 45.5375694],
+      [13.6601502, 45.5376806],
+      [13.6602447, 45.5378971]
+    ]
+  }
+}

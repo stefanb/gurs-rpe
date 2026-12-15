@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162094810",
+    "SIFRA": 1467,
+    "NAZIV": "Zevnikova ulica",
+    "NAZIV_KRATKO": "Zevnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111467
+  },
+  "bbox": [14.4626792, 46.1103044, 14.4644411, 46.1103848],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4626792, 46.1103848],
+      [14.4636082, 46.1103428],
+      [14.4644411, 46.1103044]
+    ]
+  }
+}

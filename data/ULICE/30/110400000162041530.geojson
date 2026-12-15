@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162041530",
+    "SIFRA": 755,
+    "NAZIV": "Osenjakova ulica",
+    "NAZIV_KRATKO": "Osenjakova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110755
+  },
+  "bbox": [14.5614659, 46.0546425, 14.5614756, 46.055928],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5614756, 46.055928],
+      [14.5614659, 46.0546425]
+    ]
+  }
+}

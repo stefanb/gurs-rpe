@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162614591",
+    "SIFRA": 653,
+    "NAZIV": "Wilsonova ulica",
+    "NAZIV_KRATKO": "Wilsonova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200653
+  },
+  "bbox": [15.6627215, 46.561764, 15.6661213, 46.5618249],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6627215, 46.5618249],
+      [15.6640661, 46.5617993],
+      [15.6659099, 46.5617784],
+      [15.66601, 46.5617749],
+      [15.6661213, 46.561764]
+    ]
+  }
+}

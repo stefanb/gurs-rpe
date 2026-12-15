@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162323276",
+    "SIFRA": 188,
+    "NAZIV": "Žunkovičeva ulica",
+    "NAZIV_KRATKO": "Žunkovičeva ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160188
+  },
+  "bbox": [15.8552006, 46.3958414, 15.8565207, 46.3968748],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8552006, 46.3958414],
+      [15.8557992, 46.3963043],
+      [15.8565207, 46.3968748]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162523875",
+    "SIFRA": 58,
+    "NAZIV": "Župančičeva ulica",
+    "NAZIV_KRATKO": "Župančičeva ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380058
+  },
+  "bbox": [15.1680356, 46.2536657, 15.1703107, 46.2541139],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1680356, 46.2541139],
+      [15.1681265, 46.2540972],
+      [15.1689339, 46.2539487],
+      [15.16938, 46.2538565],
+      [15.1703107, 46.2536657]
+    ]
+  }
+}

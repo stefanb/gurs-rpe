@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162601937",
+    "SIFRA": 537,
+    "NAZIV": "Tyrševa ulica",
+    "NAZIV_KRATKO": "Tyrševa ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200537
+  },
+  "bbox": [15.6464544, 46.5603407, 15.6466087, 46.5639778],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6466087, 46.5603407],
+      [15.6465735, 46.5611735],
+      [15.6465384, 46.5619993],
+      [15.6464954, 46.5630132],
+      [15.6464544, 46.5639778]
+    ]
+  }
+}

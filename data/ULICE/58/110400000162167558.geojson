@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162167558",
+    "SIFRA": 17,
+    "NAZIV": "Jureša Cirila ulica",
+    "NAZIV_KRATKO": "Jureša Cirila ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340017
+  },
+  "bbox": [16.1948713, 46.5182652, 16.1955238, 46.5188464],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1948713, 46.5182652],
+      [16.1951553, 46.5185085],
+      [16.1951577, 46.5185107],
+      [16.195522, 46.5188447],
+      [16.1955238, 46.5188464]
+    ]
+  }
+}

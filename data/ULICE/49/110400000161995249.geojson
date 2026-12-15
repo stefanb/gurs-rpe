@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161995249",
+    "SIFRA": 1311,
+    "NAZIV": "Ulica Rezke Klopčič",
+    "NAZIV_KRATKO": "Ulica Rezke Klopčič",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111311
+  },
+  "bbox": [14.5102315, 46.0909793, 14.5122961, 46.0918588],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5122961, 46.0909793],
+      [14.5121548, 46.0910415],
+      [14.5118321, 46.0911871],
+      [14.5114459, 46.0913468],
+      [14.5107895, 46.0916363],
+      [14.5102315, 46.0918588]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162576998",
+    "SIFRA": 313,
+    "NAZIV": "Na soseski",
+    "NAZIV_KRATKO": "Na soseski",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200313
+  },
+  "bbox": [15.632555, 46.5382776, 15.6358878, 46.5393882],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.632555, 46.5393882],
+      [15.6339681, 46.5388671],
+      [15.6339985, 46.5388579],
+      [15.6352177, 46.5384834],
+      [15.6358878, 46.5382776]
+    ]
+  }
+}

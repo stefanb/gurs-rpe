@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162615309",
+    "SIFRA": 661,
+    "NAZIV": "Zagernikova ulica",
+    "NAZIV_KRATKO": "Zagernikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200661
+  },
+  "bbox": [15.6854901, 46.5417661, 15.6880254, 46.5422919],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6854901, 46.5417661],
+      [15.6877805, 46.5422919],
+      [15.6880254, 46.5419048]
+    ]
+  }
+}

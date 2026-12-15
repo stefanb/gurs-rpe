@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161993970",
+    "SIFRA": 1360,
+    "NAZIV": "Velikovška ulica",
+    "NAZIV_KRATKO": "Velikovška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-07-25",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111360
+  },
+  "bbox": [14.5037491, 46.0710678, 14.5058813, 46.0713258],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5058813, 46.0713258],
+      [14.5056533, 46.0712971],
+      [14.504612, 46.0711683],
+      [14.5038682, 46.0710752],
+      [14.5037491, 46.0710678]
+    ]
+  }
+}

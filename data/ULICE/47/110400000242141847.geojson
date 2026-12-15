@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242141847",
+    "SIFRA": 1558,
+    "NAZIV": "Madžarska ulica",
+    "NAZIV_KRATKO": "Madžarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111558
+  },
+  "bbox": [14.5446246, 46.0635403, 14.5468357, 46.0673214],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5446246, 46.0673214],
+      [14.5447859, 46.0670441],
+      [14.5456843, 46.0654983],
+      [14.5456861, 46.0654952],
+      [14.5468357, 46.0635403]
+    ]
+  }
+}

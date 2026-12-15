@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162607975",
+    "SIFRA": 592,
+    "NAZIV": "Ulica Rezike Zalaznik",
+    "NAZIV_KRATKO": "Ulica Rezike Zalaznik",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200592
+  },
+  "bbox": [15.6160928, 46.5493648, 15.6183998, 46.5508631],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6183998, 46.5493648],
+      [15.6178656, 46.5496919],
+      [15.6177801, 46.5497443],
+      [15.6170213, 46.5502448],
+      [15.616898, 46.5503262],
+      [15.6160928, 46.5508631]
+    ]
+  }
+}

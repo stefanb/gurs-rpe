@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152873",
+    "SIFRA": 980,
+    "NAZIV": "Razdevškova ulica",
+    "NAZIV_KRATKO": "Razdevškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-06-10",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110980
+  },
+  "bbox": [14.5014734, 46.0258125, 14.501719, 46.0269746],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5014734, 46.0269746],
+      [14.501475, 46.0269657],
+      [14.5015855, 46.0263886],
+      [14.501719, 46.0258125]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162090826",
+    "SIFRA": 1162,
+    "NAZIV": "Štrukljeva ulica",
+    "NAZIV_KRATKO": "Štrukljeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111162
+  },
+  "bbox": [14.4555299, 46.0998847, 14.4565964, 46.1015716],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4565964, 46.1015716],
+      [14.4558387, 46.100433],
+      [14.4555299, 46.0998847]
+    ]
+  }
+}

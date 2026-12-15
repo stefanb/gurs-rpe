@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162150075",
+    "SIFRA": 811,
+    "NAZIV": "Pod bresti",
+    "NAZIV_KRATKO": "Pod bresti",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110811
+  },
+  "bbox": [14.4877661, 46.03241, 14.4880875, 46.0337409],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4880875, 46.03241],
+      [14.4879806, 46.0328265],
+      [14.4878799, 46.0333197],
+      [14.4877661, 46.0337409]
+    ]
+  }
+}

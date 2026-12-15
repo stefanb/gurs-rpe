@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162085586",
+    "SIFRA": 656,
+    "NAZIV": "Mrharjeva ulica",
+    "NAZIV_KRATKO": "Mrharjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110656
+  },
+  "bbox": [14.4558186, 46.0997082, 14.4570721, 46.1014788],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4570721, 46.1014788],
+      [14.4567274, 46.1009553],
+      [14.4563046, 46.1003866],
+      [14.456065, 46.1000673],
+      [14.4558186, 46.0997082]
+    ]
+  }
+}

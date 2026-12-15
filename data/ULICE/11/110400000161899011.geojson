@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161899011",
+    "SIFRA": 99,
+    "NAZIV": "Verdijeva ulica",
+    "NAZIV_KRATKO": "Verdijeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Giuseppe Verdi",
+    "SESTAVLJENA_SIFRA": 400040099
+  },
+  "bbox": [13.6573651, 45.5383024, 13.6582008, 45.5383074],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6573651, 45.5383024],
+      [13.6582008, 45.5383074]
+    ]
+  }
+}

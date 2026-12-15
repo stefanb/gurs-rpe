@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162563582",
+    "SIFRA": 195,
+    "NAZIV": "Kodričeva ulica",
+    "NAZIV_KRATKO": "Kodričeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200195
+  },
+  "bbox": [15.6801824, 46.5258185, 15.6806219, 46.5282223],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6806219, 46.5282223],
+      [15.6801824, 46.5258185]
+    ]
+  }
+}

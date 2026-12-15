@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162168283",
+    "SIFRA": 25,
+    "NAZIV": "Miklošičev trg",
+    "NAZIV_KRATKO": "Miklošičev trg",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340025
+  },
+  "bbox": [16.1945917, 46.5179778, 16.1950137, 46.5183666],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1950137, 46.5179778],
+      [16.1949245, 46.518071],
+      [16.1948678, 46.518264],
+      [16.1946379, 46.5183666],
+      [16.1945917, 46.5183381]
+    ]
+  }
+}

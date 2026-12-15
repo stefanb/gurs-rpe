@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162019361",
+    "SIFRA": 742,
+    "NAZIV": "Obrežna steza",
+    "NAZIV_KRATKO": "Obrežna steza",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110742
+  },
+  "bbox": [14.5071474, 46.051572, 14.5073285, 46.0518359],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5071474, 46.0518359],
+      [14.5073285, 46.051572]
+    ]
+  }
+}

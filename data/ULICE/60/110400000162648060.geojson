@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162648060",
+    "SIFRA": 8,
+    "NAZIV": "K potoku",
+    "NAZIV_KRATKO": "K potoku",
+    "EID_OBCINA": "110200000110267965",
+    "EID_NASELJE": "110300000101480733",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 260050008
+  },
+  "bbox": [15.7569135, 46.5029637, 15.7587481, 46.5035526],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7569135, 46.5035526],
+      [15.7574595, 46.5034127],
+      [15.758015, 46.5032286],
+      [15.7587481, 46.5029637]
+    ]
+  }
+}

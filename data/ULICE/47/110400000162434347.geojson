@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162434347",
+    "SIFRA": 18,
+    "NAZIV": "Ilirska ulica",
+    "NAZIV_KRATKO": "Ilirska ulica",
+    "EID_OBCINA": "110200000110274664",
+    "EID_NASELJE": "110300000101359820",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1200920018
+  },
+  "bbox": [15.419928, 46.2006227, 15.4199421, 46.2014529],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4199421, 46.2006227],
+      [15.419928, 46.2014529]
+    ]
+  }
+}

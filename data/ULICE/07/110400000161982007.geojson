@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161982007",
+    "SIFRA": 304,
+    "NAZIV": "Grassellijeva ulica",
+    "NAZIV_KRATKO": "Grassellijeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-11-15",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110304
+  },
+  "bbox": [14.5160487, 46.065046, 14.5174509, 46.0659087],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5160487, 46.065046],
+      [14.5164275, 46.0652861],
+      [14.5170656, 46.0656791],
+      [14.5173916, 46.0658739],
+      [14.5174509, 46.0659087]
+    ]
+  }
+}

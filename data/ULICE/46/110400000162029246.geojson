@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162029246",
+    "SIFRA": 1472,
+    "NAZIV": "Znamenjska ulica",
+    "NAZIV_KRATKO": "Znamenjska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111472
+  },
+  "bbox": [14.5122715, 46.0520479, 14.5124717, 46.0523759],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5122715, 46.0520479],
+      [14.5123717, 46.0521973],
+      [14.5124717, 46.0523759]
+    ]
+  }
+}

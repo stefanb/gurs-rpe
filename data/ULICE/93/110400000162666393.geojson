@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162666393",
+    "SIFRA": 63,
+    "NAZIV": "Ulica Norberta Vebra",
+    "NAZIV_KRATKO": "Ulica Norberta Vebra",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160063
+  },
+  "bbox": [15.506909, 46.5405185, 15.5077564, 46.5418066],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5077564, 46.5405185],
+      [15.5073306, 46.5412168],
+      [15.506909, 46.5418066]
+    ]
+  }
+}

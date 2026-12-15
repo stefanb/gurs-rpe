@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162089570",
+    "SIFRA": 973,
+    "NAZIV": "Putrihova ulica",
+    "NAZIV_KRATKO": "Putrihova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110973
+  },
+  "bbox": [14.4652754, 46.1148998, 14.4663246, 46.1160225],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4652754, 46.1148998],
+      [14.4656345, 46.1152678],
+      [14.4657047, 46.1153441],
+      [14.4658903, 46.115546],
+      [14.4661533, 46.1158047],
+      [14.4663246, 46.1160225]
+    ]
+  }
+}

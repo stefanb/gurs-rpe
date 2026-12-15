@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161831998",
+    "SIFRA": 1,
+    "NAZIV": "Bistriška ulica",
+    "NAZIV_KRATKO": "Bistriška ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100913817",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230260001
+  },
+  "bbox": [14.5997225, 46.167766, 14.603327, 46.1678522],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5997225, 46.167766],
+      [14.6003654, 46.1677753],
+      [14.6016564, 46.1678113],
+      [14.6025625, 46.167839],
+      [14.6030081, 46.1678441],
+      [14.603327, 46.1678522]
+    ]
+  }
+}

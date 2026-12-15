@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162553351",
+    "SIFRA": 101,
+    "NAZIV": "Gallusova ulica",
+    "NAZIV_KRATKO": "Gallusova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200101
+  },
+  "bbox": [15.6683428, 46.5508388, 15.670553, 46.5514773],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6683428, 46.5514773],
+      [15.6690915, 46.5512611],
+      [15.6697674, 46.5510658],
+      [15.670553, 46.5508388]
+    ]
+  }
+}

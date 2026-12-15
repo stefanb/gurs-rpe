@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162327004",
+    "SIFRA": 151,
+    "NAZIV": "Ulica Anice Kolarič",
+    "NAZIV_KRATKO": "Ulica Anice Kolarič",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160151
+  },
+  "bbox": [15.8861905, 46.4294058, 15.8869107, 46.4297785],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.8866125, 46.4294058],
+        [15.8865629, 46.4297783],
+        [15.8861905, 46.4297173]
+      ],
+      [
+        [15.8865629, 46.4297783],
+        [15.8869107, 46.4297785]
+      ]
+    ]
+  }
+}

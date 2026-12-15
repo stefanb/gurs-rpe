@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162039559",
+    "SIFRA": 734,
+    "NAZIV": "Ob sotočju",
+    "NAZIV_KRATKO": "Ob sotočju",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110734
+  },
+  "bbox": [14.541276, 46.0529504, 14.5431307, 46.0539657],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5431307, 46.0529504],
+      [14.541276, 46.0539657]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162106176",
+    "SIFRA": 24,
+    "NAZIV": "Hrastarjeva ulica",
+    "NAZIV_KRATKO": "Hrastarjeva ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090024
+  },
+  "bbox": [14.4118406, 46.1320889, 14.4130792, 46.1324392],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4130792, 46.1320889],
+      [14.412822, 46.1321537],
+      [14.4126029, 46.1322119],
+      [14.4122788, 46.1323226],
+      [14.4118406, 46.1324392]
+    ]
+  }
+}

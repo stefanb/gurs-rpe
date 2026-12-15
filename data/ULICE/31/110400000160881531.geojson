@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000160881531",
+    "SIFRA": 24,
+    "NAZIV": "Ulica Marjana Nemca",
+    "NAZIV_KRATKO": "Ulica Marjana Nemca",
+    "EID_OBCINA": "110200000110280554",
+    "EID_NASELJE": "110300000101064511",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 990150024
+  },
+  "bbox": [15.1616473, 46.0657009, 15.1633695, 46.0658592],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1633695, 46.0657009],
+      [15.1629911, 46.065724],
+      [15.1627071, 46.0657488],
+      [15.1623975, 46.0657804],
+      [15.1619378, 46.0658233],
+      [15.1616473, 46.0658592]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161896181",
+    "SIFRA": 58,
+    "NAZIV": "Spinčičeva ulica",
+    "NAZIV_KRATKO": "Spinčičeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Vekoslav Spinčič",
+    "SESTAVLJENA_SIFRA": 400040058
+  },
+  "bbox": [13.6577388, 45.5385202, 13.658133, 45.5385908],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6577388, 45.5385202],
+      [13.6578554, 45.5385522],
+      [13.658133, 45.5385908]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162327772",
+    "SIFRA": 38,
+    "NAZIV": "Hermanova ulica",
+    "NAZIV_KRATKO": "Hermanova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160038
+  },
+  "bbox": [15.8929975, 46.4161829, 15.8943911, 46.4163423],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8929975, 46.4163423],
+      [15.8931312, 46.4163041],
+      [15.893292, 46.4162905],
+      [15.8934174, 46.4162895],
+      [15.8937121, 46.4162563],
+      [15.8943911, 46.4161829]
+    ]
+  }
+}

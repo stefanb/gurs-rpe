@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162548781",
+    "SIFRA": 62,
+    "NAZIV": "Črtomirova ulica",
+    "NAZIV_KRATKO": "Črtomirova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200062
+  },
+  "bbox": [15.6350651, 46.5546874, 15.635717, 46.5560039],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.635717, 46.5560039],
+      [15.6350651, 46.5546874]
+    ]
+  }
+}

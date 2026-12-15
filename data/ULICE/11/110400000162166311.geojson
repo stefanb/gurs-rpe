@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162166311",
+    "SIFRA": 3,
+    "NAZIV": "Bratov Pihlar ulica",
+    "NAZIV_KRATKO": "Bratov Pihlar ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340003
+  },
+  "bbox": [16.2033998, 46.5144676, 16.2064103, 46.5160047],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [16.2033998, 46.5160047],
+        [16.2034038, 46.5160027],
+        [16.2057917, 46.5147933],
+        [16.2064103, 46.5144676]
+      ],
+      [
+        [16.2050523, 46.5151663],
+        [16.2047871, 46.5149274]
+      ]
+    ]
+  }
+}

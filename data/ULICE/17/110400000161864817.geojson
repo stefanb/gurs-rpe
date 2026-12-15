@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161864817",
+    "SIFRA": 20,
+    "NAZIV": "Kajuhov dvor",
+    "NAZIV_KRATKO": "Kajuhov dvor",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170020
+  },
+  "bbox": [14.6578736, 45.9595561, 14.6582519, 45.9598398],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6582519, 45.9597298],
+      [14.6580049, 45.9595561],
+      [14.6578736, 45.959623],
+      [14.6580858, 45.9598398]
+    ]
+  }
+}

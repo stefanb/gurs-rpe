@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162367562",
+    "SIFRA": 15,
+    "NAZIV": "Ljubljanska cesta",
+    "NAZIV_KRATKO": "Ljubljanska cesta",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640015
+  },
+  "bbox": [14.7237716, 45.7396316, 14.7261162, 45.7410957],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.7261162, 45.7396316],
+        [14.7256199, 45.7399207]
+      ],
+      [
+        [14.7256199, 45.7399207],
+        [14.7237716, 45.7410957]
+      ]
+    ]
+  }
+}

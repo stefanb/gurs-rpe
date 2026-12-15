@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161893246",
+    "SIFRA": 26,
+    "NAZIV": "Kocjančičeva ulica",
+    "NAZIV_KRATKO": "Kocjančičeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Vincenc Kocjančič",
+    "SESTAVLJENA_SIFRA": 400040026
+  },
+  "bbox": [13.6577081, 45.5380069, 13.6580992, 45.5380142],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6580992, 45.5380115],
+      [13.6578549, 45.5380142],
+      [13.6577081, 45.5380069]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161858926",
+    "SIFRA": 23,
+    "NAZIV": "Kolodvorska cesta",
+    "NAZIV_KRATKO": "Kolodvorska cesta",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170023
+  },
+  "bbox": [14.6530039, 45.9562353, 14.6554433, 45.9571609],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6554433, 45.9571609],
+      [14.6551904, 45.957042],
+      [14.6543772, 45.9567533],
+      [14.6530039, 45.9562353]
+    ]
+  }
+}

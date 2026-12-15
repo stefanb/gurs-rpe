@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162279270",
+    "SIFRA": 6,
+    "NAZIV": "Geršakova ulica",
+    "NAZIV_KRATKO": "Geršakova ulica",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410006
+  },
+  "bbox": [16.1565746, 46.4087287, 16.1567173, 46.4092629],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1565746, 46.4087287],
+      [16.1567173, 46.4092629]
+    ]
+  }
+}

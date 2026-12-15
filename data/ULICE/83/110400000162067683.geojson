@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162067683",
+    "SIFRA": 572,
+    "NAZIV": "Lubejeva ulica",
+    "NAZIV_KRATKO": "Lubejeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110572
+  },
+  "bbox": [14.4801614, 46.0733781, 14.4815523, 46.0736342],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4815523, 46.0733781],
+      [14.4801614, 46.0736342]
+    ]
+  }
+}

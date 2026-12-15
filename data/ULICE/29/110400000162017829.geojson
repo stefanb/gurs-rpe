@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162017829",
+    "SIFRA": 618,
+    "NAZIV": "Medarska ulica",
+    "NAZIV_KRATKO": "Medarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110618
+  },
+  "bbox": [14.5072948, 46.0504436, 14.5074911, 46.0507342],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5072948, 46.0507342],
+      [14.5073305, 46.0506787],
+      [14.5073787, 46.0506089],
+      [14.507443, 46.0505097],
+      [14.5074911, 46.0504436]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162509296",
+    "SIFRA": 71,
+    "NAZIV": "Vrtnarija",
+    "NAZIV_KRATKO": "Vrtnarija",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190071
+  },
+  "bbox": [14.3030161, 45.9746696, 14.3047584, 45.9754844],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3047584, 45.9746696],
+      [14.3046904, 45.9747192],
+      [14.3030161, 45.9754844]
+    ]
+  }
+}

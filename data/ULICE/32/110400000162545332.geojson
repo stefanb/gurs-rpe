@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162545332",
+    "SIFRA": 31,
+    "NAZIV": "Bloudkova ulica",
+    "NAZIV_KRATKO": "Bloudkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200031
+  },
+  "bbox": [15.6890311, 46.540859, 15.6899802, 46.5422917],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6890311, 46.5422917],
+      [15.6893086, 46.541915],
+      [15.6893958, 46.5417871],
+      [15.6895247, 46.5415784],
+      [15.6899802, 46.540859]
+    ]
+  }
+}

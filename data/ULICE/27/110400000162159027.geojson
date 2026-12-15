@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162159027",
+    "SIFRA": 1139,
+    "NAZIV": "Škofova ulica",
+    "NAZIV_KRATKO": "Škofova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111139
+  },
+  "bbox": [14.4511792, 46.0485518, 14.4525171, 46.0492123],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4511792, 46.0485518],
+      [14.4516041, 46.0487446],
+      [14.4520992, 46.0489989],
+      [14.4525171, 46.0492123]
+    ]
+  }
+}

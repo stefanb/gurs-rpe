@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162486149",
+    "SIFRA": 13,
+    "NAZIV": "Cesta IV",
+    "NAZIV_KRATKO": "Cesta IV",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240013
+  },
+  "bbox": [15.1244377, 46.3560858, 15.1271653, 46.3581609],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1271653, 46.3560858],
+      [15.1244377, 46.3581609]
+    ]
+  }
+}

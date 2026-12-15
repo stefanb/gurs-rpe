@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162032034",
+    "SIFRA": 120,
+    "NAZIV": "Cesta na Obrije",
+    "NAZIV_KRATKO": "Cesta na Obrije",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110120
+  },
+  "bbox": [14.5508089, 46.0784128, 14.5516358, 46.0793144],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5508089, 46.0784128],
+      [14.5516248, 46.0793023],
+      [14.5516358, 46.0793144]
+    ]
+  }
+}

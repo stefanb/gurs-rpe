@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162522554",
+    "SIFRA": 35,
+    "NAZIV": "Roševa ulica",
+    "NAZIV_KRATKO": "Roševa ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380035
+  },
+  "bbox": [15.1558729, 46.2538381, 15.1574587, 46.2540494],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1558729, 46.2540494],
+      [15.1565824, 46.2539706],
+      [15.1567268, 46.2539238],
+      [15.157272, 46.2538557],
+      [15.1574587, 46.2538381]
+    ]
+  }
+}

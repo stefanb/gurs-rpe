@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161923506",
+    "SIFRA": 68,
+    "NAZIV": "Rozmanova ulica",
+    "NAZIV_KRATKO": "Rozmanova ulica",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230068
+  },
+  "bbox": [14.599966, 46.2163857, 14.6026382, 46.2172035],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6026382, 46.2163857],
+      [14.6013728, 46.2167793],
+      [14.6006603, 46.217007],
+      [14.599966, 46.2172035]
+    ]
+  }
+}

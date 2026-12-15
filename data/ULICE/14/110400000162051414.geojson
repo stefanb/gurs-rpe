@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162051414",
+    "SIFRA": 853,
+    "NAZIV": "Polje, cesta III",
+    "NAZIV_KRATKO": "Polje, cesta III",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110853
+  },
+  "bbox": [14.5757283, 46.0552209, 14.5769977, 46.0559171],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5757283, 46.0559171],
+      [14.5769977, 46.0552209]
+    ]
+  }
+}

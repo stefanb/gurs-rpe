@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162497260",
+    "SIFRA": 9,
+    "NAZIV": "Cesta Osvobodilne fronte",
+    "NAZIV_KRATKO": "Cesta Osvobodilne fronte",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020009
+  },
+  "bbox": [14.3659508, 46.011329, 14.3682997, 46.0124658],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3682997, 46.0113598],
+      [14.3680016, 46.011341],
+      [14.3675664, 46.011329],
+      [14.367137, 46.0114229],
+      [14.3668172, 46.011604],
+      [14.3663771, 46.0120301],
+      [14.3659508, 46.0124658]
+    ]
+  }
+}

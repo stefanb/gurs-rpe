@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161899524",
+    "SIFRA": 19,
+    "NAZIV": "Gubčeva ulica",
+    "NAZIV_KRATKO": "Gubčeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Matija Gubec",
+    "SESTAVLJENA_SIFRA": 400040019
+  },
+  "bbox": [13.6604417, 45.5409318, 13.6605363, 45.5418191],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6605363, 45.5409318],
+      [13.6605029, 45.5415667],
+      [13.6604424, 45.5418165],
+      [13.6604417, 45.5418191]
+    ]
+  }
+}

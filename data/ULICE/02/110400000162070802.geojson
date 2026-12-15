@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162070802",
+    "SIFRA": 846,
+    "NAZIV": "Polakova ulica",
+    "NAZIV_KRATKO": "Polakova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110846
+  },
+  "bbox": [14.5000895, 46.0625731, 14.5002875, 46.0641173],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5002875, 46.0625731],
+      [14.5002072, 46.0633488],
+      [14.5000895, 46.0641173]
+    ]
+  }
+}

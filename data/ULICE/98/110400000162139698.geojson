@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162139698",
+    "SIFRA": 1089,
+    "NAZIV": "Spodnji Rudnik V",
+    "NAZIV_KRATKO": "Spodnji Rudnik V",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111089
+  },
+  "bbox": [14.5410425, 46.0223941, 14.5417423, 46.0233954],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5410425, 46.0233954],
+      [14.5410557, 46.0233765],
+      [14.5417423, 46.0223941]
+    ]
+  }
+}

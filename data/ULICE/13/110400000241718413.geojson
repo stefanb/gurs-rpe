@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241718413",
+    "SIFRA": 1544,
+    "NAZIV": "Torkarjeva ulica",
+    "NAZIV_KRATKO": "Torkarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111544
+  },
+  "bbox": [14.5303081, 46.0643536, 14.5335401, 46.0659478],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5303081, 46.0643536],
+      [14.5312448, 46.0648157],
+      [14.5322806, 46.0653266],
+      [14.5335401, 46.0659478]
+    ]
+  }
+}

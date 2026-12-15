@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161807428",
+    "SIFRA": 18,
+    "NAZIV": "Ješetova ulica",
+    "NAZIV_KRATKO": "Ješetova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100018
+  },
+  "bbox": [14.6008057, 46.144207, 14.6016579, 46.14511],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6008057, 46.144207],
+      [14.6016579, 46.14511]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000148336335",
+    "SIFRA": 11,
+    "NAZIV": "Ulica Josipine Turnograjske",
+    "NAZIV_KRATKO": "Ulica Josipine Turnograjske",
+    "EID_OBCINA": "110200000110272379",
+    "EID_NASELJE": "110300000101031346",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 950100011
+  },
+  "bbox": [14.4237564, 46.3004427, 14.424221, 46.3017313],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.424221, 46.3017313],
+      [14.4241482, 46.3015165],
+      [14.4237564, 46.3004427]
+    ]
+  }
+}

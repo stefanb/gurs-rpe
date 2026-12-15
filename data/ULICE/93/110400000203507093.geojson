@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000203507093",
+    "SIFRA": 95,
+    "NAZIV": "Ulica Alenke Gerlovič",
+    "NAZIV_KRATKO": "Ulica Alenke Gerlovič",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120095
+  },
+  "bbox": [15.595936, 45.9097942, 15.5975788, 45.9115149],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.595936, 45.9115149],
+      [15.5969154, 45.910348],
+      [15.5972244, 45.9100047],
+      [15.5975788, 45.9097942]
+    ]
+  }
+}

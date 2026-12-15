@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162092798",
+    "SIFRA": 1246,
+    "NAZIV": "Ulica bratov Miklič",
+    "NAZIV_KRATKO": "Ulica bratov Miklič",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111246
+  },
+  "bbox": [14.4672457, 46.113994, 14.468595, 46.1154748],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4672457, 46.113994],
+      [14.4678536, 46.1146425],
+      [14.4683695, 46.115221],
+      [14.468595, 46.1154748]
+    ]
+  }
+}

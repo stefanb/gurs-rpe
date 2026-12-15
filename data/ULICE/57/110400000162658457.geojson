@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162658457",
+    "SIFRA": 5,
+    "NAZIV": "Buhmajstrova ulica",
+    "NAZIV_KRATKO": "Buhmajstrova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160005
+  },
+  "bbox": [15.5152529, 46.5404519, 15.5155352, 46.5413376],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5155352, 46.5404519],
+      [15.515363, 46.5408885],
+      [15.5153578, 46.5409348],
+      [15.5153649, 46.5410945],
+      [15.5152529, 46.5413376]
+    ]
+  }
+}

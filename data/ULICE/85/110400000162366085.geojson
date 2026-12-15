@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162366085",
+    "SIFRA": 10,
+    "NAZIV": "Ulica Petra Kozine",
+    "NAZIV_KRATKO": "Ulica Petra Kozine",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101281883",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040130010
+  },
+  "bbox": [14.7546351, 45.7077472, 14.7569188, 45.7081664],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7569188, 45.7077472],
+      [14.7560313, 45.707917],
+      [14.7552578, 45.7080622],
+      [14.7546442, 45.7081649],
+      [14.7546351, 45.7081664]
+    ]
+  }
+}

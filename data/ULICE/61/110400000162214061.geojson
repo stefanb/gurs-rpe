@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162214061",
+    "SIFRA": 71,
+    "NAZIV": "Ulica Nikole Tesla",
+    "NAZIV_KRATKO": "Ulica Nikole Tesla",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060071
+  },
+  "bbox": [16.1642366, 46.6573541, 16.1652237, 46.6583894],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1650579, 46.6583894],
+      [16.164984, 46.658078],
+      [16.1643976, 46.6581372],
+      [16.1642366, 46.6575238],
+      [16.1652237, 46.6573541]
+    ]
+  }
+}

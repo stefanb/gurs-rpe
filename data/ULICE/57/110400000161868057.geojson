@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161868057",
+    "SIFRA": 24,
+    "NAZIV": "Ulica Viktorja Koleša",
+    "NAZIV_KRATKO": "Ulica Viktorja Koleša",
+    "EID_OBCINA": "110200000110269151",
+    "EID_NASELJE": "110300000100942675",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 390320024
+  },
+  "bbox": [14.8067248, 45.9392609, 14.8095266, 45.9398766],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8067248, 45.9392609],
+      [14.8095266, 45.9398766]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201600551",
+    "SIFRA": 176,
+    "NAZIV": "Osredek",
+    "NAZIV_KRATKO": "Osredek",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320176
+  },
+  "bbox": [15.186303, 45.7977462, 15.1894469, 45.7980021],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.186303, 45.7977462],
+      [15.1894469, 45.7980021]
+    ]
+  }
+}

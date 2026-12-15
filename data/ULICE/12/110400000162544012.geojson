@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544012",
+    "SIFRA": 19,
+    "NAZIV": "Beloruska ulica",
+    "NAZIV_KRATKO": "Beloruska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200019
+  },
+  "bbox": [15.6474602, 46.5381278, 15.6511804, 46.5396537],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6474602, 46.5396537],
+      [15.6478942, 46.5395718],
+      [15.6482099, 46.5394906],
+      [15.6484895, 46.5393996],
+      [15.6487977, 46.5392835],
+      [15.6511804, 46.5381278]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161839116",
+    "SIFRA": 15,
+    "NAZIV": "Liparjeva ulica",
+    "NAZIV_KRATKO": "Liparjeva ulica",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010015
+  },
+  "bbox": [14.5546993, 46.1315638, 14.5556002, 46.132152],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5546993, 46.1315638],
+      [14.5552921, 46.131928],
+      [14.5556002, 46.132152]
+    ]
+  }
+}

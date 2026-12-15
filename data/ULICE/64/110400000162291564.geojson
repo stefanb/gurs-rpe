@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162291564",
+    "SIFRA": 56,
+    "NAZIV": "Tomažičeva ulica",
+    "NAZIV_KRATKO": "Tomažičeva ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Pinko Tomažič",
+    "SESTAVLJENA_SIFRA": 900060056
+  },
+  "bbox": [13.5667437, 45.5284464, 13.5670978, 45.5286486],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5670978, 45.5284464],
+      [13.5670064, 45.5284875],
+      [13.5669053, 45.5285504],
+      [13.5668187, 45.5286034],
+      [13.5667437, 45.5286486]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161833341",
+    "SIFRA": 11,
+    "NAZIV": "Ravnikarjeva ulica",
+    "NAZIV_KRATKO": "Ravnikarjeva ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100915275",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230300011
+  },
+  "bbox": [14.6130661, 46.1758766, 14.6149193, 46.1763817],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6149193, 46.1759074],
+      [14.6147866, 46.1763817],
+      [14.6130661, 46.1758766]
+    ]
+  }
+}

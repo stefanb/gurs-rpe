@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241717100",
+    "SIFRA": 1538,
+    "NAZIV": "Leskovičeva ulica",
+    "NAZIV_KRATKO": "Leskovičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111538
+  },
+  "bbox": [14.5720436, 46.0778523, 14.5725112, 46.0788714],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5720436, 46.0778523],
+      [14.5721559, 46.0781346],
+      [14.5723494, 46.0785481],
+      [14.5725112, 46.0788714]
+    ]
+  }
+}

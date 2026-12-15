@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161732824",
+    "SIFRA": 4,
+    "NAZIV": "Cesta 18. aprila",
+    "NAZIV_KRATKO": "Cesta 18. aprila",
+    "EID_OBCINA": "110200000110276362",
+    "EID_NASELJE": "110300000100844822",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1360180004
+  },
+  "bbox": [13.9595061, 45.8454321, 13.9616858, 45.8455155],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9616858, 45.8455155],
+      [13.9606241, 45.8454717],
+      [13.9595061, 45.8454321]
+    ]
+  }
+}

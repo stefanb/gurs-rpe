@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162028438",
+    "SIFRA": 1426,
+    "NAZIV": "Vrhovčeva ulica",
+    "NAZIV_KRATKO": "Vrhovčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111426
+  },
+  "bbox": [14.5169246, 46.0538572, 14.5190508, 46.0539004],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5169246, 46.0538626],
+      [14.5175133, 46.0538572],
+      [14.5181107, 46.0538781],
+      [14.5190508, 46.0539004]
+    ]
+  }
+}

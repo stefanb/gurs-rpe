@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154519048",
+    "SIFRA": 28,
+    "NAZIV": "Na bregu",
+    "NAZIV_KRATKO": "Na bregu",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046534",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540850028
+  },
+  "bbox": [15.488857, 45.961706, 15.4895353, 45.9620121],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.488857, 45.9620121],
+      [15.4892083, 45.9618465],
+      [15.4895353, 45.961706]
+    ]
+  }
+}

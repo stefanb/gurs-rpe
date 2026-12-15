@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161738433",
+    "SIFRA": 25,
+    "NAZIV": "Holyjeva steza",
+    "NAZIV_KRATKO": "Holyjeva steza",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120025
+  },
+  "bbox": [15.590941, 45.906355, 15.591715, 45.906493],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.591715, 45.906493],
+      [15.5915418, 45.9064618],
+      [15.5913059, 45.9063731],
+      [15.5911694, 45.906355],
+      [15.590941, 45.9063578]
+    ]
+  }
+}

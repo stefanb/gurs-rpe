@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161861805",
+    "SIFRA": 67,
+    "NAZIV": "Veselova cesta III",
+    "NAZIV_KRATKO": "Veselova cesta III",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170067
+  },
+  "bbox": [14.6571263, 45.9545845, 14.6574965, 45.955306],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6571263, 45.955306],
+      [14.6572257, 45.9550667],
+      [14.6572747, 45.9549464],
+      [14.6573931, 45.9547784],
+      [14.6574965, 45.9545845]
+    ]
+  }
+}

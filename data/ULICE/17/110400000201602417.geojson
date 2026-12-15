@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201602417",
+    "SIFRA": 185,
+    "NAZIV": "Dularjeva ulica",
+    "NAZIV_KRATKO": "Dularjeva ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320185
+  },
+  "bbox": [15.1463655, 45.7942256, 15.1468161, 45.7949906],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1463655, 45.7942256],
+      [15.1468161, 45.7949906]
+    ]
+  }
+}

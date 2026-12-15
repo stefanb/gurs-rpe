@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161892438",
+    "SIFRA": 15,
+    "NAZIV": "Gorkijeva ulica",
+    "NAZIV_KRATKO": "Gorkijeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Maksim Gorki",
+    "SESTAVLJENA_SIFRA": 400040015
+  },
+  "bbox": [13.6592939, 45.5359441, 13.6597547, 45.5365098],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6597547, 45.5365098],
+      [13.6592939, 45.5359441]
+    ]
+  }
+}

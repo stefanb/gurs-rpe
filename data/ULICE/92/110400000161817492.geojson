@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161817492",
+    "SIFRA": 6,
+    "NAZIV": "Emonska I. ulica",
+    "NAZIV_KRATKO": "Emonska I. ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100908908",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230160006
+  },
+  "bbox": [14.6181365, 46.1200323, 14.6192886, 46.1207418],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6181365, 46.1200323],
+      [14.6182631, 46.1201315],
+      [14.6189285, 46.120532],
+      [14.6192886, 46.1207418]
+    ]
+  }
+}

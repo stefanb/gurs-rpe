@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162218138",
+    "SIFRA": 3,
+    "NAZIV": "Delavski trg",
+    "NAZIV_KRATKO": "Delavski trg",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101172322",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440050003
+  },
+  "bbox": [13.6135422, 46.0525382, 13.6137687, 46.0527665],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6135495, 46.0527615],
+      [13.6137594, 46.0527665],
+      [13.6137687, 46.0525382],
+      [13.6135625, 46.0525383],
+      [13.6135422, 46.0527588]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161828424",
+    "SIFRA": 3,
+    "NAZIV": "Čebulovna ulica",
+    "NAZIV_KRATKO": "Čebulovna ulica",
+    "EID_OBCINA": "110200000110271215",
+    "EID_NASELJE": "110300000100912090",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 770190003
+  },
+  "bbox": [14.7452259, 46.1365923, 14.7463219, 46.1370231],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7463219, 46.1365923],
+      [14.745635, 46.1368892],
+      [14.7452259, 46.1370231]
+    ]
+  }
+}

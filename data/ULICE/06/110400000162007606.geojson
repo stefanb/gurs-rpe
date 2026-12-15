@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162007606",
+    "SIFRA": 1433,
+    "NAZIV": "Vurnikova ulica",
+    "NAZIV_KRATKO": "Vurnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111433
+  },
+  "bbox": [14.5135603, 46.0621235, 14.5163821, 46.0626475],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5135603, 46.0621235],
+      [14.5148794, 46.0623851],
+      [14.5150405, 46.0623935],
+      [14.515133, 46.0623983],
+      [14.5163821, 46.0626475]
+    ]
+  }
+}

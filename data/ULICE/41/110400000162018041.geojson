@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162018041",
+    "SIFRA": 627,
+    "NAZIV": "Merosodna ulica",
+    "NAZIV_KRATKO": "Merosodna ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110627
+  },
+  "bbox": [14.5063502, 46.0440778, 14.5070311, 46.0442065],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5070311, 46.0442065],
+      [14.5068469, 46.0441558],
+      [14.5066865, 46.0441054],
+      [14.5063502, 46.0440778]
+    ]
+  }
+}

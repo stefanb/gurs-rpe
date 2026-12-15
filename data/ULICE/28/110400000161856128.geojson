@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161856128",
+    "SIFRA": 27,
+    "NAZIV": "Poljska pot",
+    "NAZIV_KRATKO": "Poljska pot",
+    "EID_OBCINA": "110200000110272536",
+    "EID_NASELJE": "110300000100933179",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1000140027
+  },
+  "bbox": [16.0410629, 46.6334716, 16.0416631, 46.6340459],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.0410629, 46.6340459],
+      [16.0410637, 46.6340452],
+      [16.0412227, 46.6338783],
+      [16.0416631, 46.6334716]
+    ]
+  }
+}

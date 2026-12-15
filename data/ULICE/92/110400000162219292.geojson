@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162219292",
+    "SIFRA": 12,
+    "NAZIV": "Ulica Zalog",
+    "NAZIV_KRATKO": "Ulica Zalog",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101172322",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440050012
+  },
+  "bbox": [13.6121966, 46.0519959, 13.6130424, 46.0523761],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6130424, 46.0523761],
+      [13.6128647, 46.052342],
+      [13.6125475, 46.0521715],
+      [13.6121966, 46.0519959]
+    ]
+  }
+}

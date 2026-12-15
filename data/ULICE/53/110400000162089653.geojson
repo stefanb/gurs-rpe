@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162089653",
+    "SIFRA": 1001,
+    "NAZIV": "Romavhova ulica",
+    "NAZIV_KRATKO": "Romavhova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111001
+  },
+  "bbox": [14.4648066, 46.1157303, 14.4661486, 46.1158136],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4648066, 46.1157303],
+      [14.4661486, 46.1158136]
+    ]
+  }
+}

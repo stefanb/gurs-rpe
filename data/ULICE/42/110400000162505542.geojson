@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162505542",
+    "SIFRA": 15,
+    "NAZIV": "Kolesarska pot",
+    "NAZIV_KRATKO": "Kolesarska pot",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190015
+  },
+  "bbox": [14.2880129, 45.9643961, 14.2880974, 45.9654947],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2880974, 45.9643961],
+      [14.2880129, 45.9654947]
+    ]
+  }
+}

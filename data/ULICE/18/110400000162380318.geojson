@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162380318",
+    "SIFRA": 2,
+    "NAZIV": "Brkinska ulica",
+    "NAZIV_KRATKO": "Brkinska ulica",
+    "EID_OBCINA": "110200000110277097",
+    "EID_NASELJE": "110300000101311466",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 350140002
+  },
+  "bbox": [13.9386897, 45.6094914, 13.9394368, 45.6105638],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9389224, 45.6094914],
+      [13.9386897, 45.6098462],
+      [13.9394368, 45.6105638]
+    ]
+  }
+}

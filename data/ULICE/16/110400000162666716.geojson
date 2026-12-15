@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162666716",
+    "SIFRA": 4,
+    "NAZIV": "Gasilska ulica",
+    "NAZIV_KRATKO": "Gasilska ulica",
+    "EID_OBCINA": "110200000214279007",
+    "EID_NASELJE": "110300000101492159",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1780050004
+  },
+  "bbox": [15.491197, 46.5505392, 15.4917277, 46.5519239],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4917277, 46.5505392],
+      [15.4912528, 46.5515342],
+      [15.4912085, 46.5516342],
+      [15.491197, 46.5517049],
+      [15.4912251, 46.5518087],
+      [15.4912749, 46.5519239]
+    ]
+  }
+}

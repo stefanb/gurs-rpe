@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162602406",
+    "SIFRA": 542,
+    "NAZIV": "Ulica Berte Bukšek",
+    "NAZIV_KRATKO": "Ulica Berte Bukšek",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200542
+  },
+  "bbox": [15.6575375, 46.5653372, 15.6575916, 46.5662385],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6575375, 46.5653372],
+      [15.6575916, 46.5662385]
+    ]
+  }
+}

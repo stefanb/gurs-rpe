@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000208913866",
+    "SIFRA": 38,
+    "NAZIV": "Ulica Mirka Havlasa",
+    "NAZIV_KRATKO": "Ulica Mirka Havlasa",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410038
+  },
+  "bbox": [16.1571315, 46.4023563, 16.1592788, 46.4042442],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [16.1585186, 46.4023563],
+        [16.1589105, 46.4031271],
+        [16.1592788, 46.4037797],
+        [16.1572253, 46.4042442]
+      ],
+      [
+        [16.1589001, 46.4031297],
+        [16.1571315, 46.4035343]
+      ]
+    ]
+  }
+}

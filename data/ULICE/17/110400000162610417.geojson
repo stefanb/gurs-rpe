@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162610417",
+    "SIFRA": 615,
+    "NAZIV": "V prelogih",
+    "NAZIV_KRATKO": "V prelogih",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200615
+  },
+  "bbox": [15.6715868, 46.5298662, 15.6730479, 46.5312177],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6715868, 46.5312177],
+      [15.6717621, 46.5310523],
+      [15.6730479, 46.5298662]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162534641",
+    "SIFRA": 4,
+    "NAZIV": "Elektrarniška ulica",
+    "NAZIV_KRATKO": "Elektrarniška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101475907",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700150004
+  },
+  "bbox": [15.6111708, 46.5701234, 15.6112645, 46.5709445],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6112645, 46.5709445],
+      [15.6112483, 46.5704517],
+      [15.6112476, 46.570393],
+      [15.6111708, 46.5701234]
+    ]
+  }
+}

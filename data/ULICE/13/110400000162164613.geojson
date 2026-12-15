@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162164613",
+    "SIFRA": 3,
+    "NAZIV": "Jakominova ulica",
+    "NAZIV_KRATKO": "Jakominova ulica",
+    "EID_OBCINA": "110200000110265910",
+    "EID_NASELJE": "110300000101130593",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 80150003
+  },
+  "bbox": [14.4117628, 46.006614, 14.4137062, 46.0069378],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4137062, 46.0069378],
+      [14.4135375, 46.0069145],
+      [14.4132323, 46.0068681],
+      [14.4128629, 46.0068046],
+      [14.4124372, 46.0067351],
+      [14.4117628, 46.006614]
+    ]
+  }
+}

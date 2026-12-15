@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161995165",
+    "SIFRA": 1315,
+    "NAZIV": "Ulica Staneta Severja",
+    "NAZIV_KRATKO": "Ulica Staneta Severja",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111315
+  },
+  "bbox": [14.5118415, 46.0885677, 14.5132078, 46.0885938],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5132078, 46.0885677],
+      [14.5118415, 46.0885938]
+    ]
+  }
+}

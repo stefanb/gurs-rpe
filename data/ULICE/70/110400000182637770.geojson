@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000182637770",
+    "SIFRA": 55,
+    "NAZIV": "Ulica pod Svibnom",
+    "NAZIV_KRATKO": "Ulica pod Svibnom",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2023-10-12",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650055
+  },
+  "bbox": [14.8249643, 46.0625041, 14.8256014, 46.0639482],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8250724, 46.0625041],
+      [14.8256014, 46.0627674],
+      [14.8253625, 46.0630431],
+      [14.8250504, 46.0634124],
+      [14.8249643, 46.0639482]
+    ]
+  }
+}

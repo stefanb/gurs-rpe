@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161975050",
+    "SIFRA": 8,
+    "NAZIV": "Cesta komandanta Staneta",
+    "NAZIV_KRATKO": "Cesta komandanta Staneta",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650008
+  },
+  "bbox": [14.832082, 46.0571251, 14.8375285, 46.0582253],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.832082, 46.0571251],
+      [14.8333139, 46.0574707],
+      [14.8340866, 46.0576613],
+      [14.8350415, 46.0577153],
+      [14.8356882, 46.0577513],
+      [14.8366295, 46.0579632],
+      [14.8375285, 46.0582253]
+    ]
+  }
+}

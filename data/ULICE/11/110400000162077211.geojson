@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162077211",
+    "SIFRA": 399,
+    "NAZIV": "Kaminova ulica",
+    "NAZIV_KRATKO": "Kaminova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110399
+  },
+  "bbox": [14.4514943, 46.0707816, 14.4528445, 46.0708779],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4514943, 46.0707816],
+      [14.451908, 46.0708098],
+      [14.4524213, 46.0708389],
+      [14.4528445, 46.0708779]
+    ]
+  }
+}

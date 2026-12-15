@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162484102",
+    "SIFRA": 89,
+    "NAZIV": "Titov trg",
+    "NAZIV_KRATKO": "Titov trg",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240089
+  },
+  "bbox": [15.1143918, 46.3591838, 15.1150782, 46.3591845],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1143918, 46.3591845],
+      [15.1150782, 46.3591838]
+    ]
+  }
+}

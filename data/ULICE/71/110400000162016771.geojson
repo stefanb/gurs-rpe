@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162016771",
+    "SIFRA": 766,
+    "NAZIV": "Park Ajdovščina",
+    "NAZIV_KRATKO": "Park Ajdovščina",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110766
+  },
+  "bbox": [14.5023865, 46.0543709, 14.5024151, 46.054371],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5023865, 46.0543709],
+      [14.5024151, 46.054371]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162540960",
+    "SIFRA": 23,
+    "NAZIV": "Ulica Kobaletovih",
+    "NAZIV_KRATKO": "Ulica Kobaletovih",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180023
+  },
+  "bbox": [15.5799573, 46.5592676, 15.5806172, 46.5603124],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5806172, 46.5592684],
+      [15.5803046, 46.5592676],
+      [15.5802644, 46.5592744],
+      [15.5802361, 46.5592925],
+      [15.5802269, 46.5593187],
+      [15.5799573, 46.5603124]
+    ]
+  }
+}

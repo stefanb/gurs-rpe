@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162538550",
+    "SIFRA": 6,
+    "NAZIV": "Ulica Alojzije Marinšek",
+    "NAZIV_KRATKO": "Ulica Alojzije Marinšek",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476384",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700170006
+  },
+  "bbox": [15.567623, 46.5575825, 15.5715412, 46.5579168],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5715412, 46.5579168],
+      [15.568884, 46.5577011],
+      [15.567623, 46.5575825]
+    ]
+  }
+}

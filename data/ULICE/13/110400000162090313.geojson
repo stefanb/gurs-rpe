@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162090313",
+    "SIFRA": 1061,
+    "NAZIV": "Slapnikova ulica",
+    "NAZIV_KRATKO": "Slapnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111061
+  },
+  "bbox": [14.4676695, 46.1122702, 14.4685607, 46.1133159],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4676695, 46.1122702],
+      [14.4680258, 46.1126648],
+      [14.4683083, 46.112994],
+      [14.4685607, 46.1133159]
+    ]
+  }
+}

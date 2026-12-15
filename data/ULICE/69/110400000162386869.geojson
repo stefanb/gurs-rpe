@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162386869",
+    "SIFRA": 63,
+    "NAZIV": "Ulica Pinka Tomažiča",
+    "NAZIV_KRATKO": "Ulica Pinka Tomažiča",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480063
+  },
+  "bbox": [13.866288, 45.7049827, 13.8675392, 45.7052888],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8675392, 45.7052888],
+      [13.8666126, 45.7050039],
+      [13.8665186, 45.7049971],
+      [13.8664331, 45.7049962],
+      [13.866288, 45.7049827]
+    ]
+  }
+}

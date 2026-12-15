@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161745214",
+    "SIFRA": 67,
+    "NAZIV": "Stiplovškova ulica",
+    "NAZIV_KRATKO": "Stiplovškova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120067
+  },
+  "bbox": [15.5946732, 45.9021495, 15.6000758, 45.9026213],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5946732, 45.9021495],
+      [15.5958366, 45.9022535],
+      [15.5969555, 45.9023577],
+      [15.597784, 45.9024342],
+      [15.5988249, 45.9025261],
+      [15.6000758, 45.9026213]
+    ]
+  }
+}

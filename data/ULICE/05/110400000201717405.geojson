@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201717405",
+    "SIFRA": 15,
+    "NAZIV": "Borovje",
+    "NAZIV_KRATKO": "Borovje",
+    "EID_OBCINA": "110200000214278538",
+    "EID_NASELJE": "110300000101204034",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1700200015
+  },
+  "bbox": [15.0901647, 45.8706847, 15.0936688, 45.8706994],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0936688, 45.870686],
+      [15.0924811, 45.8706994],
+      [15.0913347, 45.8706879],
+      [15.0901647, 45.8706847]
+    ]
+  }
+}

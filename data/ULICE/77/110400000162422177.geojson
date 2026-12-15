@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162422177",
+    "SIFRA": 20,
+    "NAZIV": "Pod gradom",
+    "NAZIV_KRATKO": "Pod gradom",
+    "EID_OBCINA": "110200000110274078",
+    "EID_NASELJE": "110300000101346926",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1140360020
+  },
+  "bbox": [15.4185898, 46.337093, 15.4194952, 46.3376334],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4194952, 46.337093],
+      [15.4190864, 46.3373425],
+      [15.4188104, 46.3375038],
+      [15.4185898, 46.3376334]
+    ]
+  }
+}

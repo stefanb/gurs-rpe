@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162638004",
+    "SIFRA": 4,
+    "NAZIV": "Delavsko naselje",
+    "NAZIV_KRATKO": "Delavsko naselje",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479560",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600090004
+  },
+  "bbox": [15.6718137, 46.4993779, 15.6746311, 46.5006277],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6718137, 46.5006277],
+      [15.6721412, 46.4999371],
+      [15.6723809, 46.4994327],
+      [15.6723938, 46.4994073],
+      [15.6724277, 46.4993779],
+      [15.6746311, 46.4998519]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162636305",
+    "SIFRA": 23,
+    "NAZIV": "Travniška ulica",
+    "NAZIV_KRATKO": "Travniška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101479305",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700320023
+  },
+  "bbox": [15.6300276, 46.5143979, 15.6300782, 46.5162805],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6300782, 46.5162805],
+      [15.6300303, 46.5144971],
+      [15.6300276, 46.5143979]
+    ]
+  }
+}

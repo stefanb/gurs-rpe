@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162050523",
+    "SIFRA": 765,
+    "NAZIV": "Papirniški trg",
+    "NAZIV_KRATKO": "Papirniški trg",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110765
+  },
+  "bbox": [14.5919279, 46.0495123, 14.5922023, 46.0508196],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5922023, 46.0508196],
+      [14.5922001, 46.0499327],
+      [14.5919784, 46.0496443],
+      [14.5919279, 46.0495123]
+    ]
+  }
+}

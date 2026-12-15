@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162595196",
+    "SIFRA": 474,
+    "NAZIV": "Splavarski prehod",
+    "NAZIV_KRATKO": "Splavarski prehod",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200474
+  },
+  "bbox": [15.6438565, 46.5566007, 15.6441023, 46.5576251],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6441023, 46.5576251],
+      [15.6439999, 46.5573155],
+      [15.6440183, 46.55691],
+      [15.6438565, 46.5566007]
+    ]
+  }
+}

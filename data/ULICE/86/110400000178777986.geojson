@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178777986",
+    "SIFRA": 17,
+    "NAZIV": "Puchova ulica",
+    "NAZIV_KRATKO": "Puchova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100913817",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230260017
+  },
+  "bbox": [14.5992032, 46.1648797, 14.6003518, 46.1648894],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5992032, 46.1648894],
+      [14.6003518, 46.1648797]
+    ]
+  }
+}

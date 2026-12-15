@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178468099",
+    "SIFRA": 19,
+    "NAZIV": "Želodniška cesta",
+    "NAZIV_KRATKO": "Želodniška cesta",
+    "EID_OBCINA": "110200000110278731",
+    "EID_NASELJE": "110300000100914385",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 680350019
+  },
+  "bbox": [14.6530876, 46.1615073, 14.6532036, 46.1628661],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6532036, 46.1615073],
+      [14.653118, 46.1619484],
+      [14.6530876, 46.1622091],
+      [14.6531034, 46.1625552],
+      [14.6531014, 46.1628661]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161892867",
+    "SIFRA": 21,
+    "NAZIV": "Istrska vrata",
+    "NAZIV_KRATKO": "Istrska vrata",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Porta d'Istria",
+    "SESTAVLJENA_SIFRA": 400040021
+  },
+  "bbox": [13.6573104, 45.5377262, 13.6580189, 45.5378687],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6580189, 45.5378687],
+      [13.6579273, 45.5378581],
+      [13.6578494, 45.5378355],
+      [13.6577377, 45.5378079],
+      [13.6575105, 45.5377669],
+      [13.6573104, 45.5377262]
+    ]
+  }
+}

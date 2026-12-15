@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192378340",
+    "SIFRA": 1,
+    "NAZIV": "Gasilska ulica",
+    "NAZIV_KRATKO": "Gasilska ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101079204",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Tűzoltó utca",
+    "SESTAVLJENA_SIFRA": 590090001
+  },
+  "bbox": [16.4353293, 46.5535938, 16.4354035, 46.5547727],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4353404, 46.5535938],
+      [16.4353316, 46.5536808],
+      [16.4353293, 46.5539827],
+      [16.4353364, 46.5541949],
+      [16.4353788, 46.5545068],
+      [16.4354035, 46.5547727]
+    ]
+  }
+}

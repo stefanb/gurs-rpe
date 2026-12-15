@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161750727",
+    "SIFRA": 20,
+    "NAZIV": "Ulica Staneta Škalerja",
+    "NAZIV_KRATKO": "Ulica Staneta Škalerja",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100849540",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90280020
+  },
+  "bbox": [15.6562805, 45.9005186, 15.6582026, 45.9006038],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6562805, 45.9006038],
+      [15.6566809, 45.9005727],
+      [15.657249, 45.9005258],
+      [15.6582026, 45.9005186]
+    ]
+  }
+}

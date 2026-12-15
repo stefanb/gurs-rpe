@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162144342",
+    "SIFRA": 1405,
+    "NAZIV": "Vrhovci, cesta IX",
+    "NAZIV_KRATKO": "Vrhovci, cesta IX",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111405
+  },
+  "bbox": [14.4571546, 46.0416328, 14.4575447, 46.042724],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4575447, 46.042724],
+      [14.4573114, 46.0423835],
+      [14.457206, 46.0422142],
+      [14.4571546, 46.0416328]
+    ]
+  }
+}

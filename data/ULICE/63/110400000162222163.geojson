@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162222163",
+    "SIFRA": 10,
+    "NAZIV": "Peršeti",
+    "NAZIV_KRATKO": "Peršeti",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090010
+  },
+  "bbox": [13.6546223, 46.1254337, 13.6546619, 46.1254411],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6546223, 46.1254337],
+      [13.6546619, 46.1254411]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161917797",
+    "SIFRA": 17,
+    "NAZIV": "Ulica Josipa Vandota",
+    "NAZIV_KRATKO": "Ulica Josipa Vandota",
+    "EID_OBCINA": "110200000110277923",
+    "EID_NASELJE": "110300000100978430",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 530040017
+  },
+  "bbox": [13.7872682, 46.484341, 13.7883603, 46.4853015],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7872682, 46.4853015],
+      [13.7873941, 46.4851938],
+      [13.7875826, 46.4850487],
+      [13.7877362, 46.4849366],
+      [13.7879119, 46.4847488],
+      [13.7883603, 46.484341]
+    ]
+  }
+}

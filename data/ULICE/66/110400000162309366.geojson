@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162309366",
+    "SIFRA": 1,
+    "NAZIV": "Abramičeva ulica",
+    "NAZIV_KRATKO": "Abramičeva ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160001
+  },
+  "bbox": [15.8534359, 46.416056, 15.8541894, 46.4180778],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8541894, 46.416056],
+      [15.8539037, 46.4167975],
+      [15.853538, 46.4178035],
+      [15.8534359, 46.4180778]
+    ]
+  }
+}

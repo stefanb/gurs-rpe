@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162456829",
+    "SIFRA": 28,
+    "NAZIV": "Triglavska ulica",
+    "NAZIV_KRATKO": "Triglavska ulica",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600028
+  },
+  "bbox": [13.7301287, 46.1868999, 13.7313762, 46.1869378],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7313762, 46.1868999],
+      [13.7301287, 46.1869378]
+    ]
+  }
+}

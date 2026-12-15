@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161743193",
+    "SIFRA": 45,
+    "NAZIV": "Mencingerjeva ulica",
+    "NAZIV_KRATKO": "Mencingerjeva ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120045
+  },
+  "bbox": [15.6082062, 45.9065442, 15.6085208, 45.9070244],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6085208, 45.9065442],
+      [15.6084202, 45.9066787],
+      [15.6083022, 45.9068563],
+      [15.6082062, 45.9070244]
+    ]
+  }
+}

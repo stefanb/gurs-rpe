@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161353720",
+    "SIFRA": 25,
+    "NAZIV": "Sadjarska ulica",
+    "NAZIV_KRATKO": "Sadjarska ulica",
+    "EID_OBCINA": "110200000110270167",
+    "EID_NASELJE": "110300000101072290",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 580250025
+  },
+  "bbox": [15.8352908, 46.5678459, 15.8366558, 46.5681434],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8352908, 46.5681434],
+      [15.8366558, 46.5678459]
+    ]
+  }
+}

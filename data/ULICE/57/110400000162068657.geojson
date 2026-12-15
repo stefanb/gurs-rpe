@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162068657",
+    "SIFRA": 614,
+    "NAZIV": "Maurerjeva ulica",
+    "NAZIV_KRATKO": "Maurerjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110614
+  },
+  "bbox": [14.4964365, 46.064609, 14.4972649, 46.0667145],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4964365, 46.064609],
+      [14.4964868, 46.0647719],
+      [14.4966638, 46.0652845],
+      [14.496901, 46.0658396],
+      [14.4970961, 46.0662561],
+      [14.4972649, 46.0667145]
+    ]
+  }
+}

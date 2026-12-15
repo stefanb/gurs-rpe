@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161955706",
+    "SIFRA": 80,
+    "NAZIV": "Mladinska ulica",
+    "NAZIV_KRATKO": "Mladinska ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via della Gioventu",
+    "SESTAVLJENA_SIFRA": 500410080
+  },
+  "bbox": [13.7285546, 45.5483847, 13.7286938, 45.5495407],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7285871, 45.5483847],
+      [13.7286938, 45.548663],
+      [13.7285546, 45.5495407]
+    ]
+  }
+}

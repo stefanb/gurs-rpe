@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162058427",
+    "SIFRA": 1287,
+    "NAZIV": "Ulica Marje Boršnikove",
+    "NAZIV_KRATKO": "Ulica Marje Boršnikove",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111287
+  },
+  "bbox": [14.5347688, 46.068716, 14.5364299, 46.0698465],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5347688, 46.0690243],
+      [14.5350979, 46.0688598],
+      [14.5354267, 46.068716],
+      [14.5356234, 46.0689311],
+      [14.5358718, 46.0689113],
+      [14.5359885, 46.069202],
+      [14.5364299, 46.0698465]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162560729",
+    "SIFRA": 170,
+    "NAZIV": "Kacova ulica",
+    "NAZIV_KRATKO": "Kacova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200170
+  },
+  "bbox": [15.6537736, 46.5573752, 15.6546911, 46.5574046],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6537736, 46.5573918],
+      [15.6539713, 46.5574046],
+      [15.6546911, 46.5573752]
+    ]
+  }
+}

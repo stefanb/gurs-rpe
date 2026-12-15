@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162627817",
+    "SIFRA": 6,
+    "NAZIV": "Gozdna ulica",
+    "NAZIV_KRATKO": "Gozdna ulica",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101479057",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980100006
+  },
+  "bbox": [15.6685674, 46.4485196, 15.6714199, 46.4493268],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6714199, 46.4493268],
+      [15.6685674, 46.4485196]
+    ]
+  }
+}

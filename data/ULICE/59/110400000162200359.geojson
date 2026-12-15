@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162200359",
+    "SIFRA": 12,
+    "NAZIV": "Slovenska ulica",
+    "NAZIV_KRATKO": "Slovenska ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101156986",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800020012
+  },
+  "bbox": [16.1379848, 46.6650614, 16.1424164, 46.6668656],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1424164, 46.6650614],
+      [16.1424161, 46.6650616],
+      [16.140848, 46.6658729],
+      [16.1390891, 46.6667589],
+      [16.138916, 46.666812],
+      [16.1379848, 46.6668656]
+    ]
+  }
+}

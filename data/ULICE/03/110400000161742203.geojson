@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161742203",
+    "SIFRA": 34,
+    "NAZIV": "Kosovelova ulica",
+    "NAZIV_KRATKO": "Kosovelova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120034
+  },
+  "bbox": [15.6057452, 45.9034593, 15.6063042, 45.9041056],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6057452, 45.9041056],
+      [15.6063042, 45.9034593]
+    ]
+  }
+}

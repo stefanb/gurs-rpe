@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161730612",
+    "SIFRA": 28,
+    "NAZIV": "Štrancarjeva ulica",
+    "NAZIV_KRATKO": "Štrancarjeva ulica",
+    "EID_OBCINA": "110200000110265167",
+    "EID_NASELJE": "110300000100839319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 10010028
+  },
+  "bbox": [13.907118, 45.8870232, 13.9090839, 45.88749],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.907118, 45.8870232],
+      [13.9072559, 45.8871024],
+      [13.9077989, 45.8872907],
+      [13.9079489, 45.8873233],
+      [13.9085727, 45.8873799],
+      [13.9090839, 45.88749]
+    ]
+  }
+}

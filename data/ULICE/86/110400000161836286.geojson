@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161836286",
+    "SIFRA": 3,
+    "NAZIV": "Golčajska ulica",
+    "NAZIV_KRATKO": "Golčajska ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100917305",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230350003
+  },
+  "bbox": [14.5930624, 46.1565885, 14.5953114, 46.1566274],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5953114, 46.1565885],
+      [14.5930624, 46.1566274]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161817146",
+    "SIFRA": 5,
+    "NAZIV": "Drinova cesta",
+    "NAZIV_KRATKO": "Drinova cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100908908",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230160005
+  },
+  "bbox": [14.614819, 46.1231656, 14.6152935, 46.1233407],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.614819, 46.1231656],
+      [14.6152935, 46.1233407]
+    ]
+  }
+}

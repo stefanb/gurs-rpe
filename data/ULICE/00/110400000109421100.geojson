@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109421100",
+    "SIFRA": 11,
+    "NAZIV": "Ulica Kálmána Patakyja",
+    "NAZIV_KRATKO": "Ulica Kálmána Patakyja",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080558",
+    "DATUM_SYS": "2025-01-23",
+    "NAZIV_DJ": "Pataky Kálmán utca",
+    "SESTAVLJENA_SIFRA": 590170011
+  },
+  "bbox": [16.4485007, 46.5668234, 16.4506679, 46.5674464],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4506679, 46.5674464],
+      [16.4506529, 46.5674422],
+      [16.4496437, 46.5671623],
+      [16.4485007, 46.5668234]
+    ]
+  }
+}

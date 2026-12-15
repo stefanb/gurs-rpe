@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161896264",
+    "SIFRA": 59,
+    "NAZIV": "Šolska ulica",
+    "NAZIV_KRATKO": "Šolska ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo delle Scuole",
+    "SESTAVLJENA_SIFRA": 400040059
+  },
+  "bbox": [13.6597095, 45.5380384, 13.6601104, 45.5382858],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6601104, 45.5380384],
+      [13.6600287, 45.5380867],
+      [13.6599208, 45.5381421],
+      [13.6598153, 45.5382085],
+      [13.6597108, 45.5382848],
+      [13.6597095, 45.5382858]
+    ]
+  }
+}

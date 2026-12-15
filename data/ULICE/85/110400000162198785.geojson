@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162198785",
+    "SIFRA": 18,
+    "NAZIV": "Prekmurska ulica",
+    "NAZIV_KRATKO": "Prekmurska ulica",
+    "EID_OBCINA": "110200000110265241",
+    "EID_NASELJE": "110300000101155319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 20010018
+  },
+  "bbox": [16.2376223, 46.6012704, 16.2396772, 46.6020958],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [16.2376223, 46.6020958],
+        [16.2376228, 46.6020956],
+        [16.2396772, 46.6012704]
+      ],
+      [
+        [16.2387974, 46.6016215],
+        [16.2385569, 46.6012968]
+      ]
+    ]
+  }
+}

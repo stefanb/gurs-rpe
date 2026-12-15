@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162032117",
+    "SIFRA": 156,
+    "NAZIV": "Cilenškova ulica",
+    "NAZIV_KRATKO": "Cilenškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110156
+  },
+  "bbox": [14.5347747, 46.0645445, 14.5377056, 46.067214],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5347747, 46.067214],
+      [14.5362849, 46.0658725],
+      [14.5363394, 46.0657977],
+      [14.5363752, 46.0657485],
+      [14.5376455, 46.0646203],
+      [14.5377056, 46.0645445]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162595519",
+    "SIFRA": 477,
+    "NAZIV": "Stephensonova ulica",
+    "NAZIV_KRATKO": "Stephensonova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200477
+  },
+  "bbox": [15.6385321, 46.550713, 15.6390613, 46.5518351],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6390613, 46.5518351],
+      [15.6385321, 46.550713]
+    ]
+  }
+}

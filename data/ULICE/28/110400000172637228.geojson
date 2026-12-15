@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000172637228",
+    "SIFRA": 77,
+    "NAZIV": "Vileniška ulica",
+    "NAZIV_KRATKO": "Vileniška ulica",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480077
+  },
+  "bbox": [13.8749402, 45.6994736, 13.8760587, 45.6996403],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8749402, 45.6995718],
+      [13.8751119, 45.6996403],
+      [13.8760587, 45.6994736]
+    ]
+  }
+}

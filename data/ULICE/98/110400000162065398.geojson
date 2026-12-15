@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162065398",
+    "SIFRA": 373,
+    "NAZIV": "Javorškova ulica",
+    "NAZIV_KRATKO": "Javorškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110373
+  },
+  "bbox": [14.4756319, 46.072937, 14.4764583, 46.0733383],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4764583, 46.0733383],
+      [14.4764577, 46.073338],
+      [14.4756319, 46.072937]
+    ]
+  }
+}

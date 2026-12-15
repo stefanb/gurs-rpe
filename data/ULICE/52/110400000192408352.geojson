@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192408352",
+    "SIFRA": 6,
+    "NAZIV": "Tesna ulica",
+    "NAZIV_KRATKO": "Tesna ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101078818",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": "Szoros utca",
+    "SESTAVLJENA_SIFRA": 590060006
+  },
+  "bbox": [16.4446734, 46.5849033, 16.4453169, 46.5852562],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4453169, 46.5852562],
+      [16.4446734, 46.5849033]
+    ]
+  }
+}

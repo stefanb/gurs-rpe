@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000131217021",
+    "SIFRA": 149,
+    "NAZIV": "Ulica Vide Šinkovčeve",
+    "NAZIV_KRATKO": "Ulica Vide Šinkovčeve",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140149
+  },
+  "bbox": [14.3647294, 46.2423856, 14.366802, 46.2430342],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3647294, 46.2430342],
+      [14.3649501, 46.2429338],
+      [14.3652519, 46.2428509],
+      [14.3659862, 46.2426237],
+      [14.3664674, 46.2424965],
+      [14.366802, 46.2423856]
+    ]
+  }
+}

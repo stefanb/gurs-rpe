@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162151800",
+    "SIFRA": 361,
+    "NAZIV": "Jalnova ulica",
+    "NAZIV_KRATKO": "Jalnova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110361
+  },
+  "bbox": [14.5272742, 46.0266549, 14.5288594, 46.0282454],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5272742, 46.0266549],
+      [14.5278228, 46.0271691],
+      [14.5284911, 46.0278524],
+      [14.5288594, 46.0282454]
+    ]
+  }
+}

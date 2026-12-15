@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162564630",
+    "SIFRA": 204,
+    "NAZIV": "Korčetova ulica",
+    "NAZIV_KRATKO": "Korčetova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200204
+  },
+  "bbox": [15.6247968, 46.5505688, 15.626546, 46.5522506],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.626546, 46.5522506],
+      [15.6247968, 46.5505688]
+    ]
+  }
+}

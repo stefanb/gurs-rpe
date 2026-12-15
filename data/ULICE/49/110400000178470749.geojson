@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178470749",
+    "SIFRA": 12,
+    "NAZIV": "Mlekarska cesta",
+    "NAZIV_KRATKO": "Mlekarska cesta",
+    "EID_OBCINA": "110200000110278731",
+    "EID_NASELJE": "110300000100918295",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 680470012
+  },
+  "bbox": [14.6722806, 46.1617662, 14.6737007, 46.1619472],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6737007, 46.1619472],
+      [14.6736998, 46.161947],
+      [14.6722806, 46.1617662]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161892511",
+    "SIFRA": 16,
+    "NAZIV": "Gortanova ulica",
+    "NAZIV_KRATKO": "Gortanova ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Vladimir Gortan",
+    "SESTAVLJENA_SIFRA": 400040016
+  },
+  "bbox": [13.660219, 45.537803, 13.6608488, 45.5384125],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.660219, 45.537803],
+      [13.6602908, 45.5379344],
+      [13.660384, 45.5380513],
+      [13.6604837, 45.5381451],
+      [13.6606397, 45.5382606],
+      [13.6608488, 45.5384125]
+    ]
+  }
+}

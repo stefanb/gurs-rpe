@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152956",
+    "SIFRA": 1091,
+    "NAZIV": "Srebrničeva ulica",
+    "NAZIV_KRATKO": "Srebrničeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111091
+  },
+  "bbox": [14.5022604, 46.0316277, 14.5077152, 46.0324182],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5022604, 46.0316277],
+      [14.5022606, 46.0316278],
+      [14.5037215, 46.0318311],
+      [14.5054151, 46.0320706],
+      [14.5066486, 46.0322518],
+      [14.5077152, 46.0324182]
+    ]
+  }
+}

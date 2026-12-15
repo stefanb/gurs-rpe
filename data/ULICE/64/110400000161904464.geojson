@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161904464",
+    "SIFRA": 33,
+    "NAZIV": "Zatišje",
+    "NAZIV_KRATKO": "Zatišje",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Riparo",
+    "SESTAVLJENA_SIFRA": 400050033
+  },
+  "bbox": [13.6462448, 45.5275134, 13.6466852, 45.5279401],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6466852, 45.5275134],
+      [13.6466816, 45.5275169],
+      [13.6462448, 45.5279401]
+    ]
+  }
+}

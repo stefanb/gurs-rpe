@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162399094",
+    "SIFRA": 15,
+    "NAZIV": "Stanetova ulica",
+    "NAZIV_KRATKO": "Stanetova ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101329161",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130220015
+  },
+  "bbox": [15.6678111, 46.398751, 15.6688054, 46.3993754],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6678111, 46.398751],
+      [15.668235, 46.3990079],
+      [15.6688054, 46.3993754]
+    ]
+  }
+}

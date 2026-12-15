@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162061728",
+    "SIFRA": 51,
+    "NAZIV": "Bitenčeva ulica",
+    "NAZIV_KRATKO": "Bitenčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110051
+  },
+  "bbox": [14.475389, 46.0747488, 14.4768012, 46.0751186],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.475389, 46.0747488],
+      [14.4758565, 46.0748728],
+      [14.476236, 46.0749806],
+      [14.4765565, 46.0750527],
+      [14.4768012, 46.0751186]
+    ]
+  }
+}

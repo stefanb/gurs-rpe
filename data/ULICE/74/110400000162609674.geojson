@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162609674",
+    "SIFRA": 607,
+    "NAZIV": "Ulica Veljka Vlahovića",
+    "NAZIV_KRATKO": "Ulica Veljka Vlahovića",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200607
+  },
+  "bbox": [15.6739179, 46.545677, 15.6776537, 46.5531346],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6739179, 46.545677],
+      [15.6751058, 46.5480536],
+      [15.6765725, 46.5510184],
+      [15.6776537, 46.5531346]
+    ]
+  }
+}

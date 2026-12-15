@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162584588",
+    "SIFRA": 380,
+    "NAZIV": "Poljančeva ulica",
+    "NAZIV_KRATKO": "Poljančeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200380
+  },
+  "bbox": [15.643627, 46.5650009, 15.6441732, 46.5667573],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.643627, 46.5650009],
+      [15.6439412, 46.5660112],
+      [15.6441732, 46.5667573]
+    ]
+  }
+}

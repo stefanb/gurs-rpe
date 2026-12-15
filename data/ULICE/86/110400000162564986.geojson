@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162564986",
+    "SIFRA": 208,
+    "NAZIV": "Korytkova ulica",
+    "NAZIV_KRATKO": "Korytkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200208
+  },
+  "bbox": [15.6163787, 46.5537261, 15.6168019, 46.5543013],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6168019, 46.5543013],
+      [15.6164063, 46.5537672],
+      [15.6163787, 46.5537261]
+    ]
+  }
+}

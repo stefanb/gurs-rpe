@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161962157",
+    "SIFRA": 169,
+    "NAZIV": "Volaričeva ulica",
+    "NAZIV_KRATKO": "Volaričeva ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle Hrabroslav Volarič",
+    "SESTAVLJENA_SIFRA": 500410169
+  },
+  "bbox": [13.7302227, 45.5464473, 13.7302772, 45.5468631],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.730253, 45.5464473],
+      [13.7302772, 45.5466956],
+      [13.7302227, 45.5468631]
+    ]
+  }
+}

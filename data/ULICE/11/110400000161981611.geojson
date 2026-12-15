@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161981611",
+    "SIFRA": 269,
+    "NAZIV": "Godeževa ulica",
+    "NAZIV_KRATKO": "Godeževa ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110269
+  },
+  "bbox": [14.5120799, 46.0873494, 14.5133141, 46.087395],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5133141, 46.0873494],
+      [14.5125641, 46.0873832],
+      [14.5120799, 46.087395]
+    ]
+  }
+}

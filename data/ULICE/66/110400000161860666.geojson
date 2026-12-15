@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161860666",
+    "SIFRA": 51,
+    "NAZIV": "Pri nadvozu",
+    "NAZIV_KRATKO": "Pri nadvozu",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170051
+  },
+  "bbox": [14.6556134, 45.9517357, 14.6566623, 45.95237],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6556134, 45.9521764],
+      [14.6559365, 45.95237],
+      [14.6562071, 45.9521493],
+      [14.6565262, 45.9518807],
+      [14.6566623, 45.9517357]
+    ]
+  }
+}

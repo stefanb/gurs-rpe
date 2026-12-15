@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162156197",
+    "SIFRA": 798,
+    "NAZIV": "Pirnatova ulica",
+    "NAZIV_KRATKO": "Pirnatova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110798
+  },
+  "bbox": [14.4437558, 46.029703, 14.4439743, 46.030884],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4437558, 46.030884],
+      [14.4437561, 46.0308827],
+      [14.4438389, 46.0304175],
+      [14.4439743, 46.029703]
+    ]
+  }
+}

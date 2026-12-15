@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162508645",
+    "SIFRA": 64,
+    "NAZIV": "Trg Karla Grabeljška",
+    "NAZIV_KRATKO": "Trg Karla Grabeljška",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190064
+  },
+  "bbox": [14.2947808, 45.9626636, 14.2951048, 45.963158],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2947808, 45.9626636],
+      [14.2951048, 45.963158]
+    ]
+  }
+}

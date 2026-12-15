@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000142811697",
+    "SIFRA": 18,
+    "NAZIV": "Ulica Valentina Vodnika",
+    "NAZIV_KRATKO": "Ulica Valentina Vodnika",
+    "EID_OBCINA": "110200000110279465",
+    "EID_NASELJE": "110300000101029282",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 820050018
+  },
+  "bbox": [14.3155052, 46.2695687, 14.3165566, 46.2705724],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3155052, 46.2705724],
+      [14.3157305, 46.270355],
+      [14.3159747, 46.270112],
+      [14.3162937, 46.2698244],
+      [14.3165566, 46.2695687]
+    ]
+  }
+}

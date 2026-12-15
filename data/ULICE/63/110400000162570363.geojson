@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162570363",
+    "SIFRA": 254,
+    "NAZIV": "Livada",
+    "NAZIV_KRATKO": "Livada",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200254
+  },
+  "bbox": [15.6434542, 46.5619749, 15.6437665, 46.5630059],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6434553, 46.5619749],
+      [15.6434542, 46.5623144],
+      [15.6437665, 46.5630059]
+    ]
+  }
+}

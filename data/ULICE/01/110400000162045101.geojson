@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162045101",
+    "SIFRA": 174,
+    "NAZIV": "Černivčeva ulica",
+    "NAZIV_KRATKO": "Černivčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110174
+  },
+  "bbox": [14.6005598, 46.0494179, 14.6005833, 46.0504196],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6005797, 46.0504196],
+      [14.6005815, 46.0501619],
+      [14.6005833, 46.0499159],
+      [14.6005598, 46.0496697],
+      [14.60057, 46.0494179]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162521317",
+    "SIFRA": 20,
+    "NAZIV": "Ipavčeva ulica",
+    "NAZIV_KRATKO": "Ipavčeva ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380020
+  },
+  "bbox": [15.1678296, 46.2528761, 15.1701693, 46.2533681],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1678296, 46.2533681],
+      [15.1683453, 46.2532598],
+      [15.1689372, 46.253139],
+      [15.1696333, 46.2529898],
+      [15.1701693, 46.2528761]
+    ]
+  }
+}

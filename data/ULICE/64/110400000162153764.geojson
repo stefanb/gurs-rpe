@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162153764",
+    "SIFRA": 1280,
+    "NAZIV": "Ulica Lovre Klemenčiča",
+    "NAZIV_KRATKO": "Ulica Lovre Klemenčiča",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111280
+  },
+  "bbox": [14.5024278, 46.0336286, 14.5029824, 46.0342427],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5024278, 46.0342427],
+      [14.5024293, 46.034241],
+      [14.5029824, 46.0336286]
+    ]
+  }
+}

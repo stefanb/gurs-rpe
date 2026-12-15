@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162169760",
+    "SIFRA": 47,
+    "NAZIV": "Vinka Megle ulica",
+    "NAZIV_KRATKO": "Vinka Megle ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340047
+  },
+  "bbox": [16.201741, 46.5163323, 16.2036882, 46.5173197],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2036882, 46.5163323],
+      [16.2036877, 46.5163326],
+      [16.2017458, 46.5173172],
+      [16.201741, 46.5173197]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162428455",
+    "SIFRA": 26,
+    "NAZIV": "Ulica Borisa Vinterja",
+    "NAZIV_KRATKO": "Ulica Borisa Vinterja",
+    "EID_OBCINA": "110200000110276875",
+    "EID_NASELJE": "110300000101349862",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1440200026
+  },
+  "bbox": [15.3831149, 46.3796138, 15.3848544, 46.38081],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.3848544, 46.38081],
+      [15.3848539, 46.3807456],
+      [15.3847882, 46.3806814],
+      [15.3841805, 46.3802905],
+      [15.3835351, 46.3798611],
+      [15.3833035, 46.37973],
+      [15.3831149, 46.3796138]
+    ]
+  }
+}

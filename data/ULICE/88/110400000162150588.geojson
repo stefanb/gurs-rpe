@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162150588",
+    "SIFRA": 404,
+    "NAZIV": "Kantetova ulica",
+    "NAZIV_KRATKO": "Kantetova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110404
+  },
+  "bbox": [14.4679732, 46.0467188, 14.4686638, 46.0483412],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4679732, 46.0467188],
+      [14.4679774, 46.0467283],
+      [14.4682594, 46.0473708],
+      [14.4684896, 46.0479132],
+      [14.4686638, 46.0483412]
+    ]
+  }
+}

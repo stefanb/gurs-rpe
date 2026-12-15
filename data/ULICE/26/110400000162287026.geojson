@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162287026",
+    "SIFRA": 16,
+    "NAZIV": "Goriška ulica",
+    "NAZIV_KRATKO": "Goriška ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Gorizia",
+    "SESTAVLJENA_SIFRA": 900060016
+  },
+  "bbox": [13.568691, 45.5267721, 13.5692636, 45.5268042],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.568691, 45.5267721],
+      [13.5689573, 45.5267948],
+      [13.568973, 45.5267962],
+      [13.5692636, 45.5268042]
+    ]
+  }
+}

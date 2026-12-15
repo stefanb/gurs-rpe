@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162018470",
+    "SIFRA": 632,
+    "NAZIV": "Metelkova ulica",
+    "NAZIV_KRATKO": "Metelkova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110632
+  },
+  "bbox": [14.5153254, 46.0551009, 14.516198, 46.0576615],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5153254, 46.0551009],
+      [14.515908, 46.0567757],
+      [14.5161889, 46.0575646],
+      [14.516198, 46.0576615]
+    ]
+  }
+}

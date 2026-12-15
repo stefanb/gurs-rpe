@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162147014",
+    "SIFRA": 1437,
+    "NAZIV": "Za Garažami",
+    "NAZIV_KRATKO": "Za Garažami",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111437
+  },
+  "bbox": [14.4695508, 46.03913, 14.4699829, 46.0395651],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4699829, 46.03913],
+      [14.4695538, 46.039562],
+      [14.4695508, 46.0395651]
+    ]
+  }
+}

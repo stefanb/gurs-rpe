@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161747343",
+    "SIFRA": 92,
+    "NAZIV": "Žagarska ulica",
+    "NAZIV_KRATKO": "Žagarska ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2023-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120092
+  },
+  "bbox": [15.5911183, 45.9146718, 15.5917114, 45.915383],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5916338, 45.915383],
+      [15.5916346, 45.9153753],
+      [15.5917114, 45.9147278],
+      [15.5911183, 45.9146718]
+    ]
+  }
+}

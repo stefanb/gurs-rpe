@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162366598",
+    "SIFRA": 3,
+    "NAZIV": "Čolnarska ulica",
+    "NAZIV_KRATKO": "Čolnarska ulica",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640003
+  },
+  "bbox": [14.7241062, 45.7389255, 14.7254751, 45.7395853],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7254751, 45.7389255],
+      [14.7241062, 45.7395853]
+    ]
+  }
+}

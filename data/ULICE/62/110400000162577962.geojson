@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162577962",
+    "SIFRA": 322,
+    "NAZIV": "Nikova ulica",
+    "NAZIV_KRATKO": "Nikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200322
+  },
+  "bbox": [15.6723077, 46.5323757, 15.6740478, 46.5341004],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6723077, 46.5323757],
+      [15.6740478, 46.5341004]
+    ]
+  }
+}

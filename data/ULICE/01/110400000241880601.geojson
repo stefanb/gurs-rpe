@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241880601",
+    "SIFRA": 24,
+    "NAZIV": "Nad jezerom",
+    "NAZIV_KRATKO": "Nad jezerom",
+    "EID_OBCINA": "110200000214336674",
+    "EID_NASELJE": "110300000101071052",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2040050024
+  },
+  "bbox": [15.8741584, 46.5687431, 15.8742594, 46.5694485],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8741584, 46.5694485],
+      [15.8742073, 46.5693328],
+      [15.8742141, 46.5692793],
+      [15.8742594, 46.5687431]
+    ]
+  }
+}

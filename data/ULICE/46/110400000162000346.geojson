@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162000346",
+    "SIFRA": 331,
+    "NAZIV": "Hlebčeva ulica",
+    "NAZIV_KRATKO": "Hlebčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110331
+  },
+  "bbox": [14.5274874, 46.11007, 14.5285346, 46.1108005],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5274874, 46.11007],
+      [14.5285346, 46.1108005]
+    ]
+  }
+}

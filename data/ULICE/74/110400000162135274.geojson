@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162135274",
+    "SIFRA": 947,
+    "NAZIV": "Pri brvi",
+    "NAZIV_KRATKO": "Pri brvi",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110947
+  },
+  "bbox": [14.5036024, 46.0421347, 14.5036747, 46.0431498],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5036024, 46.0421347],
+      [14.5036025, 46.0421357],
+      [14.5036281, 46.0424954],
+      [14.5036747, 46.0431498]
+    ]
+  }
+}

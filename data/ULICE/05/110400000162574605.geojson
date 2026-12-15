@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162574605",
+    "SIFRA": 293,
+    "NAZIV": "Minoritski prehod",
+    "NAZIV_KRATKO": "Minoritski prehod",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200293
+  },
+  "bbox": [15.6417579, 46.5575346, 15.6419318, 46.558047],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6419318, 46.558047],
+      [15.6418568, 46.5578667],
+      [15.6418005, 46.5576954],
+      [15.6417579, 46.5575346]
+    ]
+  }
+}

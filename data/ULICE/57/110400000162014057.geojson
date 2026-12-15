@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162014057",
+    "SIFRA": 367,
+    "NAZIV": "Japljeva ulica",
+    "NAZIV_KRATKO": "Japljeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110367
+  },
+  "bbox": [14.5212826, 46.0554011, 14.5215217, 46.0566736],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5212826, 46.0554011],
+      [14.521286, 46.0554715],
+      [14.5214368, 46.0562288],
+      [14.5215139, 46.056637],
+      [14.5215217, 46.0566736]
+    ]
+  }
+}

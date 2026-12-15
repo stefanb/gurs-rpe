@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143766",
+    "SIFRA": 27,
+    "NAZIV": "Usnjarska ulica",
+    "NAZIV_KRATKO": "Usnjarska ulica",
+    "EID_OBCINA": "110200000110275471",
+    "EID_NASELJE": "110300000101449498",
+    "DATUM_SYS": "2025-11-17",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1260090027
+  },
+  "bbox": [15.0437735, 46.3781104, 15.0447693, 46.3785254],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0437735, 46.3781104],
+      [15.0445238, 46.3785254],
+      [15.0447693, 46.3783351]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000213560777",
+    "SIFRA": 108,
+    "NAZIV": "Ulica svežih idej",
+    "NAZIV_KRATKO": "Ulica svežih idej",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2025-02-04",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240108
+  },
+  "bbox": [15.0974118, 46.3669775, 15.0996133, 46.369946],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0974118, 46.3669775],
+      [15.0996133, 46.369946]
+    ]
+  }
+}

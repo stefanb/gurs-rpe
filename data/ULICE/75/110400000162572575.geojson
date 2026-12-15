@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162572575",
+    "SIFRA": 274,
+    "NAZIV": "Marmontova ulica",
+    "NAZIV_KRATKO": "Marmontova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200274
+  },
+  "bbox": [15.6386077, 46.5466208, 15.6391074, 46.5479732],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6391074, 46.5479732],
+      [15.6386077, 46.5466208]
+    ]
+  }
+}

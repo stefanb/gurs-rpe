@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162577459",
+    "SIFRA": 317,
+    "NAZIV": "Napotnikova ulica",
+    "NAZIV_KRATKO": "Napotnikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200317
+  },
+  "bbox": [15.6232864, 46.5489824, 15.6238838, 46.5499531],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6238838, 46.5499531],
+      [15.6235905, 46.5494765],
+      [15.6232864, 46.5489824]
+    ]
+  }
+}

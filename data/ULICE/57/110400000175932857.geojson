@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175932857",
+    "SIFRA": 39,
+    "NAZIV": "Vurnikov trg",
+    "NAZIV_KRATKO": "Vurnikov trg",
+    "EID_OBCINA": "110200000110272700",
+    "EID_NASELJE": "110300000101271579",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1020340039
+  },
+  "bbox": [14.172873, 46.3444598, 14.1740041, 46.3452338],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.172873, 46.3444598],
+      [14.1740041, 46.3452338]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161958049",
+    "SIFRA": 108,
+    "NAZIV": "Repičeva ulica",
+    "NAZIV_KRATKO": "Repičeva ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Hiacint Repič",
+    "SESTAVLJENA_SIFRA": 500410108
+  },
+  "bbox": [13.7289787, 45.5449025, 13.7295597, 45.5455618],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7295597, 45.5455618],
+      [13.729417, 45.5454926],
+      [13.7292973, 45.5453821],
+      [13.7291012, 45.5452134],
+      [13.7291461, 45.5451905],
+      [13.7289787, 45.5449025]
+    ]
+  }
+}

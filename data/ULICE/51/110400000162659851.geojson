@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162659851",
+    "SIFRA": 19,
+    "NAZIV": "Jamnikova ulica",
+    "NAZIV_KRATKO": "Jamnikova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160019
+  },
+  "bbox": [15.5141861, 46.5402632, 15.5145231, 46.5411391],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5145231, 46.5402632],
+      [15.5145011, 46.5403476],
+      [15.5141861, 46.5411391]
+    ]
+  }
+}

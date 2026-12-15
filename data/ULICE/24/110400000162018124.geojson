@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162018124",
+    "SIFRA": 628,
+    "NAZIV": "Mesarska cesta",
+    "NAZIV_KRATKO": "Mesarska cesta",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110628
+  },
+  "bbox": [14.5238916, 46.047436, 14.5241718, 46.0488653],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5238916, 46.0488653],
+      [14.5239338, 46.0485821],
+      [14.5239756, 46.0483404],
+      [14.5240272, 46.0481057],
+      [14.52411, 46.0477052],
+      [14.5241718, 46.047436]
+    ]
+  }
+}

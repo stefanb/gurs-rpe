@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162069465",
+    "SIFRA": 728,
+    "NAZIV": "Ob kamniški progi",
+    "NAZIV_KRATKO": "Ob kamniški progi",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110728
+  },
+  "bbox": [14.5002115, 46.0678499, 14.5009853, 46.0703498],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5002115, 46.0678499],
+      [14.5005108, 46.0686657],
+      [14.5009394, 46.0700026],
+      [14.5009853, 46.0702232],
+      [14.5009363, 46.0703498]
+    ]
+  }
+}

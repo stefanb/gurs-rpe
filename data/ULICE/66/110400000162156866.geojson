@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162156866",
+    "SIFRA": 1062,
+    "NAZIV": "Slodnjakova ulica",
+    "NAZIV_KRATKO": "Slodnjakova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111062
+  },
+  "bbox": [14.4430847, 46.0307892, 14.4434644, 46.0316864],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4434644, 46.0307892],
+      [14.443246, 46.0312352],
+      [14.4430847, 46.0316864]
+    ]
+  }
+}

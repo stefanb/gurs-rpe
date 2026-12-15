@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162580677",
+    "SIFRA": 346,
+    "NAZIV": "Padežnikova ulica",
+    "NAZIV_KRATKO": "Padežnikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200346
+  },
+  "bbox": [15.6232523, 46.5510439, 15.6245745, 46.5527063],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6245745, 46.5527063],
+      [15.6232523, 46.5510439]
+    ]
+  }
+}

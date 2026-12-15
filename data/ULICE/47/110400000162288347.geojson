@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162288347",
+    "SIFRA": 27,
+    "NAZIV": "Kosovelova ulica",
+    "NAZIV_KRATKO": "Kosovelova ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Srečko Kosovel",
+    "SESTAVLJENA_SIFRA": 900060027
+  },
+  "bbox": [13.5661678, 45.5286284, 13.5663429, 45.5292255],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5661678, 45.5286284],
+      [13.5661683, 45.5286293],
+      [13.5662381, 45.5287519],
+      [13.566273, 45.5288168],
+      [13.5663142, 45.528914],
+      [13.566326, 45.5289883],
+      [13.5663429, 45.5292255]
+    ]
+  }
+}

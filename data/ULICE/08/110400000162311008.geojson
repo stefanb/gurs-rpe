@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162311008",
+    "SIFRA": 25,
+    "NAZIV": "Flegeričeva ulica",
+    "NAZIV_KRATKO": "Flegeričeva ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160025
+  },
+  "bbox": [15.8840285, 46.4292643, 15.8843298, 46.4299543],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8843298, 46.4292643],
+      [15.8842688, 46.429405],
+      [15.8840333, 46.4299432],
+      [15.8840285, 46.4299543]
+    ]
+  }
+}

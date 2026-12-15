@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162429263",
+    "SIFRA": 30,
+    "NAZIV": "Ulica 12. oktober",
+    "NAZIV_KRATKO": "Ulica 12. oktober",
+    "EID_OBCINA": "110200000110276875",
+    "EID_NASELJE": "110300000101349862",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1440200030
+  },
+  "bbox": [15.3847207, 46.3715798, 15.3882659, 46.3720332],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.3882659, 46.3720332],
+      [15.3870443, 46.3718906],
+      [15.3854636, 46.3717278],
+      [15.3851436, 46.3716935],
+      [15.3847207, 46.3715798]
+    ]
+  }
+}

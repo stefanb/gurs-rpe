@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161963122",
+    "SIFRA": 147,
+    "NAZIV": "Ulica Nade Žagarjeve",
+    "NAZIV_KRATKO": "Ulica Nade Žagarjeve",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Nada Žagar",
+    "SESTAVLJENA_SIFRA": 500410147
+  },
+  "bbox": [13.7132555, 45.5415024, 13.7145331, 45.542377],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7132555, 45.5415024],
+      [13.7133, 45.5415594],
+      [13.713457, 45.5417009],
+      [13.7137085, 45.5418865],
+      [13.7140246, 45.5420809],
+      [13.7143222, 45.5422563],
+      [13.7145331, 45.542377]
+    ]
+  }
+}

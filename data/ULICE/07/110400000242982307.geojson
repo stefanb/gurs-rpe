@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242982307",
+    "SIFRA": 15,
+    "NAZIV": "Akacijeva ulica",
+    "NAZIV_KRATKO": "Akacijeva ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101474330",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690010015
+  },
+  "bbox": [15.6978754, 46.4821673, 15.6993355, 46.4824335],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6978754, 46.4824331],
+      [15.697894, 46.4824335],
+      [15.6993355, 46.4821673]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161769586",
+    "SIFRA": 220,
+    "NAZIV": "Ulica Bibe Roecka",
+    "NAZIV_KRATKO": "Ulica Bibe Roecka",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030220
+  },
+  "bbox": [15.2751581, 46.2523536, 15.2752909, 46.2529832],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2751581, 46.2523536],
+      [15.2751712, 46.2524393],
+      [15.2752909, 46.2529832]
+    ]
+  }
+}

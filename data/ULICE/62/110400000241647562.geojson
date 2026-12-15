@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241647562",
+    "SIFRA": 712,
+    "NAZIV": "Urškina ulica",
+    "NAZIV_KRATKO": "Urškina ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200712
+  },
+  "bbox": [15.6852192, 46.5168914, 15.6863562, 46.5183227],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6852192, 46.5183227],
+      [15.6863562, 46.5168914]
+    ]
+  }
+}

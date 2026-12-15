@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189930582",
+    "SIFRA": 29,
+    "NAZIV": "Sokolska ulica",
+    "NAZIV_KRATKO": "Sokolska ulica",
+    "EID_OBCINA": "110200000110274409",
+    "EID_NASELJE": "110300000101488553",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1180150029
+  },
+  "bbox": [15.6486656, 46.6814499, 15.64933, 46.6818216],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.64933, 46.6818216],
+      [15.6493293, 46.6818213],
+      [15.6491501, 46.6817195],
+      [15.6486656, 46.6814499]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143394",
+    "SIFRA": 187,
+    "NAZIV": "Žitna ulica",
+    "NAZIV_KRATKO": "Žitna ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2024-11-27",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140187
+  },
+  "bbox": [14.3445876, 46.2507217, 14.3473103, 46.2528377],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.3445876, 46.2528377],
+        [14.3455428, 46.2520953],
+        [14.3473103, 46.2507217]
+      ],
+      [
+        [14.3455428, 46.2520953],
+        [14.3446486, 46.2515151]
+      ]
+    ]
+  }
+}

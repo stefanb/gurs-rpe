@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161962231",
+    "SIFRA": 170,
+    "NAZIV": "Voukova ulica",
+    "NAZIV_KRATKO": "Voukova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Ivan Vouk",
+    "SESTAVLJENA_SIFRA": 500410170
+  },
+  "bbox": [13.7321088, 45.5453241, 13.7321906, 45.5457015],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7321906, 45.5453241],
+      [13.7321906, 45.5453243],
+      [13.7321088, 45.5457015]
+    ]
+  }
+}

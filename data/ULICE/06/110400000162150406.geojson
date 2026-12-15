@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162150406",
+    "SIFRA": 33,
+    "NAZIV": "Baznikova ulica",
+    "NAZIV_KRATKO": "Baznikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110033
+  },
+  "bbox": [14.520818, 46.0296393, 14.5234879, 46.031599],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.520818, 46.0296393],
+      [14.521211, 46.0300017],
+      [14.5219094, 46.0306135],
+      [14.5225836, 46.0311969],
+      [14.523033, 46.031599],
+      [14.5234879, 46.0313585]
+    ]
+  }
+}

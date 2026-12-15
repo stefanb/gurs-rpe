@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162257383",
+    "SIFRA": 116,
+    "NAZIV": "Streliška ulica",
+    "NAZIV_KRATKO": "Streliška ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320116
+  },
+  "bbox": [15.1691122, 45.8048348, 15.1694351, 45.8054164],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1692021, 45.8048348],
+      [15.1691641, 45.804912],
+      [15.1691431, 45.8049982],
+      [15.1691122, 45.8053293],
+      [15.1694351, 45.8054164]
+    ]
+  }
+}

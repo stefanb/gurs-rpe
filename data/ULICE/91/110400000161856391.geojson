@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161856391",
+    "SIFRA": 28,
+    "NAZIV": "Porabska ulica",
+    "NAZIV_KRATKO": "Porabska ulica",
+    "EID_OBCINA": "110200000110272536",
+    "EID_NASELJE": "110300000100933179",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1000140028
+  },
+  "bbox": [16.0332474, 46.6456099, 16.0350682, 46.6464259],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.0350682, 46.6456099],
+      [16.0332474, 46.6464259]
+    ]
+  }
+}

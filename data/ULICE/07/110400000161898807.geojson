@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161898807",
+    "SIFRA": 92,
+    "NAZIV": "Ulica Prekomorskih brigad",
+    "NAZIV_KRATKO": "Ulica Prekomorskih brigad",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via delle Brigate d'Oltremare",
+    "SESTAVLJENA_SIFRA": 400040092
+  },
+  "bbox": [13.658058, 45.5350498, 13.6596409, 45.5358022],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [13.6596409, 45.5352891],
+        [13.658058, 45.5358022]
+      ],
+      [
+        [13.6587964, 45.5355618],
+        [13.6584686, 45.5350498]
+      ]
+    ]
+  }
+}

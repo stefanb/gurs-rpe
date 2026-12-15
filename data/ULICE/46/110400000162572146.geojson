@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162572146",
+    "SIFRA": 271,
+    "NAZIV": "Marčinkova ulica",
+    "NAZIV_KRATKO": "Marčinkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200271
+  },
+  "bbox": [15.6274809, 46.5497604, 15.6281914, 46.5504091],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6274809, 46.5497604],
+      [15.6281914, 46.5504091]
+    ]
+  }
+}

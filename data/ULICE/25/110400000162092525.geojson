@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162092525",
+    "SIFRA": 1244,
+    "NAZIV": "Ulica bratov Kraljič",
+    "NAZIV_KRATKO": "Ulica bratov Kraljič",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111244
+  },
+  "bbox": [14.4627685, 46.1105891, 14.464428, 46.1106797],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4627685, 46.1106797],
+      [14.463555, 46.1106362],
+      [14.464428, 46.1105891]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162662640",
+    "SIFRA": 49,
+    "NAZIV": "Sornikova ulica",
+    "NAZIV_KRATKO": "Sornikova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160049
+  },
+  "bbox": [15.5102571, 46.5397976, 15.5105065, 46.5404226],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5105065, 46.5397976],
+      [15.5102571, 46.5404226]
+    ]
+  }
+}

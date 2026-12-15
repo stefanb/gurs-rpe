@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162167129",
+    "SIFRA": 35,
+    "NAZIV": "Staneta Rozmana ulica",
+    "NAZIV_KRATKO": "Staneta Rozmana ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340035
+  },
+  "bbox": [16.2082064, 46.5123962, 16.208298, 46.5135971],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.208298, 46.5135971],
+      [16.208298, 46.5135955],
+      [16.2082792, 46.5131955],
+      [16.2082576, 46.5129014],
+      [16.2082562, 46.5126104],
+      [16.2082426, 46.5124477],
+      [16.2082064, 46.5123962]
+    ]
+  }
+}

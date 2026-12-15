@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162391430",
+    "SIFRA": 13,
+    "NAZIV": "Jakčeva ulica",
+    "NAZIV_KRATKO": "Jakčeva ulica",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120013
+  },
+  "bbox": [15.0850086, 46.5122142, 15.086906, 46.5134435],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0850086, 46.5122142],
+      [15.086906, 46.5134435]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161813152",
+    "SIFRA": 73,
+    "NAZIV": "Ulica Simona Jenka",
+    "NAZIV_KRATKO": "Ulica Simona Jenka",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2024-06-03",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100073
+  },
+  "bbox": [14.5924201, 46.1349612, 14.5926948, 46.1365475],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5924201, 46.1365475],
+      [14.5926801, 46.1351441],
+      [14.5926948, 46.1350287],
+      [14.5926874, 46.1349612]
+    ]
+  }
+}

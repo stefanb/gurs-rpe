@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162556453",
+    "SIFRA": 129,
+    "NAZIV": "Guličeva ulica",
+    "NAZIV_KRATKO": "Guličeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200129
+  },
+  "bbox": [15.6347806, 46.5503549, 15.635313, 46.5514519],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.635313, 46.5514519],
+      [15.6347806, 46.5503549]
+    ]
+  }
+}

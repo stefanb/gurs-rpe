@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201602250",
+    "SIFRA": 184,
+    "NAZIV": "Komeljeva ulica",
+    "NAZIV_KRATKO": "Komeljeva ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320184
+  },
+  "bbox": [15.1470838, 45.7939954, 15.1475019, 45.794735],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1475019, 45.794735],
+      [15.1470838, 45.7939954]
+    ]
+  }
+}

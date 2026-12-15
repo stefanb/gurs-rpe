@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162413341",
+    "SIFRA": 45,
+    "NAZIV": "Prežihova ulica",
+    "NAZIV_KRATKO": "Prežihova ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870045
+  },
+  "bbox": [15.5651391, 46.3915777, 15.5664784, 46.392179],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5664784, 46.3915777],
+      [15.5660856, 46.3917259],
+      [15.5655998, 46.3919057],
+      [15.5652492, 46.3921065],
+      [15.5651391, 46.392179]
+    ]
+  }
+}

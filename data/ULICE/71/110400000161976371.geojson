@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161976371",
+    "SIFRA": 20,
+    "NAZIV": "Loška ulica",
+    "NAZIV_KRATKO": "Loška ulica",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650020
+  },
+  "bbox": [14.8244153, 46.061102, 14.8258573, 46.0622146],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8258573, 46.061102],
+      [14.8258435, 46.061187],
+      [14.8255715, 46.0613802],
+      [14.8249118, 46.0618611],
+      [14.8244153, 46.0622146]
+    ]
+  }
+}

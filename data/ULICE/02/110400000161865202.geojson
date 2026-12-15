@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161865202",
+    "SIFRA": 7,
+    "NAZIV": "Cesta Toneta Kralja",
+    "NAZIV_KRATKO": "Cesta Toneta Kralja",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170007
+  },
+  "bbox": [14.6535289, 45.9458048, 14.6554123, 45.9459597],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6554123, 45.9458048],
+      [14.6535289, 45.9459597]
+    ]
+  }
+}

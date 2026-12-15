@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162290244",
+    "SIFRA": 44,
+    "NAZIV": "Pristaniška ulica",
+    "NAZIV_KRATKO": "Pristaniška ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via del Porto",
+    "SESTAVLJENA_SIFRA": 900060044
+  },
+  "bbox": [13.568667, 45.5279058, 13.568932, 45.5280803],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.568667, 45.5280803],
+      [13.568713, 45.5280072],
+      [13.5687591, 45.5279368],
+      [13.5687758, 45.5279058],
+      [13.5688599, 45.5279225],
+      [13.568932, 45.5279333]
+    ]
+  }
+}

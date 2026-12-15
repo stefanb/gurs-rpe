@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241879934",
+    "SIFRA": 21,
+    "NAZIV": "Ulica Leona Štuklja",
+    "NAZIV_KRATKO": "Ulica Leona Štuklja",
+    "EID_OBCINA": "110200000214336674",
+    "EID_NASELJE": "110300000101071052",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2040050021
+  },
+  "bbox": [15.8764505, 46.5709193, 15.877546, 46.5718902],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8772085, 46.5709193],
+      [15.877546, 46.5713886],
+      [15.8764505, 46.5718902]
+    ]
+  }
+}

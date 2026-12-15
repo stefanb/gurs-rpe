@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243570747",
+    "SIFRA": 1608,
+    "NAZIV": "Beograjska ulica",
+    "NAZIV_KRATKO": "Beograjska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111608
+  },
+  "bbox": [14.540862, 46.0611605, 14.541931, 46.0631218],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.541931, 46.0611605],
+      [14.5419309, 46.0611608],
+      [14.5415147, 46.0619801],
+      [14.540862, 46.0631218]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162592508",
+    "SIFRA": 451,
+    "NAZIV": "Ruska ulica",
+    "NAZIV_KRATKO": "Ruska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200451
+  },
+  "bbox": [15.6660518, 46.5329685, 15.669117, 46.5358762],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6660518, 46.5329685],
+      [15.6667366, 46.533617],
+      [15.6678513, 46.5346727],
+      [15.669117, 46.5358762]
+    ]
+  }
+}

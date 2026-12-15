@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162405248",
+    "SIFRA": 25,
+    "NAZIV": "Zidanškova ulica",
+    "NAZIV_KRATKO": "Zidanškova ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101334831",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130750025
+  },
+  "bbox": [15.6558435, 46.3949524, 15.6581553, 46.3966731],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6581553, 46.3949524],
+      [15.6571503, 46.3957087],
+      [15.6558435, 46.3966731]
+    ]
+  }
+}

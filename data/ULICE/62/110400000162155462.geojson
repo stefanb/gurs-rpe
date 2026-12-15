@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162155462",
+    "SIFRA": 323,
+    "NAZIV": "Hacetova ulica",
+    "NAZIV_KRATKO": "Hacetova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110323
+  },
+  "bbox": [14.4497012, 46.0331415, 14.4506569, 46.0345767],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4506569, 46.0331415],
+      [14.4504841, 46.0334415],
+      [14.4502829, 46.0337462],
+      [14.4500244, 46.0341099],
+      [14.4497012, 46.0345767]
+    ]
+  }
+}

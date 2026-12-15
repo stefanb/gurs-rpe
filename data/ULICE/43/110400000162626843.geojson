@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162626843",
+    "SIFRA": 23,
+    "NAZIV": "Ulica Jožeta Godca",
+    "NAZIV_KRATKO": "Ulica Jožeta Godca",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270023
+  },
+  "bbox": [15.5890365, 46.5453959, 15.5902337, 46.545545],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5890365, 46.545545],
+      [15.5902337, 46.5453959]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162144185",
+    "SIFRA": 1403,
+    "NAZIV": "Vrhovci, cesta III",
+    "NAZIV_KRATKO": "Vrhovci, cesta III",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111403
+  },
+  "bbox": [14.4602004, 46.040271, 14.4607181, 46.0413061],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4607181, 46.0413061],
+      [14.4604557, 46.0408071],
+      [14.4602004, 46.040271]
+    ]
+  }
+}

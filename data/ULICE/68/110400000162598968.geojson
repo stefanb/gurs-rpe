@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162598968",
+    "SIFRA": 510,
+    "NAZIV": "Teplyjevo naselje",
+    "NAZIV_KRATKO": "Teplyjevo naselje",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200510
+  },
+  "bbox": [15.6033927, 46.5408542, 15.6047656, 46.5409289],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6047656, 46.5408753],
+      [15.6036448, 46.5409289],
+      [15.6036116, 46.5409276],
+      [15.6035741, 46.5409171],
+      [15.6034079, 46.5408594],
+      [15.6033927, 46.5408542]
+    ]
+  }
+}

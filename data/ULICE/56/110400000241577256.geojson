@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241577256",
+    "SIFRA": 30,
+    "NAZIV": "Viničarska ulica",
+    "NAZIV_KRATKO": "Viničarska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270030
+  },
+  "bbox": [15.6027093, 46.547776, 15.6028779, 46.5483148],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6028779, 46.5483148],
+      [15.6028774, 46.5483134],
+      [15.6027093, 46.547776]
+    ]
+  }
+}

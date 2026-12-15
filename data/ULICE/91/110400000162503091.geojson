@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162503091",
+    "SIFRA": 21,
+    "NAZIV": "Kurirska pot",
+    "NAZIV_KRATKO": "Kurirska pot",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190021
+  },
+  "bbox": [14.2893579, 45.9619427, 14.289649, 45.9641741],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.289649, 45.9641741],
+      [14.2895664, 45.9635226],
+      [14.2894717, 45.962824],
+      [14.2893579, 45.9620097],
+      [14.2894208, 45.9619427]
+    ]
+  }
+}

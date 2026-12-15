@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161958122",
+    "SIFRA": 109,
+    "NAZIV": "Resslova ulica",
+    "NAZIV_KRATKO": "Resslova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle Josef Ressel",
+    "SESTAVLJENA_SIFRA": 500410109
+  },
+  "bbox": [13.725568, 45.5482526, 13.7259538, 45.5489169],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7259538, 45.5482526],
+      [13.7259534, 45.5482544],
+      [13.7259062, 45.5484775],
+      [13.7257311, 45.5487092],
+      [13.725568, 45.5489168],
+      [13.725568, 45.5489169]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162520343",
+    "SIFRA": 2,
+    "NAZIV": "Arničeva ulica",
+    "NAZIV_KRATKO": "Arničeva ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380002
+  },
+  "bbox": [15.1560854, 46.255096, 15.1561766, 46.2555272],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1560854, 46.255096],
+      [15.1561042, 46.2551768],
+      [15.1561443, 46.2553272],
+      [15.1561766, 46.2555272]
+    ]
+  }
+}

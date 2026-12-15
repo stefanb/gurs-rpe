@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162160116",
+    "SIFRA": 558,
+    "NAZIV": "Lipahova ulica",
+    "NAZIV_KRATKO": "Lipahova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110558
+  },
+  "bbox": [14.461335, 46.0318996, 14.4615347, 46.033614],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.461335, 46.033614],
+      [14.4614127, 46.03301],
+      [14.461413, 46.0330072],
+      [14.4615347, 46.0318996]
+    ]
+  }
+}

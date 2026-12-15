@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162565363",
+    "SIFRA": 212,
+    "NAZIV": "Kosova ulica",
+    "NAZIV_KRATKO": "Kosova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200212
+  },
+  "bbox": [15.5987025, 46.540659, 15.6007256, 46.5414417],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6007256, 46.540659],
+      [15.6006462, 46.5407175],
+      [15.6005617, 46.5407636],
+      [15.6004467, 46.5408084],
+      [15.5987025, 46.5414417]
+    ]
+  }
+}

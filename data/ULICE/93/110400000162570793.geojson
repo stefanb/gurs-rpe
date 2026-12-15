@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162570793",
+    "SIFRA": 257,
+    "NAZIV": "Lorgerjeva ulica",
+    "NAZIV_KRATKO": "Lorgerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200257
+  },
+  "bbox": [15.6218155, 46.549484, 15.6229101, 46.5498148],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6229101, 46.549484],
+      [15.6218155, 46.5498148]
+    ]
+  }
+}

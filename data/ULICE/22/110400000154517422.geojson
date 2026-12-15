@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154517422",
+    "SIFRA": 53,
+    "NAZIV": "Šoferska ulica",
+    "NAZIV_KRATKO": "Šoferska ulica",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046534",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540850053
+  },
+  "bbox": [15.4841074, 45.9661231, 15.4853258, 45.9665211],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4841074, 45.9661231],
+      [15.4844307, 45.9661872],
+      [15.4848511, 45.9663219],
+      [15.4851969, 45.9664438],
+      [15.4853258, 45.9665211]
+    ]
+  }
+}

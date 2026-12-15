@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162330990",
+    "SIFRA": 1,
+    "NAZIV": "Borisova ulica",
+    "NAZIV_KRATKO": "Borisova ulica",
+    "EID_OBCINA": "110200000110279382",
+    "EID_NASELJE": "110300000101262404",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 810030001
+  },
+  "bbox": [15.1547227, 46.6083708, 15.15643, 46.6086037],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.15643, 46.6086037],
+      [15.1553731, 46.6084596],
+      [15.1547227, 46.6083708]
+    ]
+  }
+}

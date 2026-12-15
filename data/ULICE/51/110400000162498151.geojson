@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162498151",
+    "SIFRA": 17,
+    "NAZIV": "Pionirska cesta",
+    "NAZIV_KRATKO": "Pionirska cesta",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020017
+  },
+  "bbox": [14.3696109, 46.009905, 14.3708734, 46.01066],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3696109, 46.009905],
+      [14.3701734, 46.0102422],
+      [14.370455, 46.0103977],
+      [14.3705988, 46.0104996],
+      [14.3708734, 46.01066]
+    ]
+  }
+}

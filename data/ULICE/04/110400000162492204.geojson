@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162492204",
+    "SIFRA": 4,
+    "NAZIV": "Demšarjeva ulica",
+    "NAZIV_KRATKO": "Demšarjeva ulica",
+    "EID_OBCINA": "110200000110265670",
+    "EID_NASELJE": "110300000101450587",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 50010004
+  },
+  "bbox": [14.3674126, 45.9245821, 14.3679511, 45.9264469],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3674126, 45.9264469],
+      [14.3677323, 45.9256255],
+      [14.3679511, 45.9245821]
+    ]
+  }
+}

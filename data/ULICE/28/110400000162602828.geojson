@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162602828",
+    "SIFRA": 546,
+    "NAZIV": "Ulica bratov Mernikov",
+    "NAZIV_KRATKO": "Ulica bratov Mernikov",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200546
+  },
+  "bbox": [15.5953802, 46.5397221, 15.5968729, 46.54018],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5968729, 46.5397221],
+      [15.5953802, 46.54018]
+    ]
+  }
+}

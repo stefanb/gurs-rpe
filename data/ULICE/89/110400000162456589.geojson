@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162456589",
+    "SIFRA": 25,
+    "NAZIV": "Šavlijeva ulica",
+    "NAZIV_KRATKO": "Šavlijeva ulica",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600025
+  },
+  "bbox": [13.7308051, 46.183552, 13.7322079, 46.1839726],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7308051, 46.183552],
+      [13.7318827, 46.1838644],
+      [13.7322079, 46.1839726]
+    ]
+  }
+}

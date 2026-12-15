@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162058773",
+    "SIFRA": 622,
+    "NAZIV": "Mekinčeva ulica",
+    "NAZIV_KRATKO": "Mekinčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110622
+  },
+  "bbox": [14.5405297, 46.0505591, 14.543122, 46.0508971],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5405297, 46.0508971],
+      [14.543122, 46.0505591]
+    ]
+  }
+}

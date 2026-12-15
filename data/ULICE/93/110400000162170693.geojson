@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162170693",
+    "SIFRA": 38,
+    "NAZIV": "Ulica Ante Trstenjaka",
+    "NAZIV_KRATKO": "Ulica Ante Trstenjaka",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340038
+  },
+  "bbox": [16.207364, 46.5112822, 16.2081966, 46.5123897],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2081966, 46.5123897],
+      [16.2080049, 46.512126],
+      [16.20778, 46.5118206],
+      [16.207364, 46.5112822]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162506359",
+    "SIFRA": 27,
+    "NAZIV": "Možinova ulica",
+    "NAZIV_KRATKO": "Možinova ulica",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190027
+  },
+  "bbox": [14.2996141, 45.970954, 14.3012684, 45.9716966],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3012684, 45.970954],
+      [14.3010514, 45.9710157],
+      [14.3007197, 45.9711759],
+      [14.3001409, 45.9714428],
+      [14.2996141, 45.9716966]
+    ]
+  }
+}

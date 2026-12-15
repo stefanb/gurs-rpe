@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162550761",
+    "SIFRA": 79,
+    "NAZIV": "Dravska ulica",
+    "NAZIV_KRATKO": "Dravska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200079
+  },
+  "bbox": [15.6453353, 46.5565159, 15.6458441, 46.5569453],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6458255, 46.5565159],
+      [15.6458441, 46.5569437],
+      [15.6457515, 46.5569453],
+      [15.6453506, 46.5568305],
+      [15.6453353, 46.5565319]
+    ]
+  }
+}

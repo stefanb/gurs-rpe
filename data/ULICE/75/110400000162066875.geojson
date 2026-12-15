@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162066875",
+    "SIFRA": 484,
+    "NAZIV": "Kovinarska ulica",
+    "NAZIV_KRATKO": "Kovinarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110484
+  },
+  "bbox": [14.4900062, 46.0801568, 14.4912785, 46.0804379],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4912785, 46.0801568],
+      [14.4907783, 46.080358],
+      [14.4906499, 46.0801947],
+      [14.4900062, 46.0804379]
+    ]
+  }
+}

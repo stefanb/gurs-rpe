@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162580750",
+    "SIFRA": 347,
+    "NAZIV": "Pajkova ulica",
+    "NAZIV_KRATKO": "Pajkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2024-07-01",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200347
+  },
+  "bbox": [15.6345988, 46.5412571, 15.6377641, 46.5421355],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6377641, 46.5412571],
+      [15.6352351, 46.5421355],
+      [15.6345988, 46.5415186]
+    ]
+  }
+}

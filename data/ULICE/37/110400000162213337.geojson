@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162213337",
+    "SIFRA": 46,
+    "NAZIV": "Prvomajska ulica",
+    "NAZIV_KRATKO": "Prvomajska ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060046
+  },
+  "bbox": [16.1552785, 46.6528251, 16.1575145, 46.6534887],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1575145, 46.6528251],
+      [16.1558642, 46.6534218],
+      [16.1556017, 46.6534887],
+      [16.1552785, 46.6530991]
+    ]
+  }
+}

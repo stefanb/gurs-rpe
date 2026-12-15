@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162585551",
+    "SIFRA": 388,
+    "NAZIV": "Potiskova ulica",
+    "NAZIV_KRATKO": "Potiskova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200388
+  },
+  "bbox": [15.6847321, 46.5259772, 15.6870569, 46.5265352],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6847321, 46.5265352],
+      [15.6870569, 46.5259772]
+    ]
+  }
+}

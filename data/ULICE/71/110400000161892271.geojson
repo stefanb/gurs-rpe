@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161892271",
+    "SIFRA": 13,
+    "NAZIV": "Gasilska ulica",
+    "NAZIV_KRATKO": "Gasilska ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo dei Pompieri",
+    "SESTAVLJENA_SIFRA": 400040013
+  },
+  "bbox": [13.6590372, 45.5370206, 13.6592054, 45.5372728],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6592054, 45.5372728],
+      [13.6591319, 45.5371403],
+      [13.6590372, 45.5370206]
+    ]
+  }
+}

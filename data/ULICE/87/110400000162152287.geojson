@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152287",
+    "SIFRA": 527,
+    "NAZIV": "Kusoldova ulica",
+    "NAZIV_KRATKO": "Kusoldova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-08-02",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110527
+  },
+  "bbox": [14.5027948, 46.0295754, 14.5071596, 46.0302179],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5027948, 46.0295754],
+      [14.5071596, 46.0302179]
+    ]
+  }
+}

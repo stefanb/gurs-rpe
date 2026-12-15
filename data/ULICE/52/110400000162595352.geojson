@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162595352",
+    "SIFRA": 501,
+    "NAZIV": "Stantetova ulica",
+    "NAZIV_KRATKO": "Stantetova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200501
+  },
+  "bbox": [15.6257785, 46.5414504, 15.6266569, 46.5434789],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6266569, 46.5434789],
+      [15.6257785, 46.5414504]
+    ]
+  }
+}

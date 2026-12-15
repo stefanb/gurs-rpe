@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162593654",
+    "SIFRA": 461,
+    "NAZIV": "Slivniška ulica",
+    "NAZIV_KRATKO": "Slivniška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200461
+  },
+  "bbox": [15.6680643, 46.5286047, 15.6694188, 46.5296905],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6694188, 46.5296905],
+      [15.6688966, 46.5292628],
+      [15.6681447, 46.5286683],
+      [15.6680643, 46.5286047]
+    ]
+  }
+}

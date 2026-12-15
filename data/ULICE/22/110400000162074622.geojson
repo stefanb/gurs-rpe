@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162074622",
+    "SIFRA": 1488,
+    "NAZIV": "Železnikarjeva ulica",
+    "NAZIV_KRATKO": "Železnikarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111488
+  },
+  "bbox": [14.4979799, 46.0646842, 14.4985786, 46.0663731],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4979799, 46.0646842],
+      [14.498132, 46.0650763],
+      [14.498351, 46.0657217],
+      [14.4985786, 46.0663731]
+    ]
+  }
+}

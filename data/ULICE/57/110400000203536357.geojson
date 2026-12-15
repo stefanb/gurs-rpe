@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000203536357",
+    "SIFRA": 97,
+    "NAZIV": "Travniška pot",
+    "NAZIV_KRATKO": "Travniška pot",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120097
+  },
+  "bbox": [15.6071768, 45.904796, 15.6074594, 45.9050734],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6074594, 45.904796],
+      [15.6071768, 45.9050734]
+    ]
+  }
+}

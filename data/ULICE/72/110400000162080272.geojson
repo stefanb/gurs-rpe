@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162080272",
+    "SIFRA": 44,
+    "NAZIV": "Bernikova ulica",
+    "NAZIV_KRATKO": "Bernikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110044
+  },
+  "bbox": [14.4506406, 46.1021509, 14.4513949, 46.1028431],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4513949, 46.1028431],
+      [14.4511146, 46.1026006],
+      [14.4508528, 46.1023558],
+      [14.4506406, 46.1021509]
+    ]
+  }
+}

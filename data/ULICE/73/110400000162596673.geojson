@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162596673",
+    "SIFRA": 487,
+    "NAZIV": "Svarunova ulica",
+    "NAZIV_KRATKO": "Svarunova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200487
+  },
+  "bbox": [15.6143675, 46.5605468, 15.6167647, 46.5608222],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6167647, 46.5608222],
+      [15.6155773, 46.5606862],
+      [15.6143675, 46.5605468]
+    ]
+  }
+}

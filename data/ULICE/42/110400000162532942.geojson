@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162532942",
+    "SIFRA": 28,
+    "NAZIV": "Stara pot",
+    "NAZIV_KRATKO": "Stara pot",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101475220",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600040028
+  },
+  "bbox": [15.660519, 46.4628947, 15.6612281, 46.4632714],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.660519, 46.4628947],
+      [15.6612281, 46.4632714]
+    ]
+  }
+}

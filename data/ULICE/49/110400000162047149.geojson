@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162047149",
+    "SIFRA": 519,
+    "NAZIV": "Kudrova ulica",
+    "NAZIV_KRATKO": "Kudrova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110519
+  },
+  "bbox": [14.5992264, 46.0530581, 14.5992642, 46.0538808],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5992264, 46.0530581],
+      [14.599252, 46.0532143],
+      [14.5992642, 46.0533869],
+      [14.5992592, 46.0536058],
+      [14.5992572, 46.0538808]
+    ]
+  }
+}

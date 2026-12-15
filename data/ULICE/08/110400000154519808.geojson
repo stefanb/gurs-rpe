@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154519808",
+    "SIFRA": 4,
+    "NAZIV": "Gasilska pot",
+    "NAZIV_KRATKO": "Gasilska pot",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046708",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540870004
+  },
+  "bbox": [15.476796, 45.9376311, 15.4775581, 45.9378488],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.476796, 45.9377895],
+      [15.4768756, 45.9376311],
+      [15.4771873, 45.9377519],
+      [15.4773007, 45.9377948],
+      [15.4775581, 45.9378488]
+    ]
+  }
+}

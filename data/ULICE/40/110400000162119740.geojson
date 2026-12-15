@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162119740",
+    "SIFRA": 48,
+    "NAZIV": "Bičevje",
+    "NAZIV_KRATKO": "Bičevje",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110048
+  },
+  "bbox": [14.492401, 46.0456191, 14.4940976, 46.0461623],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4940976, 46.0461623],
+      [14.4933177, 46.0459101],
+      [14.4924047, 46.0456204],
+      [14.492401, 46.0456191]
+    ]
+  }
+}

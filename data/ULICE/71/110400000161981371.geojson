@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161981371",
+    "SIFRA": 242,
+    "NAZIV": "Franketova ulica",
+    "NAZIV_KRATKO": "Franketova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110242
+  },
+  "bbox": [14.5046058, 46.0676571, 14.5051335, 46.068208],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5051335, 46.0676571],
+      [14.5046456, 46.0676759],
+      [14.5046058, 46.0676826],
+      [14.5046244, 46.0678348],
+      [14.5046408, 46.068208]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162571171",
+    "SIFRA": 261,
+    "NAZIV": "Machova ulica",
+    "NAZIV_KRATKO": "Machova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200261
+  },
+  "bbox": [15.6431517, 46.5525137, 15.6435677, 46.5533352],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6435677, 46.5533352],
+      [15.6431517, 46.5525137]
+    ]
+  }
+}

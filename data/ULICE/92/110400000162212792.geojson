@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162212792",
+    "SIFRA": 11,
+    "NAZIV": "Finžgarjeva ulica",
+    "NAZIV_KRATKO": "Finžgarjeva ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060011
+  },
+  "bbox": [16.1729248, 46.6534164, 16.1736635, 46.6565219],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1729248, 46.6534164],
+      [16.1736635, 46.6565219]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165688139",
+    "SIFRA": 14,
+    "NAZIV": "Ulica Ob železnici",
+    "NAZIV_KRATKO": "Ulica Ob železnici",
+    "EID_OBCINA": "110200000110274078",
+    "EID_NASELJE": "110300000101344632",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1140210014
+  },
+  "bbox": [15.5009384, 46.3006024, 15.5010905, 46.3013891],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5010905, 46.3006024],
+      [15.5010357, 46.3007586],
+      [15.5010285, 46.3009989],
+      [15.5009384, 46.3013891]
+    ]
+  }
+}

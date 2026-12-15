@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162548435",
+    "SIFRA": 59,
+    "NAZIV": "Čolnikova ulica",
+    "NAZIV_KRATKO": "Čolnikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200059
+  },
+  "bbox": [15.6193683, 46.5523736, 15.6201659, 46.553563],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6201659, 46.553563],
+      [15.6193683, 46.5523736]
+    ]
+  }
+}

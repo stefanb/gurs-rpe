@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162495132",
+    "SIFRA": 5,
+    "NAZIV": "Lepa pot",
+    "NAZIV_KRATKO": "Lepa pot",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451049",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080010005
+  },
+  "bbox": [14.382517, 46.0195269, 14.3834489, 46.0201837],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3834367, 46.0195269],
+      [14.3834489, 46.0196447],
+      [14.382517, 46.0201837]
+    ]
+  }
+}

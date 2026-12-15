@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162246261",
+    "SIFRA": 10,
+    "NAZIV": "Pirjevčeva ulica",
+    "NAZIV_KRATKO": "Pirjevčeva ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101184418",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840390010
+  },
+  "bbox": [13.6454214, 45.9691521, 13.6469409, 45.9694593],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6454214, 45.9691521],
+      [13.6455796, 45.969178],
+      [13.6460855, 45.9692873],
+      [13.6467061, 45.9694101],
+      [13.6469409, 45.9694593]
+    ]
+  }
+}

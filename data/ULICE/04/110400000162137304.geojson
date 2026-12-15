@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162137304",
+    "SIFRA": 1022,
+    "NAZIV": "Rožna dolina, cesta XIII",
+    "NAZIV_KRATKO": "Rožna dolina, cesta XIII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111022
+  },
+  "bbox": [14.4803133, 46.0475134, 14.4810853, 46.0487144],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4810853, 46.0475134],
+      [14.4810726, 46.0475339],
+      [14.4806992, 46.0481319],
+      [14.4804184, 46.0485764],
+      [14.4803231, 46.0487015],
+      [14.4803133, 46.0487144]
+    ]
+  }
+}

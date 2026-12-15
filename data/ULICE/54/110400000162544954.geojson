@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544954",
+    "SIFRA": 27,
+    "NAZIV": "Betettova ulica",
+    "NAZIV_KRATKO": "Betettova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200027
+  },
+  "bbox": [15.629373, 46.5394219, 15.6312473, 46.5413233],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6312473, 46.5413233],
+      [15.6306613, 46.5407406],
+      [15.6301507, 46.5402507],
+      [15.6300955, 46.5401975],
+      [15.629373, 46.5394219]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194668250",
+    "SIFRA": 3,
+    "NAZIV": "Bela ulica",
+    "NAZIV_KRATKO": "Bela ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000194667790",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800120003
+  },
+  "bbox": [16.1381791, 46.6535307, 16.1385893, 46.6554172],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1381791, 46.6535307],
+      [16.1385873, 46.6554082],
+      [16.1385893, 46.6554172]
+    ]
+  }
+}

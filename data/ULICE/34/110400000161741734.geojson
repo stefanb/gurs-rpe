@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161741734",
+    "SIFRA": 22,
+    "NAZIV": "Gradnikova ulica",
+    "NAZIV_KRATKO": "Gradnikova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120022
+  },
+  "bbox": [15.6051401, 45.9031537, 15.605637, 45.9038926],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6051401, 45.9038926],
+      [15.605637, 45.9031537]
+    ]
+  }
+}

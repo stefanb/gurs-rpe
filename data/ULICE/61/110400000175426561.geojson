@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175426561",
+    "SIFRA": 26,
+    "NAZIV": "Ulica Antona Umnika",
+    "NAZIV_KRATKO": "Ulica Antona Umnika",
+    "EID_OBCINA": "110200000110274318",
+    "EID_NASELJE": "110300000101033714",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1170080026
+  },
+  "bbox": [14.4146766, 46.23772, 14.4165915, 46.2380961],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4146766, 46.2380961],
+      [14.4165915, 46.23772]
+    ]
+  }
+}

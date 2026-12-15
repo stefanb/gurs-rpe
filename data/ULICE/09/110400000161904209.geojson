@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161904209",
+    "SIFRA": 30,
+    "NAZIV": "Vrtača",
+    "NAZIV_KRATKO": "Vrtača",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Conca",
+    "SESTAVLJENA_SIFRA": 400050030
+  },
+  "bbox": [13.6450404, 45.5270616, 13.6453201, 45.5277462],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6450404, 45.5277462],
+      [13.6450411, 45.5277446],
+      [13.645042, 45.5277423],
+      [13.6453201, 45.5270616]
+    ]
+  }
+}

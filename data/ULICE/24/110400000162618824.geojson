@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162618824",
+    "SIFRA": 9,
+    "NAZIV": "Dravska pot",
+    "NAZIV_KRATKO": "Dravska pot",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030009
+  },
+  "bbox": [15.6979009, 46.5114914, 15.700831, 46.5120123],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.700831, 46.5120123],
+      [15.6979009, 46.5114914]
+    ]
+  }
+}

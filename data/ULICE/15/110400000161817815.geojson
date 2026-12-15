@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161817815",
+    "SIFRA": 10,
+    "NAZIV": "Ihanska cesta",
+    "NAZIV_KRATKO": "Ihanska cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100908908",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230160010
+  },
+  "bbox": [14.6155042, 46.1225703, 14.6173302, 46.1235001],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6155042, 46.1225703],
+      [14.6160542, 46.1229246],
+      [14.6173302, 46.1235001]
+    ]
+  }
+}

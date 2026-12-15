@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161974830",
+    "SIFRA": 45,
+    "NAZIV": "Ulica Mire Pregljeve",
+    "NAZIV_KRATKO": "Ulica Mire Pregljeve",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650045
+  },
+  "bbox": [14.8315921, 46.0559746, 14.832711, 46.0579189],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8315921, 46.0579189],
+      [14.832082, 46.0571251],
+      [14.8321964, 46.0569763],
+      [14.8324512, 46.0565406],
+      [14.8325718, 46.0563221],
+      [14.832711, 46.0559746]
+    ]
+  }
+}

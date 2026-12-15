@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162626504",
+    "SIFRA": 19,
+    "NAZIV": "Pod izviri",
+    "NAZIV_KRATKO": "Pod izviri",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270019
+  },
+  "bbox": [15.5888269, 46.5382884, 15.5894892, 46.5392698],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5894892, 46.5392698],
+      [15.5888269, 46.5382884]
+    ]
+  }
+}

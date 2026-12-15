@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162608510",
+    "SIFRA": 597,
+    "NAZIV": "Ulica Silvire Tomasini",
+    "NAZIV_KRATKO": "Ulica Silvire Tomasini",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200597
+  },
+  "bbox": [15.6828687, 46.5266883, 15.6847458, 46.5270555],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6828687, 46.5270555],
+      [15.6838112, 46.5268641],
+      [15.6845067, 46.5267207],
+      [15.6846338, 46.5267],
+      [15.6847458, 46.5266883]
+    ]
+  }
+}

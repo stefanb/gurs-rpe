@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088507",
+    "SIFRA": 923,
+    "NAZIV": "Pot za razori",
+    "NAZIV_KRATKO": "Pot za razori",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110923
+  },
+  "bbox": [14.4640358, 46.1016684, 14.4660466, 46.1026763],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4640358, 46.1026763],
+      [14.4646584, 46.1023537],
+      [14.4653829, 46.101981],
+      [14.4660466, 46.1016684]
+    ]
+  }
+}

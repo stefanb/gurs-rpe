@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162624558",
+    "SIFRA": 1,
+    "NAZIV": "Čevljarska ulica",
+    "NAZIV_KRATKO": "Čevljarska ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101477861",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600050001
+  },
+  "bbox": [15.6663879, 46.4675033, 15.667177, 46.4685567],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6663879, 46.4685567],
+      [15.667177, 46.4675033]
+    ]
+  }
+}

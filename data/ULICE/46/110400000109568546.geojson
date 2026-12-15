@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109568546",
+    "SIFRA": 25,
+    "NAZIV": "Parmova ulica",
+    "NAZIV_KRATKO": "Parmova ulica",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2025-01-16",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650025
+  },
+  "bbox": [14.8269754, 46.058257, 14.8275411, 46.05872],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8275411, 46.058257],
+      [14.8269754, 46.05872]
+    ]
+  }
+}

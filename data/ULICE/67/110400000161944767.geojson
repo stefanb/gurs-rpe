@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161944767",
+    "SIFRA": 5,
+    "NAZIV": "Brezova pot",
+    "NAZIV_KRATKO": "Brezova pot",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470005
+  },
+  "bbox": [14.8729662, 45.6314733, 14.8742937, 45.6319095],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8729662, 45.6314733],
+      [14.8742937, 45.6319095]
+    ]
+  }
+}

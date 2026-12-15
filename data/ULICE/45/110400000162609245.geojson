@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162609245",
+    "SIFRA": 604,
+    "NAZIV": "Ulica tabornikov",
+    "NAZIV_KRATKO": "Ulica tabornikov",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200604
+  },
+  "bbox": [15.6148748, 46.561048, 15.6168429, 46.5617946],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6168429, 46.561048],
+      [15.615687, 46.5614878],
+      [15.6148748, 46.5617946]
+    ]
+  }
+}

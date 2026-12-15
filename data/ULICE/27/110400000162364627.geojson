@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162364627",
+    "SIFRA": 16,
+    "NAZIV": "Stara ulica",
+    "NAZIV_KRATKO": "Stara ulica",
+    "EID_OBCINA": "110200000110272882",
+    "EID_NASELJE": "110300000101279044",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1030180016
+  },
+  "bbox": [14.9651404, 46.5453423, 14.9660622, 46.5458982],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.9660622, 46.5453423],
+      [14.9658605, 46.5454663],
+      [14.9657165, 46.5455954],
+      [14.9652629, 46.5458337],
+      [14.9651404, 46.5458982]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161882470",
+    "SIFRA": 46,
+    "NAZIV": "Ulica Vinka Mohoriča",
+    "NAZIV_KRATKO": "Ulica Vinka Mohoriča",
+    "EID_OBCINA": "110200000110268930",
+    "EID_NASELJE": "110300000100964059",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 360090046
+  },
+  "bbox": [14.0179017, 45.9973922, 14.0185268, 45.9988919],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.0185268, 45.9973922],
+      [14.0184492, 45.9973926],
+      [14.0183925, 45.9974142],
+      [14.0183566, 45.9974555],
+      [14.0183382, 45.9975043],
+      [14.0179017, 45.9988919]
+    ]
+  }
+}

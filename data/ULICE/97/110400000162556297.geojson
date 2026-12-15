@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162556297",
+    "SIFRA": 127,
+    "NAZIV": "Groharjeva ulica",
+    "NAZIV_KRATKO": "Groharjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200127
+  },
+  "bbox": [15.6257355, 46.5502948, 15.6275336, 46.5520224],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6275336, 46.5520224],
+      [15.6257355, 46.5502948]
+    ]
+  }
+}

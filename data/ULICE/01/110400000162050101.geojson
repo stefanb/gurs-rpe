@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162050101",
+    "SIFRA": 723,
+    "NAZIV": "Novo Polje, cesta XXIII",
+    "NAZIV_KRATKO": "Novo Polje, cesta XXIII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-12-06",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110723
+  },
+  "bbox": [14.5831947, 46.0660883, 14.583208, 46.0669659],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5831947, 46.0660883],
+      [14.5832035, 46.0662334],
+      [14.5832013, 46.0665305],
+      [14.583208, 46.0669659]
+    ]
+  }
+}

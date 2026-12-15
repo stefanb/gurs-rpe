@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162144268",
+    "SIFRA": 1404,
+    "NAZIV": "Vrhovci, cesta IV",
+    "NAZIV_KRATKO": "Vrhovci, cesta IV",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111404
+  },
+  "bbox": [14.4571566, 46.0429053, 14.4579682, 46.0437358],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4571566, 46.0429053],
+      [14.4573469, 46.0430972],
+      [14.4575657, 46.0433267],
+      [14.4577705, 46.0435362],
+      [14.4579682, 46.0437358]
+    ]
+  }
+}

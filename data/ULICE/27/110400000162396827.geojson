@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162396827",
+    "SIFRA": 6,
+    "NAZIV": "Kettejeva ulica",
+    "NAZIV_KRATKO": "Kettejeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101329088",
+    "DATUM_SYS": "2025-03-26",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130210006
+  },
+  "bbox": [15.6028187, 46.4221553, 15.6042083, 46.4226267],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6042083, 46.4221553],
+      [15.6038145, 46.4223048],
+      [15.603329, 46.4224909],
+      [15.6029864, 46.4226267],
+      [15.6028187, 46.4223696]
+    ]
+  }
+}

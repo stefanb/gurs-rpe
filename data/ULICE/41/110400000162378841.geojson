@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162378841",
+    "SIFRA": 15,
+    "NAZIV": "Ulica Brkinskega odreda",
+    "NAZIV_KRATKO": "Ulica Brkinskega odreda",
+    "EID_OBCINA": "110200000110267296",
+    "EID_NASELJE": "110300000101306201",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 190050015
+  },
+  "bbox": [13.9664108, 45.6857408, 13.9678431, 45.6866534],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9678431, 45.6866534],
+      [13.9664108, 45.6857408]
+    ]
+  }
+}

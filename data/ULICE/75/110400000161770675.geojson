@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161770675",
+    "SIFRA": 237,
+    "NAZIV": "Ulica Ivanke Uranjekove",
+    "NAZIV_KRATKO": "Ulica Ivanke Uranjekove",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030237
+  },
+  "bbox": [15.2620004, 46.2278276, 15.2622071, 46.2283609],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2622071, 46.2283609],
+      [15.2621294, 46.2282356],
+      [15.2620891, 46.2281342],
+      [15.2620221, 46.2280348],
+      [15.26203, 46.2280053],
+      [15.2620004, 46.2279444],
+      [15.2620079, 46.2278276]
+    ]
+  }
+}

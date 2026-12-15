@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161965762",
+    "SIFRA": 129,
+    "NAZIV": "Tiha pot",
+    "NAZIV_KRATKO": "Tiha pot",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": "Vicolo della Quiete",
+    "SESTAVLJENA_SIFRA": 500410129
+  },
+  "bbox": [13.7270263, 45.5358234, 13.7279178, 45.5365571],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7279178, 45.5358234],
+      [13.7279171, 45.535824],
+      [13.7270263, 45.5365571]
+    ]
+  }
+}

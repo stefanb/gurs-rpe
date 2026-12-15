@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162410248",
+    "SIFRA": 57,
+    "NAZIV": "Tavčarjeva ulica",
+    "NAZIV_KRATKO": "Tavčarjeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870057
+  },
+  "bbox": [15.5733716, 46.3896142, 15.5744826, 46.3901192],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5733716, 46.3901192],
+      [15.5733738, 46.3901182],
+      [15.5736862, 46.3899735],
+      [15.5739923, 46.3898397],
+      [15.5742871, 46.3897059],
+      [15.5744826, 46.3896142]
+    ]
+  }
+}

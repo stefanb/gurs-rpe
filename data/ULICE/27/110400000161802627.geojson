@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161802627",
+    "SIFRA": 36,
+    "NAZIV": "Ulica heroja Jožeta Mihelčiča",
+    "NAZIV_KRATKO": "Ulica heroja Jožeta Mihelčiča",
+    "EID_OBCINA": "110200000110266991",
+    "EID_NASELJE": "110300000100888282",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 170140036
+  },
+  "bbox": [15.184917, 45.5669619, 15.1868601, 45.5674768],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1868601, 45.5669619],
+      [15.1862156, 45.5673391],
+      [15.1860877, 45.5673969],
+      [15.1859521, 45.5674421],
+      [15.1857754, 45.567473],
+      [15.1856345, 45.5674768],
+      [15.184917, 45.56746]
+    ]
+  }
+}

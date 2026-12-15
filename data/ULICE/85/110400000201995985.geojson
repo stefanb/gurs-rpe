@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201995985",
+    "SIFRA": 204,
+    "NAZIV": "Ulica Ivane Oblak",
+    "NAZIV_KRATKO": "Ulica Ivane Oblak",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320204
+  },
+  "bbox": [15.15896, 45.8247091, 15.1592887, 45.8258264],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.15896, 45.8258264],
+      [15.1590249, 45.8257328],
+      [15.1590469, 45.825567],
+      [15.1592887, 45.8247091]
+    ]
+  }
+}

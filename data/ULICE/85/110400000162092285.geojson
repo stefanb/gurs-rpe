@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162092285",
+    "SIFRA": 1240,
+    "NAZIV": "Ulica bratov Blanč",
+    "NAZIV_KRATKO": "Ulica bratov Blanč",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111240
+  },
+  "bbox": [14.4669406, 46.1111842, 14.4676814, 46.112998],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4676814, 46.1111842],
+      [14.467674, 46.1112732],
+      [14.4675719, 46.1115111],
+      [14.4673306, 46.1120861],
+      [14.4670676, 46.1127107],
+      [14.4669406, 46.112998]
+    ]
+  }
+}

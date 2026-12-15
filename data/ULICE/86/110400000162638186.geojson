@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162638186",
+    "SIFRA": 5,
+    "NAZIV": "Haloška ulica",
+    "NAZIV_KRATKO": "Haloška ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479560",
+    "DATUM_SYS": "2024-12-20",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600090005
+  },
+  "bbox": [15.6808719, 46.4992704, 15.6832318, 46.5000261],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6808719, 46.4992704],
+      [15.6832318, 46.5000261]
+    ]
+  }
+}

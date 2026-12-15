@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162613270",
+    "SIFRA": 640,
+    "NAZIV": "Vokačeva ulica",
+    "NAZIV_KRATKO": "Vokačeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200640
+  },
+  "bbox": [15.6329097, 46.5554855, 15.6335777, 46.556648],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6335777, 46.556648],
+      [15.6334244, 46.55642],
+      [15.6332887, 46.5562033],
+      [15.6331528, 46.5559642],
+      [15.6329097, 46.5554855]
+    ]
+  }
+}

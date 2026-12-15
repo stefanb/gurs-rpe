@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162014644",
+    "SIFRA": 410,
+    "NAZIV": "Kastelčeva ulica",
+    "NAZIV_KRATKO": "Kastelčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110410
+  },
+  "bbox": [14.5112574, 46.0521543, 14.5112968, 46.0524878],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5112574, 46.0521543],
+      [14.5112816, 46.0523653],
+      [14.5112968, 46.0524878]
+    ]
+  }
+}

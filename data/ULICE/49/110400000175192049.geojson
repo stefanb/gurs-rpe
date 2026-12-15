@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175192049",
+    "SIFRA": 19,
+    "NAZIV": "Ulica Franca Kimovca",
+    "NAZIV_KRATKO": "Ulica Franca Kimovca",
+    "EID_OBCINA": "110200000110266306",
+    "EID_NASELJE": "110300000101025538",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 120050019
+  },
+  "bbox": [14.4853785, 46.2581041, 14.4876412, 46.258725],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4853785, 46.258725],
+      [14.4876412, 46.2581041]
+    ]
+  }
+}

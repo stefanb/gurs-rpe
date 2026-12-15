@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162106762",
+    "SIFRA": 31,
+    "NAZIV": "Kuraltova ulica",
+    "NAZIV_KRATKO": "Kuraltova ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090031
+  },
+  "bbox": [14.4025379, 46.1446779, 14.4035956, 46.1449108],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4035956, 46.1446779],
+      [14.4034031, 46.1447182],
+      [14.4031407, 46.1447818],
+      [14.4028876, 46.1448389],
+      [14.4026724, 46.1448768],
+      [14.4025379, 46.1449108]
+    ]
+  }
+}

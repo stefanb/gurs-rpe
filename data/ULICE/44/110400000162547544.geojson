@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162547544",
+    "SIFRA": 52,
+    "NAZIV": "Ciril-Metodova ulica",
+    "NAZIV_KRATKO": "Ciril-Metodova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200052
+  },
+  "bbox": [15.6259451, 46.5569126, 15.6267899, 46.55878],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6259451, 46.5569126],
+      [15.6262647, 46.5576188],
+      [15.6267899, 46.55878]
+    ]
+  }
+}

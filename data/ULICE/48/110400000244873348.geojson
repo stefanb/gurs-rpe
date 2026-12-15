@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000244873348",
+    "SIFRA": 25,
+    "NAZIV": "Ravna ulica",
+    "NAZIV_KRATKO": "Ravna ulica",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101477606",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980060025
+  },
+  "bbox": [15.6344928, 46.4462514, 15.6369308, 46.4476412],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6369308, 46.4462514],
+      [15.6366655, 46.4463516],
+      [15.6364082, 46.446462],
+      [15.635677, 46.4469252],
+      [15.6344928, 46.4476412]
+    ]
+  }
+}

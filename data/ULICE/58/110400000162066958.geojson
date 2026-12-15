@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162066958",
+    "SIFRA": 515,
+    "NAZIV": "Krovska ulica",
+    "NAZIV_KRATKO": "Krovska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110515
+  },
+  "bbox": [14.4767833, 46.0826718, 14.4778728, 46.0832279],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4778728, 46.0832279],
+      [14.4775652, 46.0831335],
+      [14.4770244, 46.0829859],
+      [14.4767833, 46.0829209],
+      [14.4768857, 46.0826718]
+    ]
+  }
+}

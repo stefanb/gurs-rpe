@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162384229",
+    "SIFRA": 35,
+    "NAZIV": "Pregljeva ulica",
+    "NAZIV_KRATKO": "Pregljeva ulica",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480035
+  },
+  "bbox": [13.8752207, 45.7063365, 13.8758152, 45.7069333],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8752207, 45.7069333],
+      [13.8758152, 45.7063365]
+    ]
+  }
+}

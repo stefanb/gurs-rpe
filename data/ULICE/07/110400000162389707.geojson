@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162389707",
+    "SIFRA": 6,
+    "NAZIV": "Prisoje",
+    "NAZIV_KRATKO": "Prisoje",
+    "EID_OBCINA": "110200000110271132",
+    "EID_NASELJE": "110300000101324360",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 760050006
+  },
+  "bbox": [15.196683, 46.4446728, 15.1992178, 46.4456169],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1992178, 46.4446728],
+      [15.196683, 46.4456169]
+    ]
+  }
+}

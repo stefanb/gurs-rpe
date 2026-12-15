@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161771566",
+    "SIFRA": 257,
+    "NAZIV": "Vilharjeva ulica",
+    "NAZIV_KRATKO": "Vilharjeva ulica",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030257
+  },
+  "bbox": [15.270561, 46.2256138, 15.2710464, 46.226622],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.270561, 46.2256138],
+      [15.2705883, 46.2256834],
+      [15.2706827, 46.2258937],
+      [15.2708044, 46.2261255],
+      [15.2709223, 46.2263898],
+      [15.2710464, 46.226622]
+    ]
+  }
+}

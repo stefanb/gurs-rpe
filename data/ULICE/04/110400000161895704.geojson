@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161895704",
+    "SIFRA": 53,
+    "NAZIV": "Ribiška ulica",
+    "NAZIV_KRATKO": "Ribiška ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via dei Pescatori",
+    "SESTAVLJENA_SIFRA": 400040053
+  },
+  "bbox": [13.6574587, 45.5375123, 13.6581213, 45.5378271],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6581213, 45.5378271],
+      [13.65797, 45.5377607],
+      [13.6578668, 45.5377074],
+      [13.6574587, 45.5375123]
+    ]
+  }
+}

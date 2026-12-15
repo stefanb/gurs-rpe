@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162145661",
+    "SIFRA": 1417,
+    "NAZIV": "Vrhovci, cesta XVII",
+    "NAZIV_KRATKO": "Vrhovci, cesta XVII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111417
+  },
+  "bbox": [14.4543254, 46.042767, 14.4552286, 46.0438021],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4552286, 46.0438021],
+      [14.4548007, 46.0432429],
+      [14.4545766, 46.0429865],
+      [14.4544638, 46.0429395],
+      [14.4543254, 46.042767]
+    ]
+  }
+}

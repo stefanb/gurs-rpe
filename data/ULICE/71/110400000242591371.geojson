@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242591371",
+    "SIFRA": 1582,
+    "NAZIV": "Slavčja ulica",
+    "NAZIV_KRATKO": "Slavčja ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111582
+  },
+  "bbox": [14.5143576, 45.9991631, 14.5168435, 45.9997457],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5168435, 45.9997457],
+      [14.5143576, 45.9991631]
+    ]
+  }
+}

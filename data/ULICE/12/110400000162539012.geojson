@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162539012",
+    "SIFRA": 5,
+    "NAZIV": "Krambergerjeva ulica",
+    "NAZIV_KRATKO": "Krambergerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180005
+  },
+  "bbox": [15.581532, 46.5589507, 15.5819499, 46.5605423],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5819499, 46.5589507],
+      [15.5818641, 46.5592744],
+      [15.581532, 46.5605423]
+    ]
+  }
+}

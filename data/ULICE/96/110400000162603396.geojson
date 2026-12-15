@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162603396",
+    "SIFRA": 549,
+    "NAZIV": "Ulica Draga Kobala",
+    "NAZIV_KRATKO": "Ulica Draga Kobala",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2024-06-18",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200549
+  },
+  "bbox": [15.6660084, 46.5447322, 15.6710136, 46.5464071],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6660084, 46.5464071],
+      [15.6670481, 46.5460573],
+      [15.6677898, 46.545805],
+      [15.6710136, 46.5447322]
+    ]
+  }
+}

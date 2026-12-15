@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162291218",
+    "SIFRA": 53,
+    "NAZIV": "Stjenkova ulica",
+    "NAZIV_KRATKO": "Stjenkova ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Stjenka",
+    "SESTAVLJENA_SIFRA": 900060053
+  },
+  "bbox": [13.5664674, 45.5277095, 13.5673045, 45.5284178],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5673045, 45.5277095],
+      [13.567303, 45.5277107],
+      [13.5669545, 45.5280055],
+      [13.5664674, 45.5284178]
+    ]
+  }
+}

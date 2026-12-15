@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162072337",
+    "SIFRA": 1120,
+    "NAZIV": "Strugarska ulica",
+    "NAZIV_KRATKO": "Strugarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111120
+  },
+  "bbox": [14.4895814, 46.0792373, 14.4899042, 46.079537],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4899042, 46.0792373],
+      [14.4895814, 46.079537]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192366923",
+    "SIFRA": 26,
+    "NAZIV": "Cerkveni trg",
+    "NAZIV_KRATKO": "Cerkveni trg",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080558",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Templom tér",
+    "SESTAVLJENA_SIFRA": 590170026
+  },
+  "bbox": [16.4520516, 46.5653624, 16.4524518, 46.5657635],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4520516, 46.5653624],
+      [16.4521296, 46.5654412],
+      [16.4524518, 46.5657635]
+    ]
+  }
+}

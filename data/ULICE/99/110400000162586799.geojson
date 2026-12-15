@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162586799",
+    "SIFRA": 399,
+    "NAZIV": "Prevorškova ulica",
+    "NAZIV_KRATKO": "Prevorškova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200399
+  },
+  "bbox": [15.6544311, 46.5319345, 15.6561455, 46.5335426],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6561455, 46.5335426],
+      [15.6544311, 46.5319345]
+    ]
+  }
+}

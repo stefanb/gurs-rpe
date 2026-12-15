@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161950491",
+    "SIFRA": 13,
+    "NAZIV": "Budičinova ulica",
+    "NAZIV_KRATKO": "Budičinova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2025-01-15",
+    "NAZIV_DJ": "Via Pino Budicin",
+    "SESTAVLJENA_SIFRA": 500410013
+  },
+  "bbox": [13.7271357, 45.5479315, 13.7275759, 45.5484285],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7275759, 45.5484285],
+      [13.7275165, 45.5483561],
+      [13.7273534, 45.5482086],
+      [13.7272411, 45.5480736],
+      [13.7271357, 45.5479315]
+    ]
+  }
+}

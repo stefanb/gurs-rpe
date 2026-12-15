@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162157591",
+    "SIFRA": 1256,
+    "NAZIV": "Ulica Franca Nebca",
+    "NAZIV_KRATKO": "Ulica Franca Nebca",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111256
+  },
+  "bbox": [14.5180803, 46.0321121, 14.5216236, 46.0339227],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5180803, 46.0339227],
+      [14.5180839, 46.0339209],
+      [14.519046, 46.0334309],
+      [14.5200041, 46.0329336],
+      [14.5206124, 46.0326249],
+      [14.5216236, 46.0321121]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162485091",
+    "SIFRA": 7,
+    "NAZIV": "Cesta Borisa Kraigherja",
+    "NAZIV_KRATKO": "Cesta Borisa Kraigherja",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240007
+  },
+  "bbox": [15.1111531, 46.3577449, 15.1121976, 46.3593581],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1111531, 46.3593581],
+      [15.1117193, 46.3582859],
+      [15.111952, 46.3582003],
+      [15.1121976, 46.3577449]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161954212",
+    "SIFRA": 59,
+    "NAZIV": "Konzulska ulica",
+    "NAZIV_KRATKO": "Konzulska ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle dei Consoli",
+    "SESTAVLJENA_SIFRA": 500410059
+  },
+  "bbox": [13.7323112, 45.5473453, 13.7323648, 45.547685],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7323648, 45.5473453],
+      [13.7323644, 45.547348],
+      [13.7323112, 45.547685]
+    ]
+  }
+}

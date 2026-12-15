@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088333",
+    "SIFRA": 900,
+    "NAZIV": "Pot na Gradišče",
+    "NAZIV_KRATKO": "Pot na Gradišče",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110900
+  },
+  "bbox": [14.4562806, 46.0996048, 14.4575383, 46.1013818],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4575383, 46.1013818],
+      [14.4571887, 46.1009264],
+      [14.4569352, 46.1005624],
+      [14.4566256, 46.1001036],
+      [14.4562806, 46.0996048]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162290673",
+    "SIFRA": 47,
+    "NAZIV": "Rakovčeva ulica",
+    "NAZIV_KRATKO": "Rakovčeva ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle Joakim Rakovac",
+    "SESTAVLJENA_SIFRA": 900060047
+  },
+  "bbox": [13.5657513, 45.5298307, 13.5658617, 45.5300011],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5658617, 45.5300011],
+      [13.5658612, 45.5300002],
+      [13.5658236, 45.5299359],
+      [13.5658239, 45.5299256],
+      [13.5658181, 45.5299138],
+      [13.5657513, 45.5298307]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162597218",
+    "SIFRA": 493,
+    "NAZIV": "Šerugova ulica",
+    "NAZIV_KRATKO": "Šerugova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200493
+  },
+  "bbox": [15.6330734, 46.5392733, 15.6357104, 46.540142],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6330734, 46.540142],
+      [15.6345174, 46.5396133],
+      [15.6345646, 46.5396095],
+      [15.6346355, 46.5396038],
+      [15.6357104, 46.5392733]
+    ]
+  }
+}

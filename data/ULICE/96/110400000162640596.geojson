@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162640596",
+    "SIFRA": 10,
+    "NAZIV": "Poljska cesta",
+    "NAZIV_KRATKO": "Poljska cesta",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101480063",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690040010
+  },
+  "bbox": [15.6929645, 46.4837506, 15.6935924, 46.4846814],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6929645, 46.4846814],
+      [15.6935924, 46.4837506]
+    ]
+  }
+}

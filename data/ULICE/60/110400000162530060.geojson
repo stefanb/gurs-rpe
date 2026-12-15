@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162530060",
+    "SIFRA": 2,
+    "NAZIV": "Dolarjeva ulica",
+    "NAZIV_KRATKO": "Dolarjeva ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101475220",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600040002
+  },
+  "bbox": [15.665108, 46.464578, 15.6669285, 46.46575],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.665108, 46.46575],
+      [15.6669285, 46.464578]
+    ]
+  }
+}

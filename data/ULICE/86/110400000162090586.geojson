@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162090586",
+    "SIFRA": 1090,
+    "NAZIV": "Spomeniška pot",
+    "NAZIV_KRATKO": "Spomeniška pot",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111090
+  },
+  "bbox": [14.4580504, 46.1109928, 14.4593602, 46.1110229],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4593602, 46.1110229],
+      [14.459045, 46.1110119],
+      [14.4580504, 46.1109928]
+    ]
+  }
+}

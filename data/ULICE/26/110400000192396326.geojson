@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192396326",
+    "SIFRA": 1,
+    "NAZIV": "Grede",
+    "NAZIV_KRATKO": "Grede",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101079972",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 590130001
+  },
+  "bbox": [16.3204902, 46.5491266, 16.3291277, 46.5497486],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3291277, 46.5497486],
+      [16.32502, 46.5493916],
+      [16.3220176, 46.5491898],
+      [16.3204902, 46.5491266]
+    ]
+  }
+}

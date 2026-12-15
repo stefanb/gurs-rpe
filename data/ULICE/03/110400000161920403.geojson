@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161920403",
+    "SIFRA": 26,
+    "NAZIV": "Kajuhova pot",
+    "NAZIV_KRATKO": "Kajuhova pot",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230026
+  },
+  "bbox": [14.6061182, 46.21877, 14.6067375, 46.2204087],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6061182, 46.21877],
+      [14.6062951, 46.219252],
+      [14.6065467, 46.2199411],
+      [14.6066431, 46.220033],
+      [14.6067375, 46.2204087]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162201670",
+    "SIFRA": 9,
+    "NAZIV": "Ob ribniku",
+    "NAZIV_KRATKO": "Ob ribniku",
+    "EID_OBCINA": "110200000110265241",
+    "EID_NASELJE": "110300000101157281",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 20030009
+  },
+  "bbox": [16.1680515, 46.6015602, 16.168199, 46.6017725],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1680515, 46.6015602],
+      [16.168199, 46.6017725]
+    ]
+  }
+}

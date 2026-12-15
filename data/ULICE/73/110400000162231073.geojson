@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162231073",
+    "SIFRA": 37,
+    "NAZIV": "Tumova ulica",
+    "NAZIV_KRATKO": "Tumova ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260037
+  },
+  "bbox": [13.6422834, 45.95368, 13.6423038, 45.9547913],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6422834, 45.9547913],
+      [13.6423038, 45.9544412],
+      [13.642302, 45.95368]
+    ]
+  }
+}

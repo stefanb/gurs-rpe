@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242288192",
+    "SIFRA": 724,
+    "NAZIV": "Ulica škofa Maksimilijana Držečnika",
+    "NAZIV_KRATKO": "Ulica škofa Maksimilijana Držečnika",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2024-11-18",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200724
+  },
+  "bbox": [15.649294, 46.5595765, 15.6511905, 46.560335],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6493963, 46.560335],
+      [15.649294, 46.5596407],
+      [15.6502621, 46.5596024],
+      [15.6511894, 46.5595766],
+      [15.6511905, 46.5595765]
+    ]
+  }
+}

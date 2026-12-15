@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143402",
+    "SIFRA": 36,
+    "NAZIV": "Ulica Jerneja Ciringerja",
+    "NAZIV_KRATKO": "Ulica Jerneja Ciringerja",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480659",
+    "DATUM_SYS": "2024-12-09",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600120036
+  },
+  "bbox": [15.6401983, 46.4950092, 15.6417188, 46.4963664],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6409517, 46.4963664],
+      [15.6401983, 46.4959788],
+      [15.6408921, 46.4950092],
+      [15.6417188, 46.4953027]
+    ]
+  }
+}

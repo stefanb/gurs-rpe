@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162130804",
+    "SIFRA": 587,
+    "NAZIV": "Mala čolnarska ulica",
+    "NAZIV_KRATKO": "Mala čolnarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110587
+  },
+  "bbox": [14.5064993, 46.0376124, 14.5086752, 46.0389237],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5064993, 46.0389237],
+      [14.5065076, 46.0389189],
+      [14.5070573, 46.0386018],
+      [14.5075366, 46.038303],
+      [14.5083597, 46.0377947],
+      [14.5086752, 46.0376124]
+    ]
+  }
+}

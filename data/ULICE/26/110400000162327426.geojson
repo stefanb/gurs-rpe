@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162327426",
+    "SIFRA": 137,
+    "NAZIV": "Šeronova ulica",
+    "NAZIV_KRATKO": "Šeronova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160137
+  },
+  "bbox": [15.8899121, 46.4144936, 15.8919343, 46.4156104],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8899121, 46.4156104],
+      [15.8907018, 46.4151762],
+      [15.8919343, 46.4144936]
+    ]
+  }
+}

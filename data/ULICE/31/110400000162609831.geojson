@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162609831",
+    "SIFRA": 609,
+    "NAZIV": "Ulica Zidanškove brigade",
+    "NAZIV_KRATKO": "Ulica Zidanškove brigade",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200609
+  },
+  "bbox": [15.6719514, 46.5325779, 15.673637, 46.5342929],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6719514, 46.5325779],
+      [15.673637, 46.5342929]
+    ]
+  }
+}

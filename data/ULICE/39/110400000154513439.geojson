@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154513439",
+    "SIFRA": 15,
+    "NAZIV": "Jurčičeva pot",
+    "NAZIV_KRATKO": "Jurčičeva pot",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046534",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540850015
+  },
+  "bbox": [15.4979874, 45.9554747, 15.4987592, 45.9562597],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4979874, 45.9554747],
+      [15.4987592, 45.9562597]
+    ]
+  }
+}

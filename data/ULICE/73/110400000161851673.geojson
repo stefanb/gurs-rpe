@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161851673",
+    "SIFRA": 31,
+    "NAZIV": "Pod gozdom",
+    "NAZIV_KRATKO": "Pod gozdom",
+    "EID_OBCINA": "110200000110268260",
+    "EID_NASELJE": "110300000100927528",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 290060031
+  },
+  "bbox": [15.9870414, 46.6730135, 15.9880289, 46.6734229],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.9870414, 46.6730135],
+      [15.9874308, 46.6731386],
+      [15.9880289, 46.6734229]
+    ]
+  }
+}

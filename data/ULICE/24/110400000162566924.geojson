@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162566924",
+    "SIFRA": 227,
+    "NAZIV": "Kremplova ulica",
+    "NAZIV_KRATKO": "Kremplova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200227
+  },
+  "bbox": [15.6640195, 46.5606156, 15.6640671, 46.5625029],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6640195, 46.5606156],
+      [15.6640204, 46.5606503],
+      [15.6640413, 46.5609947],
+      [15.6640649, 46.5613893],
+      [15.6640661, 46.5617993],
+      [15.6640671, 46.5625029]
+    ]
+  }
+}

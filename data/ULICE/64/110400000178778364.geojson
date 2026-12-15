@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178778364",
+    "SIFRA": 14,
+    "NAZIV": "Zelena pot",
+    "NAZIV_KRATKO": "Zelena pot",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100916679",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230340014
+  },
+  "bbox": [14.5961712, 46.15247, 14.5966863, 46.1535359],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5966863, 46.1525192],
+      [14.5963652, 46.15247],
+      [14.5961712, 46.1534227],
+      [14.5966162, 46.1535355],
+      [14.5966179, 46.1535359]
+    ]
+  }
+}

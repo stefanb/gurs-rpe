@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162568896",
+    "SIFRA": 242,
+    "NAZIV": "Lekarniška ulica",
+    "NAZIV_KRATKO": "Lekarniška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200242
+  },
+  "bbox": [15.645129, 46.5575245, 15.6452346, 46.5587881],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.645129, 46.5575245],
+      [15.6451788, 46.557979],
+      [15.64521, 46.5582666],
+      [15.6452338, 46.5585769],
+      [15.6452346, 46.5587881]
+    ]
+  }
+}

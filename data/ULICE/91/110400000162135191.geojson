@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162135191",
+    "SIFRA": 933,
+    "NAZIV": "Predjamska cesta",
+    "NAZIV_KRATKO": "Predjamska cesta",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110933
+  },
+  "bbox": [14.4751201, 46.0459107, 14.4768586, 46.0461192],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4751201, 46.0461192],
+      [14.4751221, 46.0461189],
+      [14.475801, 46.0460348],
+      [14.4768586, 46.0459107]
+    ]
+  }
+}

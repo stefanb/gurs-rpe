@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161988541",
+    "SIFRA": 879,
+    "NAZIV": "Popovičeva ulica",
+    "NAZIV_KRATKO": "Popovičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110879
+  },
+  "bbox": [14.5111663, 46.0797084, 14.5114539, 46.0820592],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5111663, 46.0797084],
+      [14.5111755, 46.0797775],
+      [14.511305, 46.0808699],
+      [14.5114539, 46.0820108],
+      [14.5114534, 46.0820592]
+    ]
+  }
+}

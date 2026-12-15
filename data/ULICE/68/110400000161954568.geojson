@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161954568",
+    "SIFRA": 67,
+    "NAZIV": "Krpanova ulica",
+    "NAZIV_KRATKO": "Krpanova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Martin Krpan",
+    "SESTAVLJENA_SIFRA": 500410067
+  },
+  "bbox": [13.7337401, 45.546378, 13.7351255, 45.5472067],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7337401, 45.546378],
+      [13.7342639, 45.5466169],
+      [13.7346602, 45.546813],
+      [13.7349931, 45.547042],
+      [13.7351255, 45.5472067]
+    ]
+  }
+}

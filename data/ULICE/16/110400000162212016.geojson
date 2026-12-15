@@ -1,0 +1,32 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162212016",
+    "SIFRA": 55,
+    "NAZIV": "Šercerjevo naselje",
+    "NAZIV_KRATKO": "Šercerjevo naselje",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060055
+  },
+  "bbox": [16.1428627, 46.6615437, 16.1445722, 46.6631371],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [16.1445722, 46.6628881],
+        [16.1440187, 46.6615437]
+      ],
+      [
+        [16.1439159, 46.6630165],
+        [16.1433736, 46.661694]
+      ],
+      [
+        [16.1432916, 46.6631371],
+        [16.1428627, 46.6621049]
+      ]
+    ]
+  }
+}

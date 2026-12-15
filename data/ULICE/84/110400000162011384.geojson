@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162011384",
+    "SIFRA": 260,
+    "NAZIV": "Gestrinova ulica",
+    "NAZIV_KRATKO": "Gestrinova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110260
+  },
+  "bbox": [14.5133793, 46.0504816, 14.5137445, 46.0514154],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5133793, 46.0504816],
+      [14.513424, 46.0507003],
+      [14.5134768, 46.050761],
+      [14.513536, 46.0508473],
+      [14.5136242, 46.0510686],
+      [14.5137445, 46.0514154]
+    ]
+  }
+}

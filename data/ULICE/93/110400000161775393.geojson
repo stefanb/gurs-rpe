@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161775393",
+    "SIFRA": 241,
+    "NAZIV": "Ulica Maksima Gorkega",
+    "NAZIV_KRATKO": "Ulica Maksima Gorkega",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030241
+  },
+  "bbox": [15.2494314, 46.2442812, 15.2494706, 46.2454472],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2494508, 46.2442812],
+      [15.2494706, 46.2444496],
+      [15.2494588, 46.2447477],
+      [15.2494426, 46.2450184],
+      [15.2494394, 46.2452921],
+      [15.2494395, 46.2453255],
+      [15.2494314, 46.2454472]
+    ]
+  }
+}

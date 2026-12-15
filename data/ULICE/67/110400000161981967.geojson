@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161981967",
+    "SIFRA": 298,
+    "NAZIV": "Grafenauerjeva ulica",
+    "NAZIV_KRATKO": "Grafenauerjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110298
+  },
+  "bbox": [14.5086977, 46.0717633, 14.5093097, 46.0744749],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5086977, 46.0717633],
+      [14.5087164, 46.0719017],
+      [14.5090133, 46.0731261],
+      [14.5090279, 46.0731893],
+      [14.5090421, 46.0732506],
+      [14.5093097, 46.0744127],
+      [14.5093092, 46.0744749]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162048469",
+    "SIFRA": 709,
+    "NAZIV": "Novo Polje, cesta VI",
+    "NAZIV_KRATKO": "Novo Polje, cesta VI",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110709
+  },
+  "bbox": [14.5817306, 46.0639981, 14.5818846, 46.0659946],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5818846, 46.0639981],
+      [14.5818842, 46.0640021],
+      [14.5818414, 46.0644678],
+      [14.5817852, 46.0653383],
+      [14.5817306, 46.0659946]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162610847",
+    "SIFRA": 619,
+    "NAZIV": "Valjevska ulica",
+    "NAZIV_KRATKO": "Valjevska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200619
+  },
+  "bbox": [15.5993513, 46.5372337, 15.6004118, 46.5378809],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6003691, 46.5378809],
+      [15.6004118, 46.5373269],
+      [15.6004001, 46.5373014],
+      [15.6003538, 46.5372921],
+      [15.5996998, 46.5372414],
+      [15.5993513, 46.5372337]
+    ]
+  }
+}

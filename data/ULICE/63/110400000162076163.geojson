@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162076163",
+    "SIFRA": 1326,
+    "NAZIV": "Ulica Zore Ragancinove",
+    "NAZIV_KRATKO": "Ulica Zore Ragancinove",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111326
+  },
+  "bbox": [14.4658867, 46.0710656, 14.4671312, 46.0716645],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.4661843, 46.0716645],
+        [14.4671312, 46.071278]
+      ],
+      [
+        [14.4658867, 46.0713119],
+        [14.4665314, 46.0710656]
+      ]
+    ]
+  }
+}

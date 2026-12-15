@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175426728",
+    "SIFRA": 27,
+    "NAZIV": "Mala ulica",
+    "NAZIV_KRATKO": "Mala ulica",
+    "EID_OBCINA": "110200000110274318",
+    "EID_NASELJE": "110300000101033714",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1170080027
+  },
+  "bbox": [14.4152486, 46.2378827, 14.4161584, 46.2383002],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4152486, 46.2383002],
+      [14.416093, 46.2381407],
+      [14.4161416, 46.2381117],
+      [14.4161584, 46.2380624],
+      [14.4161538, 46.2378827]
+    ]
+  }
+}

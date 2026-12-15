@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161898476",
+    "SIFRA": 87,
+    "NAZIV": "Ulica ob stari bolnici",
+    "NAZIV_KRATKO": "Ulica ob stari bolnici",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via dell'Ospedale Vecchio",
+    "SESTAVLJENA_SIFRA": 400040087
+  },
+  "bbox": [13.6583224, 45.5376497, 13.658613, 45.5378594],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6583224, 45.5376497],
+      [13.6583228, 45.5376499],
+      [13.658613, 45.5378594]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162652419",
+    "SIFRA": 10,
+    "NAZIV": "Rožna ulica",
+    "NAZIV_KRATKO": "Rožna ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101482945",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700500010
+  },
+  "bbox": [15.7014209, 46.5472233, 15.704261, 46.5484596],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.704261, 46.5484596],
+      [15.7035165, 46.5478165],
+      [15.7014209, 46.5472233]
+    ]
+  }
+}

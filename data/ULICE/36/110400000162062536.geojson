@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162062536",
+    "SIFRA": 135,
+    "NAZIV": "Cesta v Kleče",
+    "NAZIV_KRATKO": "Cesta v Kleče",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110135
+  },
+  "bbox": [14.4752344, 46.0862204, 14.4789475, 46.0875102],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4752344, 46.0862204],
+      [14.475235, 46.0862206],
+      [14.4761988, 46.0865724],
+      [14.4775157, 46.0870223],
+      [14.4789475, 46.0875102]
+    ]
+  }
+}

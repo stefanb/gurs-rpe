@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162457637",
+    "SIFRA": 34,
+    "NAZIV": "Ulica prekomorskih brigad",
+    "NAZIV_KRATKO": "Ulica prekomorskih brigad",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600034
+  },
+  "bbox": [13.7350458, 46.1843084, 13.7356276, 46.1858908],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7350458, 46.1843084],
+      [13.73513, 46.1843765],
+      [13.735159, 46.1849685],
+      [13.7353225, 46.1852661],
+      [13.7353553, 46.1853848],
+      [13.7355808, 46.185762],
+      [13.7356276, 46.1858908]
+    ]
+  }
+}

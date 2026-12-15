@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161866432",
+    "SIFRA": 9,
+    "NAZIV": "Ploščad Osvobodilne fronte",
+    "NAZIV_KRATKO": "Ploščad Osvobodilne fronte",
+    "EID_OBCINA": "110200000110269151",
+    "EID_NASELJE": "110300000100942675",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 390320009
+  },
+  "bbox": [14.8052591, 45.9384512, 14.8060382, 45.9384668],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8052591, 45.9384512],
+      [14.8060382, 45.9384668]
+    ]
+  }
+}

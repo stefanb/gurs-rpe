@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162098563",
+    "SIFRA": 178,
+    "NAZIV": "Čižmanova ulica",
+    "NAZIV_KRATKO": "Čižmanova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110178
+  },
+  "bbox": [14.4640583, 46.1184952, 14.4652845, 46.1187796],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4640583, 46.1187796],
+      [14.4643816, 46.1187064],
+      [14.4647272, 46.1186248],
+      [14.465087, 46.1185432],
+      [14.4652845, 46.1184952]
+    ]
+  }
+}

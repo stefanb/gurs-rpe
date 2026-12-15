@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162564127",
+    "SIFRA": 200,
+    "NAZIV": "Kopitarjeva ulica",
+    "NAZIV_KRATKO": "Kopitarjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200200
+  },
+  "bbox": [15.6549628, 46.5630609, 15.657791, 46.5631117],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.657791, 46.5630609],
+      [15.6573592, 46.5631117],
+      [15.6564397, 46.5631075],
+      [15.6549628, 46.5631033]
+    ]
+  }
+}

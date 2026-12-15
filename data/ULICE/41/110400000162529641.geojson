@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162529641",
+    "SIFRA": 5,
+    "NAZIV": "Ulica Paherjevih",
+    "NAZIV_KRATKO": "Ulica Paherjevih",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101474686",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690020005
+  },
+  "bbox": [15.7098056, 46.4658693, 15.7110334, 46.4674345],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7110334, 46.4658693],
+      [15.710674, 46.4662989],
+      [15.7104179, 46.4666161],
+      [15.7098056, 46.4674345]
+    ]
+  }
+}

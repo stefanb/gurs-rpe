@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162659935",
+    "SIFRA": 20,
+    "NAZIV": "Jezernikova ulica",
+    "NAZIV_KRATKO": "Jezernikova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160020
+  },
+  "bbox": [15.4983735, 46.5373225, 15.5011527, 46.5379844],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4983735, 46.5373225],
+      [15.5000228, 46.5377266],
+      [15.5011527, 46.5379844]
+    ]
+  }
+}

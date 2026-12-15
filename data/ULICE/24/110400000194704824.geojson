@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194704824",
+    "SIFRA": 95,
+    "NAZIV": "Ulica Jožefa Benka",
+    "NAZIV_KRATKO": "Ulica Jožefa Benka",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060095
+  },
+  "bbox": [16.1526715, 46.6510825, 16.155819, 46.6522906],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1526715, 46.6522906],
+      [16.1526761, 46.652289],
+      [16.1534483, 46.6519935],
+      [16.1552535, 46.6513029],
+      [16.155819, 46.6510825]
+    ]
+  }
+}

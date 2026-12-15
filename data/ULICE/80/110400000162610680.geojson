@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162610680",
+    "SIFRA": 617,
+    "NAZIV": "Vajngerlova ulica",
+    "NAZIV_KRATKO": "Vajngerlova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200617
+  },
+  "bbox": [15.61095, 46.5569233, 15.6114509, 46.5587636],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.61095, 46.5569233],
+      [15.6109894, 46.5571814],
+      [15.6110465, 46.5574778],
+      [15.6110856, 46.5576404],
+      [15.6111391, 46.5578303],
+      [15.6114509, 46.5587636]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243065854",
+    "SIFRA": 1593,
+    "NAZIV": "Očetovska ulica",
+    "NAZIV_KRATKO": "Očetovska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111593
+  },
+  "bbox": [14.5239349, 46.0525197, 14.5252639, 46.053137],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5239349, 46.053137],
+      [14.5239382, 46.0531355],
+      [14.5252639, 46.0525197]
+    ]
+  }
+}

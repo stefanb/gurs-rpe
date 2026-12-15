@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178496462",
+    "SIFRA": 14,
+    "NAZIV": "V boršt",
+    "NAZIV_KRATKO": "V boršt",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100913817",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230260014
+  },
+  "bbox": [14.5994683, 46.166303, 14.603089, 46.166328],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5994683, 46.166303],
+      [14.6002894, 46.1663058],
+      [14.6012528, 46.1663169],
+      [14.603089, 46.166328]
+    ]
+  }
+}

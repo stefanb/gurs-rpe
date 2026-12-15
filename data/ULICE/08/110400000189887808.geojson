@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189887808",
+    "SIFRA": 690,
+    "NAZIV": "Ulica Ubalda Vrabca",
+    "NAZIV_KRATKO": "Ulica Ubalda Vrabca",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200690
+  },
+  "bbox": [15.6658885, 46.5356652, 15.6666437, 46.5364401],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6658885, 46.5356652],
+      [15.6658946, 46.5356716],
+      [15.6666382, 46.5364344],
+      [15.6666437, 46.5364401]
+    ]
+  }
+}

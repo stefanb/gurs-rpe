@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201995043",
+    "SIFRA": 200,
+    "NAZIV": "Ulica Vere Albreht",
+    "NAZIV_KRATKO": "Ulica Vere Albreht",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320200
+  },
+  "bbox": [15.1590177, 45.784235, 15.1607202, 45.7853142],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1607202, 45.7852669],
+      [15.1607192, 45.785267],
+      [15.1603804, 45.7853141],
+      [15.1603105, 45.7853142],
+      [15.1590177, 45.784235]
+    ]
+  }
+}

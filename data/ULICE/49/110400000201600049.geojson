@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201600049",
+    "SIFRA": 174,
+    "NAZIV": "Šentjoška cesta",
+    "NAZIV_KRATKO": "Šentjoška cesta",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320174
+  },
+  "bbox": [15.1806181, 45.7941104, 15.1847446, 45.7951127],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1806181, 45.7951127],
+      [15.1847446, 45.7941104]
+    ]
+  }
+}

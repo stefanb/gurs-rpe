@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161983401",
+    "SIFRA": 393,
+    "NAZIV": "Kadilnikova ulica",
+    "NAZIV_KRATKO": "Kadilnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110393
+  },
+  "bbox": [14.5126249, 46.0794303, 14.5142776, 46.0796194],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5126249, 46.0795396],
+      [14.5127019, 46.0796194],
+      [14.5128634, 46.0795971],
+      [14.5142178, 46.0794383],
+      [14.5142776, 46.0794303]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162367489",
+    "SIFRA": 14,
+    "NAZIV": "Levstikova ulica",
+    "NAZIV_KRATKO": "Levstikova ulica",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640014
+  },
+  "bbox": [14.7304865, 45.738013, 14.7322873, 45.7393712],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.7304865, 45.7393712],
+        [14.7315076, 45.7385985]
+      ],
+      [
+        [14.7315076, 45.7385985],
+        [14.7322873, 45.738013]
+      ]
+    ]
+  }
+}

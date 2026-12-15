@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162603479",
+    "SIFRA": 550,
+    "NAZIV": "Ulica Dušana Mravljaka",
+    "NAZIV_KRATKO": "Ulica Dušana Mravljaka",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200550
+  },
+  "bbox": [15.6202679, 46.5355654, 15.6248495, 46.5372066],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6202679, 46.5372066],
+      [15.6215009, 46.5368687],
+      [15.6215517, 46.536841],
+      [15.6218776, 46.5365767],
+      [15.624703, 46.5356796],
+      [15.6247874, 46.5356322],
+      [15.6248495, 46.5355654]
+    ]
+  }
+}

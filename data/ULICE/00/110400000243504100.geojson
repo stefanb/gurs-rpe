@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243504100",
+    "SIFRA": 733,
+    "NAZIV": "Ulica Zore Janžekovič",
+    "NAZIV_KRATKO": "Ulica Zore Janžekovič",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200733
+  },
+  "bbox": [15.6868825, 46.5341452, 15.6878497, 46.5344222],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6868825, 46.5344222],
+      [15.6875001, 46.5342427],
+      [15.6878497, 46.5341452]
+    ]
+  }
+}

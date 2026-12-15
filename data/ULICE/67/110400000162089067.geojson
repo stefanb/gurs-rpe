@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162089067",
+    "SIFRA": 948,
+    "NAZIV": "Pri malem kamnu",
+    "NAZIV_KRATKO": "Pri malem kamnu",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110948
+  },
+  "bbox": [14.4748356, 46.0927315, 14.4761337, 46.0936106],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4748356, 46.0927315],
+      [14.4761337, 46.0936106]
+    ]
+  }
+}

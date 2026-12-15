@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162593142",
+    "SIFRA": 457,
+    "NAZIV": "Sernčeva ulica",
+    "NAZIV_KRATKO": "Sernčeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200457
+  },
+  "bbox": [15.6367186, 46.5644939, 15.6373636, 46.5658478],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6367186, 46.5644939],
+      [15.6373636, 46.5658478]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162327939",
+    "SIFRA": 65,
+    "NAZIV": "Macunova ulica",
+    "NAZIV_KRATKO": "Macunova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160065
+  },
+  "bbox": [15.8934214, 46.4167585, 15.8943872, 46.4169191],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8934214, 46.4169191],
+      [15.8938291, 46.4168458],
+      [15.8943872, 46.4167585]
+    ]
+  }
+}

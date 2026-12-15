@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162167392",
+    "SIFRA": 13,
+    "NAZIV": "Janka Ribiča ulica",
+    "NAZIV_KRATKO": "Janka Ribiča ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340013
+  },
+  "bbox": [16.201438, 46.5159246, 16.2033213, 46.5168895],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.201438, 46.5168895],
+      [16.202098, 46.516565],
+      [16.2027427, 46.5162224],
+      [16.2033209, 46.5159247],
+      [16.2033213, 46.5159246]
+    ]
+  }
+}

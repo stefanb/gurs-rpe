@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162566411",
+    "SIFRA": 222,
+    "NAZIV": "Kraljeviča Marka ulica",
+    "NAZIV_KRATKO": "Kraljeviča Marka ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200222
+  },
+  "bbox": [15.6639039, 46.5564541, 15.6640195, 46.5606156],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6640195, 46.5606156],
+      [15.6640005, 46.5602574],
+      [15.6639579, 46.558715],
+      [15.6639039, 46.5564541]
+    ]
+  }
+}

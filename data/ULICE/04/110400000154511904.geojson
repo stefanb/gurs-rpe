@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154511904",
+    "SIFRA": 1,
+    "NAZIV": "Aškerčeva ulica",
+    "NAZIV_KRATKO": "Aškerčeva ulica",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046534",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540850001
+  },
+  "bbox": [15.496914, 45.9541806, 15.4982175, 45.9553829],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4982175, 45.9553829],
+      [15.497919, 45.9551182],
+      [15.4975468, 45.9547674],
+      [15.497252, 45.9544909],
+      [15.496914, 45.9541806]
+    ]
+  }
+}

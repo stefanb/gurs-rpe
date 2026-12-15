@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162019874",
+    "SIFRA": 789,
+    "NAZIV": "Peternelova ulica",
+    "NAZIV_KRATKO": "Peternelova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110789
+  },
+  "bbox": [14.5035798, 46.0486151, 14.50441, 46.048734],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.50441, 46.0486151],
+      [14.5035798, 46.048734]
+    ]
+  }
+}

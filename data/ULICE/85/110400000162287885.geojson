@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162287885",
+    "SIFRA": 23,
+    "NAZIV": "Istrska ulica",
+    "NAZIV_KRATKO": "Istrska ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via dell'Istria",
+    "SESTAVLJENA_SIFRA": 900060023
+  },
+  "bbox": [13.5694316, 45.5287696, 13.5696772, 45.5290315],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5694316, 45.5290315],
+      [13.5694333, 45.5290294],
+      [13.5694578, 45.5290009],
+      [13.5695292, 45.5289222],
+      [13.5696771, 45.5287697],
+      [13.5696772, 45.5287696]
+    ]
+  }
+}

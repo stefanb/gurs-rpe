@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162369188",
+    "SIFRA": 31,
+    "NAZIV": "Ulica Jožeta Petka",
+    "NAZIV_KRATKO": "Ulica Jožeta Petka",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640031
+  },
+  "bbox": [14.727446, 45.7427254, 14.7292591, 45.7437116],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.727446, 45.7430618],
+      [14.7275276, 45.743032],
+      [14.728079, 45.7427541],
+      [14.7281685, 45.7427254],
+      [14.7282508, 45.7427592],
+      [14.7292591, 45.7437116]
+    ]
+  }
+}

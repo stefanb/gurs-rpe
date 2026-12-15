@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162232980",
+    "SIFRA": 29,
+    "NAZIV": "Rejčeva ulica",
+    "NAZIV_KRATKO": "Rejčeva ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2024-09-27",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260029
+  },
+  "bbox": [13.6394251, 45.9575698, 13.6462067, 45.9586801],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6462067, 45.9575698],
+      [13.6448542, 45.9577855],
+      [13.6431115, 45.9580516],
+      [13.6418763, 45.95827],
+      [13.6394251, 45.9586801]
+    ]
+  }
+}

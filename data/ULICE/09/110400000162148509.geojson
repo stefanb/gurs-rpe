@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162148509",
+    "SIFRA": 1237,
+    "NAZIV": "Ulica borcev za severno mejo",
+    "NAZIV_KRATKO": "Ulica borcev za severno mejo",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111237
+  },
+  "bbox": [14.5173837, 46.0348034, 14.519822, 46.036116],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.519822, 46.036116],
+      [14.5190715, 46.0357306],
+      [14.5185602, 46.0354356],
+      [14.5178867, 46.0350684],
+      [14.5173837, 46.0348034]
+    ]
+  }
+}

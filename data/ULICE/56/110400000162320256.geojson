@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162320256",
+    "SIFRA": 164,
+    "NAZIV": "Ulica Žetalskega Jožeta",
+    "NAZIV_KRATKO": "Ulica Žetalskega Jožeta",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160164
+  },
+  "bbox": [15.8541583, 46.400152, 15.8555311, 46.4009825],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8541583, 46.4009825],
+      [15.8551415, 46.4003862],
+      [15.8555311, 46.400152]
+    ]
+  }
+}

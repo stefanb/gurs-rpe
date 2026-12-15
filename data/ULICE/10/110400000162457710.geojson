@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162457710",
+    "SIFRA": 35,
+    "NAZIV": "Ulica Simona Kosa",
+    "NAZIV_KRATKO": "Ulica Simona Kosa",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600035
+  },
+  "bbox": [13.7349739, 46.1832189, 13.7350458, 46.1843084],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7350458, 46.1843084],
+      [13.7349739, 46.1832189]
+    ]
+  }
+}

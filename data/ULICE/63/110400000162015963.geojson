@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162015963",
+    "SIFRA": 497,
+    "NAZIV": "Kratka steza",
+    "NAZIV_KRATKO": "Kratka steza",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110497
+  },
+  "bbox": [14.5045593, 46.0493421, 14.5052194, 46.0494455],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5045593, 46.0494455],
+      [14.5046693, 46.0494254],
+      [14.5050713, 46.0493651],
+      [14.5052194, 46.0493421]
+    ]
+  }
+}

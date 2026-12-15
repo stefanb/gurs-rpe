@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000172703624",
+    "SIFRA": 20,
+    "NAZIV": "Brinova ulica",
+    "NAZIV_KRATKO": "Brinova ulica",
+    "EID_OBCINA": "110200000110277097",
+    "EID_NASELJE": "110300000101309569",
+    "DATUM_SYS": "2023-08-08",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 350100020
+  },
+  "bbox": [13.9391946, 45.6023968, 13.9408711, 45.6025166],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9391946, 45.6025166],
+      [13.9408711, 45.6023968]
+    ]
+  }
+}

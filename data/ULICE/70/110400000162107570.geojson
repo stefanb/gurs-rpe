@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162107570",
+    "SIFRA": 37,
+    "NAZIV": "Podvizova ulica",
+    "NAZIV_KRATKO": "Podvizova ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090037
+  },
+  "bbox": [14.4092085, 46.148343, 14.4107803, 46.1484878],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4107803, 46.1484784],
+      [14.4103723, 46.1484878],
+      [14.4101892, 46.1484811],
+      [14.4099398, 46.1484451],
+      [14.4096572, 46.148409],
+      [14.4092085, 46.148343]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162575677",
+    "SIFRA": 302,
+    "NAZIV": "Moskovska ulica",
+    "NAZIV_KRATKO": "Moskovska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200302
+  },
+  "bbox": [15.6515561, 46.5388662, 15.6524758, 46.5395628],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6524758, 46.5395628],
+      [15.6517849, 46.5390264],
+      [15.6516716, 46.5389414],
+      [15.6516115, 46.538899],
+      [15.6515561, 46.5388662]
+    ]
+  }
+}

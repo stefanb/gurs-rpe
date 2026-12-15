@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239993234",
+    "SIFRA": 77,
+    "NAZIV": "Lobniška ulica",
+    "NAZIV_KRATKO": "Lobniška ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160077
+  },
+  "bbox": [15.4899969, 46.5357598, 15.4913762, 46.5366539],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4899969, 46.5357598],
+      [15.4913762, 46.5366539]
+    ]
+  }
+}

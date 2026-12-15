@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162122371",
+    "SIFRA": 164,
+    "NAZIV": "Čampova ulica",
+    "NAZIV_KRATKO": "Čampova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110164
+  },
+  "bbox": [14.4822156, 46.0428429, 14.4824779, 46.0434377],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4822156, 46.0434377],
+      [14.482218, 46.0434332],
+      [14.4823463, 46.0431899],
+      [14.4824779, 46.0428429]
+    ]
+  }
+}

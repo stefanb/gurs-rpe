@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161745644",
+    "SIFRA": 37,
+    "NAZIV": "Krekova ulica",
+    "NAZIV_KRATKO": "Krekova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120037
+  },
+  "bbox": [15.5913453, 45.9147745, 15.5913545, 45.9153763],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5913545, 45.9153763],
+      [15.5913545, 45.9153746],
+      [15.5913453, 45.9147745]
+    ]
+  }
+}

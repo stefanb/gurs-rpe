@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000177976381",
+    "SIFRA": 84,
+    "NAZIV": "Fajfarjeva ulica",
+    "NAZIV_KRATKO": "Fajfarjeva ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100084
+  },
+  "bbox": [14.5969775, 46.1461983, 14.5969904, 46.1462074],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5969775, 46.1461983],
+      [14.5969904, 46.1462074]
+    ]
+  }
+}

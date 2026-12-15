@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162608601",
+    "SIFRA": 598,
+    "NAZIV": "Ulica Slave Klavore",
+    "NAZIV_KRATKO": "Ulica Slave Klavore",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200598
+  },
+  "bbox": [15.6540045, 46.5654582, 15.6540991, 46.5665546],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6540045, 46.5654582],
+      [15.6540991, 46.5665546]
+    ]
+  }
+}

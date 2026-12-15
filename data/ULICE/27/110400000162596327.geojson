@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162596327",
+    "SIFRA": 485,
+    "NAZIV": "Strossmayerjeva ulica",
+    "NAZIV_KRATKO": "Strossmayerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200485
+  },
+  "bbox": [15.6413946, 46.5581777, 15.6437451, 46.5641201],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6413946, 46.5581777],
+      [15.6416803, 46.5590666],
+      [15.6420848, 46.5603778],
+      [15.6423063, 46.561102],
+      [15.6427055, 46.5619689],
+      [15.6432324, 46.5630557],
+      [15.6437451, 46.5641201]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162158300",
+    "SIFRA": 1319,
+    "NAZIV": "Ulica Tomšičeve brigade",
+    "NAZIV_KRATKO": "Ulica Tomšičeve brigade",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111319
+  },
+  "bbox": [14.5181696, 46.0343297, 14.521163, 46.0354153],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.521163, 46.0354153],
+      [14.5205066, 46.0351923],
+      [14.5198033, 46.0349457],
+      [14.5193279, 46.0347704],
+      [14.5187856, 46.0345619],
+      [14.5181696, 46.0343297]
+    ]
+  }
+}

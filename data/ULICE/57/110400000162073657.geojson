@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162073657",
+    "SIFRA": 1367,
+    "NAZIV": "Videmska ulica",
+    "NAZIV_KRATKO": "Videmska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111367
+  },
+  "bbox": [14.4970206, 46.069052, 14.4973177, 46.0698174],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4970206, 46.069052],
+      [14.4971874, 46.0697393],
+      [14.4973177, 46.0698174]
+    ]
+  }
+}

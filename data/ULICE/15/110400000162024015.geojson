@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162024015",
+    "SIFRA": 1106,
+    "NAZIV": "Stiška ulica",
+    "NAZIV_KRATKO": "Stiška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111106
+  },
+  "bbox": [14.5060017, 46.0465627, 14.5066166, 46.0466069],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5066166, 46.0466069],
+      [14.5060017, 46.0465627]
+    ]
+  }
+}

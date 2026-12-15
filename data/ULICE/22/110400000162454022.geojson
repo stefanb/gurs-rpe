@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162454022",
+    "SIFRA": 15,
+    "NAZIV": "Ulica Janka Uršiča",
+    "NAZIV_KRATKO": "Ulica Janka Uršiča",
+    "EID_OBCINA": "110200000110269581",
+    "EID_NASELJE": "110300000101407900",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 460100015
+  },
+  "bbox": [13.5777359, 46.2458762, 13.5788126, 46.24614],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5788126, 46.2458762],
+      [13.5777359, 46.24614]
+    ]
+  }
+}

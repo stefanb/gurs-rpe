@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143832",
+    "SIFRA": 205,
+    "NAZIV": "Ulica Franceta Miheliča",
+    "NAZIV_KRATKO": "Ulica Franceta Miheliča",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2025-11-25",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160205
+  },
+  "bbox": [15.8915988, 46.4156278, 15.8919316, 46.4163279],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8915988, 46.4156278],
+      [15.8919316, 46.4163279]
+    ]
+  }
+}

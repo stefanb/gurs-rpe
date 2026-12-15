@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162604444",
+    "SIFRA": 560,
+    "NAZIV": "Ulica heroja Tomšiča",
+    "NAZIV_KRATKO": "Ulica heroja Tomšiča",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200560
+  },
+  "bbox": [15.6481717, 46.5620128, 15.6482426, 46.5639944],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6482426, 46.5620128],
+      [15.6482081, 46.5630313],
+      [15.6481717, 46.5639944]
+    ]
+  }
+}

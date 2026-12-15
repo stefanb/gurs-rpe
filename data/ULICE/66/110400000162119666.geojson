@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162119666",
+    "SIFRA": 28,
+    "NAZIV": "Bajtova ulica",
+    "NAZIV_KRATKO": "Bajtova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110028
+  },
+  "bbox": [14.485783, 46.0516068, 14.4869978, 46.0518449],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4869978, 46.0516068],
+      [14.4869852, 46.0516093],
+      [14.4863762, 46.0517283],
+      [14.4857973, 46.0518421],
+      [14.485783, 46.0518449]
+    ]
+  }
+}

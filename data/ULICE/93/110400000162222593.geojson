@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162222593",
+    "SIFRA": 13,
+    "NAZIV": "Rog",
+    "NAZIV_KRATKO": "Rog",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2026-02-27",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090013
+  },
+  "bbox": [13.6478002, 46.1347892, 13.6488909, 46.1353866],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6478002, 46.1347892],
+      [13.6481679, 46.1350165],
+      [13.6488909, 46.1353866]
+    ]
+  }
+}

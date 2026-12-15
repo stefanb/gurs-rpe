@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162252400",
+    "SIFRA": 17,
+    "NAZIV": "Čitalniška ulica",
+    "NAZIV_KRATKO": "Čitalniška ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320017
+  },
+  "bbox": [15.1696299, 45.8027014, 15.1702161, 45.8028444],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1702161, 45.8028444],
+      [15.1699998, 45.8027911],
+      [15.1698568, 45.8027645],
+      [15.1696299, 45.8027014]
+    ]
+  }
+}

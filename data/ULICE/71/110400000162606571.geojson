@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162606571",
+    "SIFRA": 579,
+    "NAZIV": "Ulica Markljevih",
+    "NAZIV_KRATKO": "Ulica Markljevih",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200579
+  },
+  "bbox": [15.5931321, 46.5363284, 15.5965382, 46.5376878],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5965382, 46.5363284],
+      [15.593502, 46.5373277],
+      [15.5934295, 46.5373614],
+      [15.5933784, 46.5374118],
+      [15.5931321, 46.5376878]
+    ]
+  }
+}

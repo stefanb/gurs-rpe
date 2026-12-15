@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201604892",
+    "SIFRA": 196,
+    "NAZIV": "Gosjakova ulica",
+    "NAZIV_KRATKO": "Gosjakova ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320196
+  },
+  "bbox": [15.1949905, 45.8023113, 15.1961536, 45.803797],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1949905, 45.803797],
+      [15.1949951, 45.8037908],
+      [15.195263, 45.8034341],
+      [15.1956145, 45.8029944],
+      [15.1958144, 45.802734],
+      [15.1961536, 45.8023113]
+    ]
+  }
+}

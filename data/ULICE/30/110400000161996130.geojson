@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161996130",
+    "SIFRA": 658,
+    "NAZIV": "Mucherjeva ulica",
+    "NAZIV_KRATKO": "Mucherjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110658
+  },
+  "bbox": [14.5113648, 46.0896704, 14.5114459, 46.0913468],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5113648, 46.0896704],
+      [14.5113668, 46.0900287],
+      [14.511379, 46.0903591],
+      [14.5114459, 46.0913468]
+    ]
+  }
+}

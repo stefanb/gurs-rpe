@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162631413",
+    "SIFRA": 5,
+    "NAZIV": "Jezdarska ulica",
+    "NAZIV_KRATKO": "Jezdarska ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479131",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600080005
+  },
+  "bbox": [15.6538204, 46.4726197, 15.6543444, 46.474151],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6538204, 46.474151],
+      [15.653849, 46.4740776],
+      [15.6540284, 46.4730187],
+      [15.6543444, 46.4726197]
+    ]
+  }
+}

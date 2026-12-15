@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162547973",
+    "SIFRA": 55,
+    "NAZIV": "Čanžkova ulica",
+    "NAZIV_KRATKO": "Čanžkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200055
+  },
+  "bbox": [15.621938, 46.551472, 15.6233514, 46.5542566],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6233514, 46.5542566],
+      [15.6228069, 46.5531512],
+      [15.6227813, 46.5531017],
+      [15.621938, 46.551472]
+    ]
+  }
+}

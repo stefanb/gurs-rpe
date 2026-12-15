@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161867752",
+    "SIFRA": 22,
+    "NAZIV": "Ulica Juša Kozaka",
+    "NAZIV_KRATKO": "Ulica Juša Kozaka",
+    "EID_OBCINA": "110200000110269151",
+    "EID_NASELJE": "110300000100942675",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 390320022
+  },
+  "bbox": [14.8102224, 45.9385714, 14.8126746, 45.9413948],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8102224, 45.9413948],
+      [14.8105777, 45.9408221],
+      [14.8108763, 45.9402883],
+      [14.8112625, 45.939917],
+      [14.8126746, 45.9385714]
+    ]
+  }
+}

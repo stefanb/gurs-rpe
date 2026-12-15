@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161989192",
+    "SIFRA": 939,
+    "NAZIV": "Preradovićeva ulica",
+    "NAZIV_KRATKO": "Preradovićeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110939
+  },
+  "bbox": [14.5144337, 46.0652711, 14.5159591, 46.0668116],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5144337, 46.0652711],
+      [14.5148569, 46.0657013],
+      [14.5149173, 46.0657672],
+      [14.514965, 46.0658192],
+      [14.5159591, 46.0668116]
+    ]
+  }
+}

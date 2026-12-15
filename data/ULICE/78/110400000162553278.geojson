@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162553278",
+    "SIFRA": 100,
+    "NAZIV": "Gajštova ulica",
+    "NAZIV_KRATKO": "Gajštova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200100
+  },
+  "bbox": [15.6819625, 46.5258023, 15.682417, 46.5275547],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6819625, 46.5275547],
+      [15.6822036, 46.5275316],
+      [15.682417, 46.5275091],
+      [15.6821125, 46.5258023]
+    ]
+  }
+}

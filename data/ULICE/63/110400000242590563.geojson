@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242590563",
+    "SIFRA": 1579,
+    "NAZIV": "Windischerjeva ulica",
+    "NAZIV_KRATKO": "Windischerjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111579
+  },
+  "bbox": [14.4979501, 46.0526181, 14.4991674, 46.0528829],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4991674, 46.0526181],
+      [14.4979501, 46.0528829]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162607629",
+    "SIFRA": 590,
+    "NAZIV": "Ulica Pregarčevih",
+    "NAZIV_KRATKO": "Ulica Pregarčevih",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200590
+  },
+  "bbox": [15.6328923, 46.5390012, 15.6355407, 46.5399124],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6328923, 46.5399124],
+      [15.634346, 46.5393662],
+      [15.6343747, 46.5393574],
+      [15.6355407, 46.5390012]
+    ]
+  }
+}

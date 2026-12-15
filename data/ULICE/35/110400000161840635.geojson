@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161840635",
+    "SIFRA": 7,
+    "NAZIV": "Gmajna",
+    "NAZIV_KRATKO": "Gmajna",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010007
+  },
+  "bbox": [14.5445211, 46.1217827, 14.5462304, 46.1239357],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5445211, 46.1217827],
+      [14.5454839, 46.1230142],
+      [14.5461341, 46.1238905],
+      [14.5462304, 46.1239357]
+    ]
+  }
+}

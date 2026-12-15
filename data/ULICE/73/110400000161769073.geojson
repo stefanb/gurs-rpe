@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161769073",
+    "SIFRA": 214,
+    "NAZIV": "Trg celjskih knezov",
+    "NAZIV_KRATKO": "Trg celjskih knezov",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030214
+  },
+  "bbox": [15.2613081, 46.2286841, 15.2616643, 46.2296582],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2616185, 46.2296582],
+      [15.2616643, 46.2295704],
+      [15.2615983, 46.2293405],
+      [15.2615289, 46.2291355],
+      [15.2614741, 46.228988],
+      [15.2613081, 46.2286841]
+    ]
+  }
+}

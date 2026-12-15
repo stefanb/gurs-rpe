@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162483120",
+    "SIFRA": 92,
+    "NAZIV": "Trg mladosti",
+    "NAZIV_KRATKO": "Trg mladosti",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240092
+  },
+  "bbox": [15.1147148, 46.3609836, 15.1154172, 46.3623475],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1147148, 46.3623475],
+      [15.1154172, 46.3609836]
+    ]
+  }
+}

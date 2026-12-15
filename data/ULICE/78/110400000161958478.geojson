@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161958478",
+    "SIFRA": 111,
+    "NAZIV": "Rižanska ulica",
+    "NAZIV_KRATKO": "Rižanska ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle del Risano",
+    "SESTAVLJENA_SIFRA": 500410111
+  },
+  "bbox": [13.7268669, 45.5462421, 13.7275557, 45.5466404],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7275557, 45.5466404],
+      [13.7275527, 45.5466387],
+      [13.7274347, 45.5465764],
+      [13.727395, 45.5465759],
+      [13.7272256, 45.5464856],
+      [13.7268669, 45.5462421]
+    ]
+  }
+}

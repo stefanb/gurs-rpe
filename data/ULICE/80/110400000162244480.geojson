@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162244480",
+    "SIFRA": 27,
+    "NAZIV": "Ulica Ludvika Slokarja",
+    "NAZIV_KRATKO": "Ulica Ludvika Slokarja",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101184418",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840390027
+  },
+  "bbox": [13.6414495, 45.967113, 13.6430556, 45.9675243],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6414495, 45.9675243],
+      [13.6430556, 45.967113]
+    ]
+  }
+}

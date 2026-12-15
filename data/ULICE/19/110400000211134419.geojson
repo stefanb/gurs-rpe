@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000211134419",
+    "SIFRA": 27,
+    "NAZIV": "Podrožnik",
+    "NAZIV_KRATKO": "Podrožnik",
+    "EID_OBCINA": "110200000110279200",
+    "EID_NASELJE": "110300000101150948",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 790090027
+  },
+  "bbox": [14.9664525, 46.34061, 14.9680897, 46.3412949],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.9664525, 46.34061],
+      [14.9665862, 46.341064],
+      [14.9666507, 46.3411225],
+      [14.9671419, 46.3411261],
+      [14.9680897, 46.3412949]
+    ]
+  }
+}

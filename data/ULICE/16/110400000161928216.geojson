@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161928216",
+    "SIFRA": 36,
+    "NAZIV": "Livarska ulica",
+    "NAZIV_KRATKO": "Livarska ulica",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230036
+  },
+  "bbox": [14.6030423, 46.214299, 14.6052116, 46.2145353],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6030423, 46.2145353],
+      [14.6039496, 46.2144364],
+      [14.6052116, 46.214299]
+    ]
+  }
+}

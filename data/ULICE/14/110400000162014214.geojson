@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162014214",
+    "SIFRA": 388,
+    "NAZIV": "Jurčičev trg",
+    "NAZIV_KRATKO": "Jurčičev trg",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110388
+  },
+  "bbox": [14.5050773, 46.0483253, 14.505423, 46.0484579],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.505423, 46.0484154],
+      [14.5053586, 46.0483552],
+      [14.5051058, 46.0483253],
+      [14.5050773, 46.0484182],
+      [14.5053807, 46.0484579]
+    ]
+  }
+}

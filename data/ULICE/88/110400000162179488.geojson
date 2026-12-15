@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162179488",
+    "SIFRA": 59,
+    "NAZIV": "Ulica OF",
+    "NAZIV_KRATKO": "Ulica OF",
+    "EID_OBCINA": "110200000110270597",
+    "EID_NASELJE": "110300000101141798",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 640090059
+  },
+  "bbox": [14.2182038, 45.9173276, 14.2196224, 45.9186514],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2196224, 45.9173276],
+      [14.2182038, 45.9186514]
+    ]
+  }
+}

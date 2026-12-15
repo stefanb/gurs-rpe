@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162628039",
+    "SIFRA": 8,
+    "NAZIV": "Drevesniška ulica",
+    "NAZIV_KRATKO": "Drevesniška ulica",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101479057",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980100008
+  },
+  "bbox": [15.6652709, 46.452032, 15.666974, 46.4566882],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.666974, 46.452032],
+      [15.6664844, 46.4533613],
+      [15.6661923, 46.4541659],
+      [15.6652709, 46.4566882]
+    ]
+  }
+}

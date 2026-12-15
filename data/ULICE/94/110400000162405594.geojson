@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162405594",
+    "SIFRA": 20,
+    "NAZIV": "Ulica Margarete Vodušek",
+    "NAZIV_KRATKO": "Ulica Margarete Vodušek",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101334831",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130750020
+  },
+  "bbox": [15.6542875, 46.3946036, 15.6558489, 46.3975319],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6558489, 46.3975319],
+      [15.6543607, 46.3957369],
+      [15.6542881, 46.3946138],
+      [15.6542875, 46.3946036]
+    ]
+  }
+}

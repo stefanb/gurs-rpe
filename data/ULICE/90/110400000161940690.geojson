@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161940690",
+    "SIFRA": 20,
+    "NAZIV": "Kekčeva ulica",
+    "NAZIV_KRATKO": "Kekčeva ulica",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470020
+  },
+  "bbox": [14.8538854, 45.6415176, 14.8549344, 45.6418944],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8538854, 45.6415176],
+      [14.8549344, 45.6418944]
+    ]
+  }
+}

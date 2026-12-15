@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161944841",
+    "SIFRA": 6,
+    "NAZIV": "Brinova pot",
+    "NAZIV_KRATKO": "Brinova pot",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470006
+  },
+  "bbox": [14.8731936, 45.6311555, 14.874843, 45.6317254],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8731936, 45.6311555],
+      [14.874843, 45.6317254]
+    ]
+  }
+}

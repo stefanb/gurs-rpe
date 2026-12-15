@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161902849",
+    "SIFRA": 4,
+    "NAZIV": "Hudourniška pot",
+    "NAZIV_KRATKO": "Hudourniška pot",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2025-01-24",
+    "NAZIV_DJ": "Vicolo del Torrente",
+    "SESTAVLJENA_SIFRA": 400050004
+  },
+  "bbox": [13.6472046, 45.5280339, 13.6477624, 45.5287461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6477624, 45.5280339],
+      [13.6475195, 45.5283213],
+      [13.6472046, 45.5287461]
+    ]
+  }
+}

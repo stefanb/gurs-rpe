@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152527",
+    "SIFRA": 633,
+    "NAZIV": "Metliška ulica",
+    "NAZIV_KRATKO": "Metliška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110633
+  },
+  "bbox": [14.504029, 46.0259909, 14.5043251, 46.0272225],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.504029, 46.0272225],
+      [14.5043251, 46.0259909]
+    ]
+  }
+}

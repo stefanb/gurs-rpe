@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162649621",
+    "SIFRA": 23,
+    "NAZIV": "Rancarska ulica",
+    "NAZIV_KRATKO": "Rancarska ulica",
+    "EID_OBCINA": "110200000110267965",
+    "EID_NASELJE": "110300000101480733",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 260050023
+  },
+  "bbox": [15.7456051, 46.5040075, 15.7456612, 46.5059378],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7456051, 46.5040075],
+      [15.7456612, 46.5059378]
+    ]
+  }
+}

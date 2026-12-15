@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241717365",
+    "SIFRA": 1539,
+    "NAZIV": "Lipovškova ulica",
+    "NAZIV_KRATKO": "Lipovškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111539
+  },
+  "bbox": [14.5733757, 46.0776188, 14.5740717, 46.0791789],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5733757, 46.0776188],
+      [14.5740717, 46.0791789]
+    ]
+  }
+}

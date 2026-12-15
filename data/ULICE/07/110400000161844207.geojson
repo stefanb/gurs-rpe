@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161844207",
+    "SIFRA": 31,
+    "NAZIV": "Umekova ulica",
+    "NAZIV_KRATKO": "Umekova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100919939",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230430031
+  },
+  "bbox": [14.6011978, 46.1591509, 14.6048723, 46.1593772],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6048723, 46.1593702],
+      [14.6047503, 46.1593772],
+      [14.6011978, 46.1591509]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161955615",
+    "SIFRA": 79,
+    "NAZIV": "Mirenska ulica",
+    "NAZIV_KRATKO": "Mirenska ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Miren",
+    "SESTAVLJENA_SIFRA": 500410079
+  },
+  "bbox": [13.7346365, 45.5482566, 13.7350479, 45.5486565],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7350479, 45.5482566],
+      [13.7350453, 45.5483695],
+      [13.7346365, 45.5486565]
+    ]
+  }
+}

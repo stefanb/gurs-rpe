@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162143963",
+    "SIFRA": 1401,
+    "NAZIV": "Vrhovci, cesta I",
+    "NAZIV_KRATKO": "Vrhovci, cesta I",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111401
+  },
+  "bbox": [14.4614212, 46.040554, 14.4615557, 46.041135],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4615557, 46.041135],
+      [14.4614212, 46.040554]
+    ]
+  }
+}

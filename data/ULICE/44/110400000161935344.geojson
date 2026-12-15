@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161935344",
+    "SIFRA": 18,
+    "NAZIV": "Orehova ulica",
+    "NAZIV_KRATKO": "Orehova ulica",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100989809",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430850018
+  },
+  "bbox": [14.5927833, 46.1896512, 14.5946141, 46.1897202],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5946141, 46.1896512],
+      [14.5940955, 46.1896651],
+      [14.5936115, 46.1896896],
+      [14.5931275, 46.1897065],
+      [14.5927833, 46.1897202]
+    ]
+  }
+}

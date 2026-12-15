@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162497427",
+    "SIFRA": 11,
+    "NAZIV": "Cesta v Hrastje",
+    "NAZIV_KRATKO": "Cesta v Hrastje",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020011
+  },
+  "bbox": [14.3547149, 46.006924, 14.3547705, 46.0080893],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3547705, 46.0080893],
+      [14.3547455, 46.0078629],
+      [14.3547149, 46.006924]
+    ]
+  }
+}

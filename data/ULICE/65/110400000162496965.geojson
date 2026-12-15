@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162496965",
+    "SIFRA": 6,
+    "NAZIV": "Cesta na Mele",
+    "NAZIV_KRATKO": "Cesta na Mele",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020006
+  },
+  "bbox": [14.3481648, 46.0049947, 14.349353, 46.0055791],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.349353, 46.0055791],
+      [14.3490232, 46.0054328],
+      [14.3481648, 46.0049947]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162213766",
+    "SIFRA": 82,
+    "NAZIV": "Ulica Zofke Kvedrove",
+    "NAZIV_KRATKO": "Ulica Zofke Kvedrove",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060082
+  },
+  "bbox": [16.1576927, 46.6526873, 16.158715, 46.653065],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1576927, 46.653065],
+      [16.158715, 46.6526873]
+    ]
+  }
+}

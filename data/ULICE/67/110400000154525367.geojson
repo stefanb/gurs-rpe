@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154525367",
+    "SIFRA": 16,
+    "NAZIV": "Pivovarniška ulica",
+    "NAZIV_KRATKO": "Pivovarniška ulica",
+    "EID_OBCINA": "110200000110278145",
+    "EID_NASELJE": "110300000101061509",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 570290016
+  },
+  "bbox": [15.2359791, 46.1514454, 15.2375777, 46.151923],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2359791, 46.1514454],
+      [15.2363711, 46.1515672],
+      [15.2369538, 46.1517327],
+      [15.2375777, 46.151923]
+    ]
+  }
+}

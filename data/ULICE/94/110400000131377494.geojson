@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000131377494",
+    "SIFRA": 153,
+    "NAZIV": "Vidmarjeva ulica",
+    "NAZIV_KRATKO": "Vidmarjeva ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140153
+  },
+  "bbox": [14.3607926, 46.2507177, 14.3629506, 46.25088],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3607926, 46.25088],
+      [14.3613038, 46.2508379],
+      [14.3619284, 46.2507907],
+      [14.3624072, 46.2507484],
+      [14.3629506, 46.2507177]
+    ]
+  }
+}

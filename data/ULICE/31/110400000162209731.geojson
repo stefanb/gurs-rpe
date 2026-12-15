@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162209731",
+    "SIFRA": 19,
+    "NAZIV": "Kardoševa ulica",
+    "NAZIV_KRATKO": "Kardoševa ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060019
+  },
+  "bbox": [16.1635792, 46.6612122, 16.1637134, 46.6635126],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1637134, 46.6635126],
+      [16.1636343, 46.662339],
+      [16.1635792, 46.6612122]
+    ]
+  }
+}

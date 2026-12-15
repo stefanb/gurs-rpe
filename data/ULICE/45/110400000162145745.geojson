@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162145745",
+    "SIFRA": 1418,
+    "NAZIV": "Vrhovci, cesta XVIII",
+    "NAZIV_KRATKO": "Vrhovci, cesta XVIII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111418
+  },
+  "bbox": [14.4552429, 46.0456451, 14.4560196, 46.0464534],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4560196, 46.0464534],
+      [14.4557512, 46.046174],
+      [14.4555182, 46.0459394],
+      [14.4552429, 46.0456451]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161933133",
+    "SIFRA": 8,
+    "NAZIV": "Ob Bistrici",
+    "NAZIV_KRATKO": "Ob Bistrici",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100985211",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430430008
+  },
+  "bbox": [14.6132676, 46.2284559, 14.6137718, 46.2295657],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6136476, 46.2284559],
+      [14.6137494, 46.2285499],
+      [14.6137718, 46.2286792],
+      [14.6137057, 46.2288114],
+      [14.6132676, 46.2295657]
+    ]
+  }
+}

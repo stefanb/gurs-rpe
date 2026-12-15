@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162245453",
+    "SIFRA": 36,
+    "NAZIV": "Ulica za spomenikom",
+    "NAZIV_KRATKO": "Ulica za spomenikom",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101184418",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840390036
+  },
+  "bbox": [13.6484874, 45.9703002, 13.6493544, 45.9721271],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6484874, 45.9721271],
+      [13.6485774, 45.9719489],
+      [13.6487579, 45.9715747],
+      [13.6489401, 45.9711825],
+      [13.6493544, 45.9703002]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162126364",
+    "SIFRA": 372,
+    "NAZIV": "Javorjev drevored",
+    "NAZIV_KRATKO": "Javorjev drevored",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110372
+  },
+  "bbox": [14.4945601, 46.0370912, 14.4976169, 46.0377804],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4976169, 46.0377804],
+      [14.4976133, 46.0377796],
+      [14.4961378, 46.0374468],
+      [14.4945621, 46.0370915],
+      [14.4945601, 46.0370912]
+    ]
+  }
+}

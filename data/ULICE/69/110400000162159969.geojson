@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162159969",
+    "SIFRA": 925,
+    "NAZIV": "Potokarjeva ulica",
+    "NAZIV_KRATKO": "Potokarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110925
+  },
+  "bbox": [14.5140318, 46.0327774, 14.5155648, 46.0342119],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5140318, 46.0327774],
+      [14.514659, 46.0332977],
+      [14.5148532, 46.0335663],
+      [14.5155648, 46.0342119]
+    ]
+  }
+}

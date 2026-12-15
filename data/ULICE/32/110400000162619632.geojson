@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162619632",
+    "SIFRA": 15,
+    "NAZIV": "Krčkova ulica",
+    "NAZIV_KRATKO": "Krčkova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2024-05-21",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030015
+  },
+  "bbox": [15.6891489, 46.5094348, 15.6917897, 46.5102055],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6917897, 46.5102055],
+      [15.6909972, 46.5099747],
+      [15.6902127, 46.5097444],
+      [15.6891489, 46.5094348]
+    ]
+  }
+}

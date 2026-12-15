@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162606902",
+    "SIFRA": 583,
+    "NAZIV": "Ulica Mileve Zakrajškove",
+    "NAZIV_KRATKO": "Ulica Mileve Zakrajškove",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200583
+  },
+  "bbox": [15.6314871, 46.5403405, 15.6320888, 46.5409465],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6320888, 46.5409465],
+      [15.6314871, 46.5403405]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162563749",
+    "SIFRA": 197,
+    "NAZIV": "Kollarjeva ulica",
+    "NAZIV_KRATKO": "Kollarjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200197
+  },
+  "bbox": [15.6332158, 46.5507129, 15.633955, 46.5522123],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.633955, 46.5522123],
+      [15.633756, 46.5518087],
+      [15.6332158, 46.5507129]
+    ]
+  }
+}

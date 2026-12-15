@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162590635",
+    "SIFRA": 434,
+    "NAZIV": "Remsova ulica",
+    "NAZIV_KRATKO": "Remsova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200434
+  },
+  "bbox": [15.6755482, 46.5267473, 15.6761072, 46.5284015],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6761072, 46.5284015],
+      [15.6758076, 46.5274814],
+      [15.6755482, 46.5267473]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162278892",
+    "SIFRA": 32,
+    "NAZIV": "Vrtnarska ulica",
+    "NAZIV_KRATKO": "Vrtnarska ulica",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410032
+  },
+  "bbox": [16.1404816, 46.4084771, 16.1433935, 46.4086322],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1433935, 46.4086322],
+      [16.142823, 46.4086006],
+      [16.1417597, 46.4085505],
+      [16.1415876, 46.40855],
+      [16.1404816, 46.4084771]
+    ]
+  }
+}

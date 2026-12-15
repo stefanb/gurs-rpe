@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245144277",
+    "SIFRA": 1611,
+    "NAZIV": "Ulica pod Grmado",
+    "NAZIV_KRATKO": "Ulica pod Grmado",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2026-12-02",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111611
+  },
+  "bbox": [14.4563634, 46.1197, 14.4566813, 46.1211715],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4563634, 46.1197],
+      [14.4564194, 46.1197655],
+      [14.4565008, 46.1199745],
+      [14.4566366, 46.1204001],
+      [14.4566813, 46.1211715]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162158995",
+    "SIFRA": 202,
+    "NAZIV": "Dobrajčeva ulica",
+    "NAZIV_KRATKO": "Dobrajčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110202
+  },
+  "bbox": [14.4508162, 46.0489418, 14.4520104, 46.0495337],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4508162, 46.0489418],
+      [14.451208, 46.0491233],
+      [14.4518237, 46.0494409],
+      [14.4520104, 46.0495337]
+    ]
+  }
+}

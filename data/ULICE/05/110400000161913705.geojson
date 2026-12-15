@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161913705",
+    "SIFRA": 16,
+    "NAZIV": "Terenska ulica",
+    "NAZIV_KRATKO": "Terenska ulica",
+    "EID_OBCINA": "110200000110277253",
+    "EID_NASELJE": "110300000173578083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 410230016
+  },
+  "bbox": [14.0806827, 46.4273358, 14.0819145, 46.4275062],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.0806827, 46.4275062],
+      [14.0819145, 46.4273358]
+    ]
+  }
+}

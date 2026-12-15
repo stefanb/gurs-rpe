@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161911246",
+    "SIFRA": 37,
+    "NAZIV": "Medvedova ulica",
+    "NAZIV_KRATKO": "Medvedova ulica",
+    "EID_OBCINA": "110200000110277253",
+    "EID_NASELJE": "110300000100978273",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 410070037
+  },
+  "bbox": [14.0519783, 46.4318503, 14.0532962, 46.4321345],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.0532962, 46.4318503],
+      [14.0519783, 46.4321345]
+    ]
+  }
+}

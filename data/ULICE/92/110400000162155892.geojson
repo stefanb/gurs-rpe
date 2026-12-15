@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162155892",
+    "SIFRA": 686,
+    "NAZIV": "Nagodetova ulica",
+    "NAZIV_KRATKO": "Nagodetova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110686
+  },
+  "bbox": [14.4432067, 46.0327208, 14.4444041, 46.0329635],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4432067, 46.0327208],
+      [14.4432223, 46.0327239],
+      [14.4444041, 46.0329635]
+    ]
+  }
+}

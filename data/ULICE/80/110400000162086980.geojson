@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162086980",
+    "SIFRA": 736,
+    "NAZIV": "Ob zdravstvenem domu",
+    "NAZIV_KRATKO": "Ob zdravstvenem domu",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110736
+  },
+  "bbox": [14.4643897, 46.0978455, 14.4659926, 46.0994068],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4643897, 46.0978455],
+      [14.4647667, 46.0982266],
+      [14.4651781, 46.0986441],
+      [14.465538, 46.0990071],
+      [14.4659926, 46.0994068]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162533080",
+    "SIFRA": 29,
+    "NAZIV": "Stranska ulica",
+    "NAZIV_KRATKO": "Stranska ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101475220",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600040029
+  },
+  "bbox": [15.6685603, 46.4642268, 15.6694931, 46.4652652],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6685603, 46.4652652],
+      [15.6694931, 46.4642268]
+    ]
+  }
+}

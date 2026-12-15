@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162167475",
+    "SIFRA": 15,
+    "NAZIV": "Joška Berdena ulica",
+    "NAZIV_KRATKO": "Joška Berdena ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340015
+  },
+  "bbox": [16.1951576, 46.5182399, 16.1956191, 46.5185108],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1956191, 46.5182399],
+      [16.1951577, 46.5185107],
+      [16.1951576, 46.5185108]
+    ]
+  }
+}

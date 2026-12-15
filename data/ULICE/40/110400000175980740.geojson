@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175980740",
+    "SIFRA": 70,
+    "NAZIV": "Slovenski trg",
+    "NAZIV_KRATKO": "Slovenski trg",
+    "EID_OBCINA": "110200000110265324",
+    "EID_NASELJE": "110300000101265332",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 30010070
+  },
+  "bbox": [14.1037062, 46.370468, 14.104357, 46.3705233],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.1037062, 46.370468],
+      [14.1041261, 46.3704951],
+      [14.1041474, 46.3704965],
+      [14.104357, 46.3705233]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000244891910",
+    "SIFRA": 72,
+    "NAZIV": "Ulica Franca Kostanjevca",
+    "NAZIV_KRATKO": "Ulica Franca Kostanjevca",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030072
+  },
+  "bbox": [15.6937311, 46.5111488, 15.6950797, 46.5115791],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6950797, 46.5115169],
+      [15.6946621, 46.5113465],
+      [15.6943047, 46.5112167],
+      [15.6940492, 46.5111488],
+      [15.6939754, 46.5111502],
+      [15.693908, 46.5111959],
+      [15.6937311, 46.5115791]
+    ]
+  }
+}

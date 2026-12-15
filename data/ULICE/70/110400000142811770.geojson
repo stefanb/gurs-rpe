@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000142811770",
+    "SIFRA": 19,
+    "NAZIV": "Ulica Vinka Rejca",
+    "NAZIV_KRATKO": "Ulica Vinka Rejca",
+    "EID_OBCINA": "110200000110279465",
+    "EID_NASELJE": "110300000101029282",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 820050019
+  },
+  "bbox": [14.3146342, 46.2707047, 14.3157669, 46.2711087],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3157669, 46.2707047],
+      [14.3153086, 46.2711087],
+      [14.3148402, 46.2709026],
+      [14.3146342, 46.2710246]
+    ]
+  }
+}

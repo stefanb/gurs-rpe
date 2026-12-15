@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161756096",
+    "SIFRA": 60,
+    "NAZIV": "Hohkrautova ulica",
+    "NAZIV_KRATKO": "Hohkrautova ulica",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030060
+  },
+  "bbox": [15.2622451, 46.2429012, 15.2623174, 46.2437784],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2622451, 46.2429012],
+      [15.2622669, 46.2431561],
+      [15.2622821, 46.2433471],
+      [15.2622976, 46.2435974],
+      [15.2623174, 46.2437784]
+    ]
+  }
+}

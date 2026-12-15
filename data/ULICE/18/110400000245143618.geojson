@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143618",
+    "SIFRA": 33,
+    "NAZIV": "Sončni gaj",
+    "NAZIV_KRATKO": "Sončni gaj",
+    "EID_OBCINA": "110200000110273690",
+    "EID_NASELJE": "110300000101300345",
+    "DATUM_SYS": "2025-07-29",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1100810033
+  },
+  "bbox": [15.2988702, 46.0162715, 15.3002821, 46.016929],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2988702, 46.0162715],
+      [15.2991269, 46.0165359],
+      [15.2995722, 46.0167769],
+      [15.3002821, 46.016929]
+    ]
+  }
+}

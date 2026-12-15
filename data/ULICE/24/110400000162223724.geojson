@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162223724",
+    "SIFRA": 9,
+    "NAZIV": "Staničeva ulica",
+    "NAZIV_KRATKO": "Staničeva ulica",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101175002",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440100009
+  },
+  "bbox": [13.6342582, 46.0854211, 13.6344404, 46.0863906],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6342582, 46.0854211],
+      [13.6342755, 46.0856104],
+      [13.6343039, 46.0857998],
+      [13.6344404, 46.0863906]
+    ]
+  }
+}

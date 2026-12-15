@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161903573",
+    "SIFRA": 22,
+    "NAZIV": "Prisojna pot",
+    "NAZIV_KRATKO": "Prisojna pot",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo Soleggiato",
+    "SESTAVLJENA_SIFRA": 400050022
+  },
+  "bbox": [13.6467966, 45.5277558, 13.6472224, 45.5282899],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6472224, 45.5277558],
+      [13.6471115, 45.527872],
+      [13.6470405, 45.527961],
+      [13.6469194, 45.5280909],
+      [13.6467966, 45.5282899]
+    ]
+  }
+}

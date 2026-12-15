@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162621026",
+    "SIFRA": 28,
+    "NAZIV": "Pipanova ulica",
+    "NAZIV_KRATKO": "Pipanova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030028
+  },
+  "bbox": [15.6985583, 46.510432, 15.7013242, 46.510916],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6985583, 46.510432],
+      [15.6987556, 46.5104542],
+      [15.6990354, 46.5105104],
+      [15.6993153, 46.5105643],
+      [15.6996137, 46.5106203],
+      [15.7013242, 46.510916]
+    ]
+  }
+}

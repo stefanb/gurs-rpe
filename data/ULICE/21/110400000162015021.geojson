@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162015021",
+    "SIFRA": 431,
+    "NAZIV": "Kleparska steza",
+    "NAZIV_KRATKO": "Kleparska steza",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110431
+  },
+  "bbox": [14.5058863, 46.0482035, 14.5061917, 46.0482192],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5061917, 46.0482035],
+      [14.5061038, 46.0482064],
+      [14.5060852, 46.0482192],
+      [14.5058863, 46.0482119]
+    ]
+  }
+}

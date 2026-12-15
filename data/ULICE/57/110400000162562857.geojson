@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162562857",
+    "SIFRA": 188,
+    "NAZIV": "Klinetova ulica",
+    "NAZIV_KRATKO": "Klinetova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200188
+  },
+  "bbox": [15.6251645, 46.5400471, 15.6257785, 46.5414504],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6257785, 46.5414504],
+      [15.6251645, 46.5400471]
+    ]
+  }
+}

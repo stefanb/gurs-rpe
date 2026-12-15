@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162460425",
+    "SIFRA": 17,
+    "NAZIV": "Kovinarsko naselje",
+    "NAZIV_KRATKO": "Kovinarsko naselje",
+    "EID_OBCINA": "110200000110275711",
+    "EID_NASELJE": "110300000101418006",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1290140017
+  },
+  "bbox": [15.0499378, 46.1629305, 15.0514074, 46.1639503],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0514074, 46.1639503],
+      [15.0510955, 46.1637049],
+      [15.0509082, 46.1635221],
+      [15.0506448, 46.1633393],
+      [15.0502012, 46.1630893],
+      [15.0499378, 46.1629305]
+    ]
+  }
+}

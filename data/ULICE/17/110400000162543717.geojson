@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162543717",
+    "SIFRA": 3,
+    "NAZIV": "Begova ulica",
+    "NAZIV_KRATKO": "Begova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270003
+  },
+  "bbox": [15.587791, 46.5376577, 15.5888743, 46.5380324],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5888743, 46.5376577],
+      [15.587791, 46.5380324]
+    ]
+  }
+}

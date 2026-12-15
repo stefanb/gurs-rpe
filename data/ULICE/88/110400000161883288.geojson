@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161883288",
+    "SIFRA": 3,
+    "NAZIV": "Beblerjeva ulica",
+    "NAZIV_KRATKO": "Beblerjeva ulica",
+    "EID_OBCINA": "110200000110268930",
+    "EID_NASELJE": "110300000100964059",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 360090003
+  },
+  "bbox": [14.0150126, 46.0002982, 14.0167661, 46.0015041],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.0167661, 46.0002982],
+      [14.0162883, 46.000678],
+      [14.0156429, 46.0011442],
+      [14.0150126, 46.0015041]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162589207",
+    "SIFRA": 422,
+    "NAZIV": "Raičeva ulica",
+    "NAZIV_KRATKO": "Raičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2024-05-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200422
+  },
+  "bbox": [15.6380558, 46.5539668, 15.6387346, 46.5554415],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6387346, 46.5554415],
+      [15.6383494, 46.5545962],
+      [15.6380558, 46.5539668]
+    ]
+  }
+}

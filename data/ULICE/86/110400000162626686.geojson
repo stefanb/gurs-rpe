@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162626686",
+    "SIFRA": 21,
+    "NAZIV": "Stegenškova ulica",
+    "NAZIV_KRATKO": "Stegenškova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270021
+  },
+  "bbox": [15.5892775, 46.5466101, 15.5908973, 46.5467131],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5908973, 46.5466101],
+      [15.5892775, 46.5467131]
+    ]
+  }
+}

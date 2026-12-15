@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162011541",
+    "SIFRA": 263,
+    "NAZIV": "Gledališka stolba",
+    "NAZIV_KRATKO": "Gledališka stolba",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110263
+  },
+  "bbox": [14.5046358, 46.0496077, 14.5052223, 46.0497089],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5046358, 46.0497089],
+      [14.5052223, 46.0496077]
+    ]
+  }
+}

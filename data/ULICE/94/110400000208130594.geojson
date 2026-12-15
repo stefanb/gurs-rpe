@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000208130594",
+    "SIFRA": 23,
+    "NAZIV": "Trg Jožefa Gomboca",
+    "NAZIV_KRATKO": "Trg Jožefa Gomboca",
+    "EID_OBCINA": "110200000110272619",
+    "EID_NASELJE": "110300000101263477",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1010040023
+  },
+  "bbox": [15.224777, 46.6145903, 15.2249705, 46.6152104],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.224777, 46.6152104],
+      [15.2249705, 46.6147952],
+      [15.2249545, 46.6145903]
+    ]
+  }
+}

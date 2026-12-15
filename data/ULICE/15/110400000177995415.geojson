@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000177995415",
+    "SIFRA": 7,
+    "NAZIV": "Pod klancem",
+    "NAZIV_KRATKO": "Pod klancem",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100915515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230320007
+  },
+  "bbox": [14.6275405, 46.1786702, 14.6278727, 46.1800175],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6275405, 46.1800175],
+      [14.6278727, 46.1790366],
+      [14.6277695, 46.1789448],
+      [14.6277287, 46.1788003],
+      [14.6277158, 46.1786702]
+    ]
+  }
+}

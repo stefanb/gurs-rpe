@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162599180",
+    "SIFRA": 512,
+    "NAZIV": "Teslova ulica",
+    "NAZIV_KRATKO": "Teslova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200512
+  },
+  "bbox": [15.6339927, 46.5505351, 15.6347392, 46.5520392],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6347392, 46.5520392],
+      [15.6345361, 46.55163],
+      [15.6339927, 46.5505351]
+    ]
+  }
+}

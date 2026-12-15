@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239957270",
+    "SIFRA": 42,
+    "NAZIV": "Ob polju",
+    "NAZIV_KRATKO": "Ob polju",
+    "EID_OBCINA": "110200000110274409",
+    "EID_NASELJE": "110300000101488553",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1180150042
+  },
+  "bbox": [15.6624233, 46.6737842, 15.6638648, 46.6743339],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6624233, 46.6743339],
+      [15.6638648, 46.6737842]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162588571",
+    "SIFRA": 415,
+    "NAZIV": "Pupinova ulica",
+    "NAZIV_KRATKO": "Pupinova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200415
+  },
+  "bbox": [15.6449135, 46.5520824, 15.6453262, 46.5529051],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6453262, 46.5529051],
+      [15.6449135, 46.5520824]
+    ]
+  }
+}

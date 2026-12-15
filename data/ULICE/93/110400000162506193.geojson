@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162506193",
+    "SIFRA": 24,
+    "NAZIV": "Med vrtovi",
+    "NAZIV_KRATKO": "Med vrtovi",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190024
+  },
+  "bbox": [14.2875048, 45.9644275, 14.2875359, 45.9655195],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2875048, 45.9644275],
+      [14.2875359, 45.9653752],
+      [14.2875064, 45.9655195]
+    ]
+  }
+}

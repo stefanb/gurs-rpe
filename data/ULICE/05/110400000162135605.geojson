@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162135605",
+    "SIFRA": 984,
+    "NAZIV": "Rečna ulica",
+    "NAZIV_KRATKO": "Rečna ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110984
+  },
+  "bbox": [14.5040806, 46.0440776, 14.5052479, 46.0441052],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5052479, 46.0441052],
+      [14.5052416, 46.0441051],
+      [14.5044177, 46.0440926],
+      [14.5040833, 46.0440777],
+      [14.5040806, 46.0440776]
+    ]
+  }
+}

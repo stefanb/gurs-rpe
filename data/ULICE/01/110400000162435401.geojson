@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162435401",
+    "SIFRA": 42,
+    "NAZIV": "Tartinijeva ulica",
+    "NAZIV_KRATKO": "Tartinijeva ulica",
+    "EID_OBCINA": "110200000110274664",
+    "EID_NASELJE": "110300000101359820",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1200920042
+  },
+  "bbox": [15.4165171, 46.2033939, 15.4176917, 46.2045875],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4176917, 46.2033939],
+      [15.4165171, 46.2045875]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162040565",
+    "SIFRA": 1233,
+    "NAZIV": "Ulica Angelce Ocepkove",
+    "NAZIV_KRATKO": "Ulica Angelce Ocepkove",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111233
+  },
+  "bbox": [14.5455746, 46.050726, 14.5471502, 46.0509195],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5455746, 46.0509195],
+      [14.5456178, 46.0509192],
+      [14.5471502, 46.0509081],
+      [14.5471432, 46.050726]
+    ]
+  }
+}

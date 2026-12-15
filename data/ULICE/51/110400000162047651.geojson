@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162047651",
+    "SIFRA": 651,
+    "NAZIV": "Močilnikarjeva ulica",
+    "NAZIV_KRATKO": "Močilnikarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110651
+  },
+  "bbox": [14.5938749, 46.0534525, 14.5945855, 46.0548827],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5945855, 46.0534525],
+      [14.5944805, 46.0536387],
+      [14.5943489, 46.0538971],
+      [14.5942697, 46.0540835],
+      [14.5940589, 46.0545462],
+      [14.5938749, 46.0548827]
+    ]
+  }
+}

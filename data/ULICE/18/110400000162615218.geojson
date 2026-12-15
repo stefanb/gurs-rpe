@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162615218",
+    "SIFRA": 660,
+    "NAZIV": "Zagata",
+    "NAZIV_KRATKO": "Zagata",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200660
+  },
+  "bbox": [15.6494898, 46.5438659, 15.6495826, 46.5445781],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6494898, 46.5445781],
+      [15.6495826, 46.5438659]
+    ]
+  }
+}

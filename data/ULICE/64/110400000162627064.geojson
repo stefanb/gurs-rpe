@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162627064",
+    "SIFRA": 25,
+    "NAZIV": "Ulica Vekoslava Špindlerja",
+    "NAZIV_KRATKO": "Ulica Vekoslava Špindlerja",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270025
+  },
+  "bbox": [15.5927067, 46.5464204, 15.5933852, 46.5466947],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5933852, 46.5464204],
+      [15.5927067, 46.5466947]
+    ]
+  }
+}

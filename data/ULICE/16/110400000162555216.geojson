@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162555216",
+    "SIFRA": 119,
+    "NAZIV": "Grajska ulica",
+    "NAZIV_KRATKO": "Grajska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200119
+  },
+  "bbox": [15.6482483, 46.5603567, 15.6482649, 46.5612137],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6482483, 46.5603567],
+      [15.6482649, 46.5612137]
+    ]
+  }
+}

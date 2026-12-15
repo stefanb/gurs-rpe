@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161745727",
+    "SIFRA": 73,
+    "NAZIV": "Tovarniška cesta",
+    "NAZIV_KRATKO": "Tovarniška cesta",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120073
+  },
+  "bbox": [15.5925752, 45.9185717, 15.5970711, 45.9186553],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5925752, 45.9185717],
+      [15.5970711, 45.9186553]
+    ]
+  }
+}

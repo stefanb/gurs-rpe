@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000142809360",
+    "SIFRA": 9,
+    "NAZIV": "Pot na Zelenec",
+    "NAZIV_KRATKO": "Pot na Zelenec",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101029019",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520190009
+  },
+  "bbox": [14.3480101, 46.2738576, 14.3496545, 46.273915],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3496545, 46.2738576],
+      [14.3491171, 46.2738769],
+      [14.3486839, 46.2738911],
+      [14.3480101, 46.273915]
+    ]
+  }
+}

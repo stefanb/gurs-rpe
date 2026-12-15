@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162153418",
+    "SIFRA": 1258,
+    "NAZIV": "Ulica Franja Novaka",
+    "NAZIV_KRATKO": "Ulica Franja Novaka",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111258
+  },
+  "bbox": [14.5020679, 46.0322991, 14.5028973, 46.0324012],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5020679, 46.0322991],
+      [14.5020806, 46.0323006],
+      [14.5028973, 46.0324012]
+    ]
+  }
+}

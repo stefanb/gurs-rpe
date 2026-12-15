@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243503714",
+    "SIFRA": 731,
+    "NAZIV": "Ulica Roberta Hvalca",
+    "NAZIV_KRATKO": "Ulica Roberta Hvalca",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200731
+  },
+  "bbox": [15.621264, 46.5470566, 15.6252498, 46.5481262],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6252498, 46.5470566],
+      [15.6250066, 46.5472275],
+      [15.6248203, 46.547321],
+      [15.6246539, 46.547382],
+      [15.621998, 46.5479604],
+      [15.621264, 46.5481262]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243570317",
+    "SIFRA": 1606,
+    "NAZIV": "Ulica Alojza Kajina",
+    "NAZIV_KRATKO": "Ulica Alojza Kajina",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111606
+  },
+  "bbox": [14.5235101, 46.0266117, 14.5247912, 46.0278059],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5247912, 46.0278059],
+      [14.5235101, 46.0266117]
+    ]
+  }
+}

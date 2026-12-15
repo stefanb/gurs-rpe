@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241782856",
+    "SIFRA": 64,
+    "NAZIV": "Sončna ulica",
+    "NAZIV_KRATKO": "Sončna ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030064
+  },
+  "bbox": [15.6935819, 46.5138339, 15.6961192, 46.514461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6935819, 46.5138339],
+      [15.6961192, 46.514461]
+    ]
+  }
+}

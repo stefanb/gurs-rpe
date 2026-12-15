@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161945731",
+    "SIFRA": 4,
+    "NAZIV": "Cesta na Prisojo",
+    "NAZIV_KRATKO": "Cesta na Prisojo",
+    "EID_OBCINA": "110200000240635263",
+    "EID_NASELJE": "110300000101013104",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Strada per Prisoje",
+    "SESTAVLJENA_SIFRA": 2130010004
+  },
+  "bbox": [13.7451802, 45.5730632, 13.7480855, 45.5759309],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7451802, 45.5730632],
+      [13.747526, 45.5756169],
+      [13.7477996, 45.5756391],
+      [13.7479443, 45.5757049],
+      [13.7480343, 45.57577],
+      [13.7480855, 45.5759309]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162458288",
+    "SIFRA": 15,
+    "NAZIV": "Na hribih",
+    "NAZIV_KRATKO": "Na hribih",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600015
+  },
+  "bbox": [13.7334454, 46.1858951, 13.7338596, 46.1876461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7337637, 46.1858951],
+      [13.7337011, 46.1871267],
+      [13.7334454, 46.1871288],
+      [13.7338596, 46.1876461]
+    ]
+  }
+}

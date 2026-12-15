@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162300225",
+    "SIFRA": 7,
+    "NAZIV": "Gregorčičev drevored",
+    "NAZIV_KRATKO": "Gregorčičev drevored",
+    "EID_OBCINA": "110200000110272296",
+    "EID_NASELJE": "110300000101234882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 940210007
+  },
+  "bbox": [14.2141768, 45.772974, 14.2178361, 45.7756406],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2178361, 45.772974],
+      [14.2152188, 45.7748661],
+      [14.2141768, 45.7756406]
+    ]
+  }
+}

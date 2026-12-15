@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162659349",
+    "SIFRA": 14,
+    "NAZIV": "Golobova ulica",
+    "NAZIV_KRATKO": "Golobova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160014
+  },
+  "bbox": [15.4996678, 46.5383155, 15.499984, 46.5389751],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.499984, 46.5383155],
+      [15.4996678, 46.5389751]
+    ]
+  }
+}

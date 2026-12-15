@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162156510",
+    "SIFRA": 979,
+    "NAZIV": "Ravnikova ulica",
+    "NAZIV_KRATKO": "Ravnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110979
+  },
+  "bbox": [14.4489302, 46.0327164, 14.4493968, 46.0337573],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4493968, 46.0327164],
+      [14.4493947, 46.0327207],
+      [14.4492222, 46.0330633],
+      [14.4490398, 46.0334796],
+      [14.4489302, 46.0337573]
+    ]
+  }
+}

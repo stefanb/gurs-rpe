@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162572732",
+    "SIFRA": 276,
+    "NAZIV": "Marxova ulica",
+    "NAZIV_KRATKO": "Marxova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200276
+  },
+  "bbox": [15.6162081, 46.5590003, 15.6170813, 46.561655],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6170813, 46.561655],
+      [15.6168429, 46.561048],
+      [15.6167647, 46.5608222],
+      [15.6164946, 46.5599397],
+      [15.6162081, 46.5590003]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161863843",
+    "SIFRA": 26,
+    "NAZIV": "Kozakova cesta",
+    "NAZIV_KRATKO": "Kozakova cesta",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170026
+  },
+  "bbox": [14.6602672, 45.9639183, 14.6612646, 45.9642744],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6602672, 45.9642744],
+      [14.6612646, 45.9639183]
+    ]
+  }
+}

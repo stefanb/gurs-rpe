@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162213683",
+    "SIFRA": 75,
+    "NAZIV": "Ulica Prekmurske čete",
+    "NAZIV_KRATKO": "Ulica Prekmurske čete",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060075
+  },
+  "bbox": [16.1552774, 46.6523815, 16.157177, 46.6530983],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.157177, 46.6523815],
+      [16.1552774, 46.6530983]
+    ]
+  }
+}

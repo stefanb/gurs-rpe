@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162582889",
+    "SIFRA": 364,
+    "NAZIV": "Pivkova ulica",
+    "NAZIV_KRATKO": "Pivkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200364
+  },
+  "bbox": [15.6355691, 46.5501745, 15.6363056, 46.5516947],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6363056, 46.5516947],
+      [15.6361004, 46.5512712],
+      [15.6355691, 46.5501745]
+    ]
+  }
+}

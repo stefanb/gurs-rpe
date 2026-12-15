@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162001740",
+    "SIFRA": 421,
+    "NAZIV": "Kerševanova ulica",
+    "NAZIV_KRATKO": "Kerševanova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110421
+  },
+  "bbox": [14.5056345, 46.0936589, 14.5058999, 46.0951766],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5058991, 46.0951766],
+      [14.5058999, 46.0950905],
+      [14.5056535, 46.0937626],
+      [14.5056345, 46.0936589]
+    ]
+  }
+}

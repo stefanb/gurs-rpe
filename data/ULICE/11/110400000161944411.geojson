@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161944411",
+    "SIFRA": 1,
+    "NAZIV": "Bezgova pot",
+    "NAZIV_KRATKO": "Bezgova pot",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470001
+  },
+  "bbox": [14.873689, 45.6303124, 14.8757651, 45.6307005],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.873689, 45.6303124],
+      [14.8757651, 45.6307005]
+    ]
+  }
+}

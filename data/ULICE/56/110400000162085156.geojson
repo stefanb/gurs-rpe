@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162085156",
+    "SIFRA": 621,
+    "NAZIV": "Medveščkova ulica",
+    "NAZIV_KRATKO": "Medveščkova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110621
+  },
+  "bbox": [14.4624588, 46.1027398, 14.4633055, 46.1037504],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4624588, 46.1027398],
+      [14.4628891, 46.1032518],
+      [14.4633055, 46.1037504]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162561537",
+    "SIFRA": 176,
+    "NAZIV": "Karadžičeva ulica",
+    "NAZIV_KRATKO": "Karadžičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200176
+  },
+  "bbox": [15.61593, 46.5507105, 15.6179494, 46.5529327],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6179494, 46.5529327],
+      [15.6174851, 46.5523654],
+      [15.6170486, 46.5518446],
+      [15.6165084, 46.5512841],
+      [15.6160928, 46.5508631],
+      [15.61593, 46.5507105]
+    ]
+  }
+}

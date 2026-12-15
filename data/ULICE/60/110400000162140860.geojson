@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162140860",
+    "SIFRA": 1168,
+    "NAZIV": "Šumarjeva ulica",
+    "NAZIV_KRATKO": "Šumarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111168
+  },
+  "bbox": [14.484998, 46.045543, 14.4854025, 46.046098],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4854025, 46.045543],
+      [14.484998, 46.046098]
+    ]
+  }
+}

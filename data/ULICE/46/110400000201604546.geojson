@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201604546",
+    "SIFRA": 195,
+    "NAZIV": "Breckerfeldova ulica",
+    "NAZIV_KRATKO": "Breckerfeldova ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320195
+  },
+  "bbox": [15.1916324, 45.8004872, 15.1937236, 45.8032191],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1916324, 45.8032191],
+      [15.1922552, 45.8025048],
+      [15.1927156, 45.8018826],
+      [15.193301, 45.8011858],
+      [15.1937236, 45.8004872]
+    ]
+  }
+}

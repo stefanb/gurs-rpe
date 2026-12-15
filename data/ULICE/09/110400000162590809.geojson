@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162590809",
+    "SIFRA": 436,
+    "NAZIV": "Rezijanska ulica",
+    "NAZIV_KRATKO": "Rezijanska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200436
+  },
+  "bbox": [15.6342214, 46.5406509, 15.6374391, 46.5416338],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6342214, 46.5416338],
+      [15.6345988, 46.5415186],
+      [15.6374004, 46.5406627],
+      [15.6374391, 46.5406509]
+    ]
+  }
+}

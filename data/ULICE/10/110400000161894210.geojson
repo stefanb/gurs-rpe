@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161894210",
+    "SIFRA": 35,
+    "NAZIV": "Levstikova ulica",
+    "NAZIV_KRATKO": "Levstikova ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Fran Levstik",
+    "SESTAVLJENA_SIFRA": 400040035
+  },
+  "bbox": [13.6582002, 45.5403505, 13.6590298, 45.5416967],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6590298, 45.5403505],
+      [13.6587711, 45.5407169],
+      [13.6586303, 45.5409192],
+      [13.6582002, 45.5416967]
+    ]
+  }
+}

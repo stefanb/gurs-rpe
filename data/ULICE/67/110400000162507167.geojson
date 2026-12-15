@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162507167",
+    "SIFRA": 39,
+    "NAZIV": "Ob progi",
+    "NAZIV_KRATKO": "Ob progi",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190039
+  },
+  "bbox": [14.2978709, 45.969897, 14.3005197, 45.9707654],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3005197, 45.969897],
+      [14.2989172, 45.9704132],
+      [14.2978709, 45.9707654]
+    ]
+  }
+}

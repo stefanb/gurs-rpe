@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162050952",
+    "SIFRA": 794,
+    "NAZIV": "Ulica Hermana Potočnika",
+    "NAZIV_KRATKO": "Ulica Hermana Potočnika",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110794
+  },
+  "bbox": [14.5382292, 46.0713237, 14.5427069, 46.0731498],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5382292, 46.0731498],
+      [14.5398041, 46.0725141],
+      [14.540512, 46.0722051],
+      [14.5412685, 46.0718944],
+      [14.5421051, 46.0715549],
+      [14.5427069, 46.0713237]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162095114",
+    "SIFRA": 1496,
+    "NAZIV": "Živaličeva ulica",
+    "NAZIV_KRATKO": "Živaličeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111496
+  },
+  "bbox": [14.4546237, 46.1005928, 14.4553754, 46.1017981],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4553754, 46.1017981],
+      [14.4552641, 46.1015504],
+      [14.4550955, 46.1012712],
+      [14.454934, 46.100987],
+      [14.4546237, 46.1005928]
+    ]
+  }
+}

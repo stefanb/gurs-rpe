@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178496629",
+    "SIFRA": 15,
+    "NAZIV": "Roje",
+    "NAZIV_KRATKO": "Roje",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100913817",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230260015
+  },
+  "bbox": [14.5992778, 46.1653898, 14.6032133, 46.1662586],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5992778, 46.1653898],
+      [14.6017016, 46.1654029],
+      [14.6020559, 46.1655733],
+      [14.6032133, 46.1662586]
+    ]
+  }
+}

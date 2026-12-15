@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194931641",
+    "SIFRA": 29,
+    "NAZIV": "Ulica Vilka Novaka",
+    "NAZIV_KRATKO": "Ulica Vilka Novaka",
+    "EID_OBCINA": "110200000110265241",
+    "EID_NASELJE": "110300000101155319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 20010029
+  },
+  "bbox": [16.2408756, 46.6066758, 16.2436877, 46.6087286],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2436877, 46.6066758],
+      [16.2408756, 46.6081758],
+      [16.2414287, 46.6087286]
+    ]
+  }
+}

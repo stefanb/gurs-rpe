@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162551579",
+    "SIFRA": 85,
+    "NAZIV": "Endlicherjeva ulica",
+    "NAZIV_KRATKO": "Endlicherjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200085
+  },
+  "bbox": [15.637259, 46.5423527, 15.6380613, 46.5437549],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6380613, 46.5437549],
+      [15.637259, 46.5423527]
+    ]
+  }
+}

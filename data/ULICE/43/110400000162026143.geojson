@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162026143",
+    "SIFRA": 1212,
+    "NAZIV": "Trg republike",
+    "NAZIV_KRATKO": "Trg republike",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111212
+  },
+  "bbox": [14.4999184, 46.0503155, 14.5011781, 46.0513836],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5011781, 46.051171],
+      [14.5008591, 46.0503155],
+      [14.4999184, 46.0504765],
+      [14.5003023, 46.0513836]
+    ]
+  }
+}

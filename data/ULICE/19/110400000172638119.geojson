@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000172638119",
+    "SIFRA": 81,
+    "NAZIV": "Ulica Avgusta Černigoja",
+    "NAZIV_KRATKO": "Ulica Avgusta Černigoja",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480081
+  },
+  "bbox": [13.875017, 45.7027361, 13.8764513, 45.7046407],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8764513, 45.7027361],
+      [13.8764489, 45.7027393],
+      [13.875017, 45.7046407]
+    ]
+  }
+}

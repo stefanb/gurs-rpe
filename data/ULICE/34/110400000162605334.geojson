@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162605334",
+    "SIFRA": 568,
+    "NAZIV": "Ulica Janka Mlakarja",
+    "NAZIV_KRATKO": "Ulica Janka Mlakarja",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200568
+  },
+  "bbox": [15.6185049, 46.5551176, 15.6206937, 46.5558442],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6185049, 46.5558442],
+      [15.6193949, 46.5555488],
+      [15.6206937, 46.5551176]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162578341",
+    "SIFRA": 326,
+    "NAZIV": "Novakova ulica",
+    "NAZIV_KRATKO": "Novakova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200326
+  },
+  "bbox": [15.6673113, 46.5600171, 15.667477, 46.5609564],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6673113, 46.5600171],
+      [15.667477, 46.5609564]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162210663",
+    "SIFRA": 74,
+    "NAZIV": "Ulica Otona Župančiča",
+    "NAZIV_KRATKO": "Ulica Otona Župančiča",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060074
+  },
+  "bbox": [16.1616584, 46.6535125, 16.1627622, 46.6552056],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1627622, 46.6552056],
+      [16.1616584, 46.6535125]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161898047",
+    "SIFRA": 79,
+    "NAZIV": "Ulica Giordano Bruno",
+    "NAZIV_KRATKO": "Ulica Giordano Bruno",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Giordano Bruno",
+    "SESTAVLJENA_SIFRA": 400040079
+  },
+  "bbox": [13.6584036, 45.5393776, 13.6588215, 45.5398363],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6584036, 45.5393776],
+      [13.6584048, 45.5393789],
+      [13.6586622, 45.5396431],
+      [13.6587276, 45.5397555],
+      [13.6587691, 45.5398163],
+      [13.6588215, 45.5398363]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161955029",
+    "SIFRA": 72,
+    "NAZIV": "Levja ulica",
+    "NAZIV_KRATKO": "Levja ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle del Leone",
+    "SESTAVLJENA_SIFRA": 500410072
+  },
+  "bbox": [13.7353281, 45.5474522, 13.7355094, 45.5482465],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7355094, 45.5482465],
+      [13.7354947, 45.5481305],
+      [13.7354483, 45.5478862],
+      [13.7354118, 45.5477731],
+      [13.7353798, 45.547657],
+      [13.7353281, 45.5474522]
+    ]
+  }
+}

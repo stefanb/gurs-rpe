@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175065369",
+    "SIFRA": 24,
+    "NAZIV": "Poslovna cona C",
+    "NAZIV_KRATKO": "Poslovna cona C",
+    "EID_OBCINA": "110200000110274318",
+    "EID_NASELJE": "110300000101033714",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1170080024
+  },
+  "bbox": [14.410134, 46.2353092, 14.4128704, 46.2356857],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.410134, 46.2356857],
+      [14.4109846, 46.2356228],
+      [14.4116228, 46.2355486],
+      [14.4122653, 46.2354354],
+      [14.4128704, 46.2353092]
+    ]
+  }
+}

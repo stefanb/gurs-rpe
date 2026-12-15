@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162020021",
+    "SIFRA": 828,
+    "NAZIV": "Pod Trančo",
+    "NAZIV_KRATKO": "Pod Trančo",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110828
+  },
+  "bbox": [14.505423, 46.0484154, 14.5061877, 46.0484759],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5061877, 46.0484759],
+      [14.5058071, 46.048458],
+      [14.505423, 46.0484154]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162634789",
+    "SIFRA": 8,
+    "NAZIV": "Na stope",
+    "NAZIV_KRATKO": "Na stope",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101479305",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700320008
+  },
+  "bbox": [15.6278489, 46.5131045, 15.6279336, 46.5137499],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6278489, 46.5137499],
+      [15.6279336, 46.5131045]
+    ]
+  }
+}

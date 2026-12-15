@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161894053",
+    "SIFRA": 33,
+    "NAZIV": "Kumarjeva ulica",
+    "NAZIV_KRATKO": "Kumarjeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Srečko Kumar",
+    "SESTAVLJENA_SIFRA": 400040033
+  },
+  "bbox": [13.6571634, 45.5391653, 13.6575673, 45.5395026],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6575673, 45.5391653],
+      [13.6573927, 45.5392537],
+      [13.6572653, 45.5393196],
+      [13.6571634, 45.5393925],
+      [13.657241, 45.5394625],
+      [13.6572913, 45.5395026]
+    ]
+  }
+}

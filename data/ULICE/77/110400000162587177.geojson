@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162587177",
+    "SIFRA": 403,
+    "NAZIV": "Pri vzpenjači",
+    "NAZIV_KRATKO": "Pri vzpenjači",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200403
+  },
+  "bbox": [15.5989212, 46.5353017, 15.5989617, 46.5360022],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5989212, 46.5360022],
+      [15.5989617, 46.5353017]
+    ]
+  }
+}

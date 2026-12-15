@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161861714",
+    "SIFRA": 66,
+    "NAZIV": "Veselova cesta II",
+    "NAZIV_KRATKO": "Veselova cesta II",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170066
+  },
+  "bbox": [14.6563529, 45.9546139, 14.656785, 45.9553711],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6563529, 45.9553711],
+      [14.656785, 45.9546139]
+    ]
+  }
+}

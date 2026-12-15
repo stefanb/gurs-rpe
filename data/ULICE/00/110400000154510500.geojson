@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154510500",
+    "SIFRA": 9,
+    "NAZIV": "Kornerjeva ulica",
+    "NAZIV_KRATKO": "Kornerjeva ulica",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101038275",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540090009
+  },
+  "bbox": [15.4779555, 46.0002782, 15.4782085, 46.0017653],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4779556, 46.0017653],
+      [15.4779555, 46.0017647],
+      [15.4782085, 46.0002782]
+    ]
+  }
+}

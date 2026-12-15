@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161987147",
+    "SIFRA": 684,
+    "NAZIV": "Nade Ovčakove ulica",
+    "NAZIV_KRATKO": "Nade Ovčakove ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110684
+  },
+  "bbox": [14.5089707, 46.0828545, 14.5128894, 46.0830406],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5128894, 46.0828545],
+      [14.510816, 46.0829366],
+      [14.5107208, 46.0829555],
+      [14.5091102, 46.0830324],
+      [14.5089707, 46.0830406]
+    ]
+  }
+}

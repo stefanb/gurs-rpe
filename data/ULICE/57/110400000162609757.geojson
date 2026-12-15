@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162609757",
+    "SIFRA": 608,
+    "NAZIV": "Ulica Vita Kraigherja",
+    "NAZIV_KRATKO": "Ulica Vita Kraigherja",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200608
+  },
+  "bbox": [15.6499331, 46.5573678, 15.6502621, 46.5596024],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.6501939, 46.5590367],
+        [15.6500498, 46.5581146],
+        [15.6499331, 46.5573678]
+      ],
+      [
+        [15.6502621, 46.5596024],
+        [15.6501939, 46.5590367]
+      ]
+    ]
+  }
+}

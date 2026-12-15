@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162613601",
+    "SIFRA": 644,
+    "NAZIV": "Vošnjakova ulica",
+    "NAZIV_KRATKO": "Vošnjakova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200644
+  },
+  "bbox": [15.6526113, 46.5572135, 15.6529371, 46.5599999],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6529371, 46.5599999],
+      [15.6528332, 46.5590165],
+      [15.6526966, 46.5579244],
+      [15.6526113, 46.5572135]
+    ]
+  }
+}

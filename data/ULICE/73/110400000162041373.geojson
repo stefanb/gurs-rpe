@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162041373",
+    "SIFRA": 16,
+    "NAZIV": "Archinetova ulica",
+    "NAZIV_KRATKO": "Archinetova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110016
+  },
+  "bbox": [14.5560624, 46.0544443, 14.5560788, 46.0561237],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5560788, 46.0561237],
+      [14.5560624, 46.0544443]
+    ]
+  }
+}

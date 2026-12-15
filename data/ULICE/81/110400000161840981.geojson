@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161840981",
+    "SIFRA": 25,
+    "NAZIV": "Planjava",
+    "NAZIV_KRATKO": "Planjava",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010025
+  },
+  "bbox": [14.5469104, 46.1190917, 14.5479787, 46.1205256],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5479787, 46.1205256],
+      [14.5469104, 46.1190917]
+    ]
+  }
+}

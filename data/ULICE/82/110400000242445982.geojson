@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242445982",
+    "SIFRA": 19,
+    "NAZIV": "Pirkmajerjeva ulica",
+    "NAZIV_KRATKO": "Pirkmajerjeva ulica",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101474843",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980020019
+  },
+  "bbox": [15.6361758, 46.4527669, 15.6370042, 46.4537424],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6370042, 46.4537424],
+      [15.6369233, 46.4536295],
+      [15.6361758, 46.4527669]
+    ]
+  }
+}

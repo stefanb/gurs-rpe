@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162558822",
+    "SIFRA": 153,
+    "NAZIV": "Jakopičeva ulica",
+    "NAZIV_KRATKO": "Jakopičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200153
+  },
+  "bbox": [15.6292375, 46.5383508, 15.6308275, 46.5399221],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6308275, 46.5399221],
+      [15.630109, 46.539212],
+      [15.6292375, 46.5383508]
+    ]
+  }
+}

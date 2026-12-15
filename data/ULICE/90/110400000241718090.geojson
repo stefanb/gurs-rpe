@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241718090",
+    "SIFRA": 1542,
+    "NAZIV": "Šivičeva ulica",
+    "NAZIV_KRATKO": "Šivičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111542
+  },
+  "bbox": [14.5112979, 46.0374242, 14.5133957, 46.0383036],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5133957, 46.0383036],
+      [14.5112979, 46.0374242]
+    ]
+  }
+}

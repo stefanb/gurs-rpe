@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162583184",
+    "SIFRA": 367,
+    "NAZIV": "Pliberškova ulica",
+    "NAZIV_KRATKO": "Pliberškova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200367
+  },
+  "bbox": [15.5942557, 46.5376729, 15.5971569, 46.5386224],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5971569, 46.5376729],
+      [15.5942557, 46.5386224]
+    ]
+  }
+}

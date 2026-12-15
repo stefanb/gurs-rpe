@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162129970",
+    "SIFRA": 541,
+    "NAZIV": "Layerjeva ulica",
+    "NAZIV_KRATKO": "Layerjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110541
+  },
+  "bbox": [14.5048937, 46.0390547, 14.5051944, 46.039988],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5051944, 46.0390547],
+      [14.5051136, 46.0393079],
+      [14.5050184, 46.0396008],
+      [14.5050388, 46.0397153],
+      [14.5050021, 46.0398343],
+      [14.5048937, 46.039988]
+    ]
+  }
+}

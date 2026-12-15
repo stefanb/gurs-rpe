@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178460781",
+    "SIFRA": 25,
+    "NAZIV": "Virska cesta",
+    "NAZIV_KRATKO": "Virska cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906365",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230070025
+  },
+  "bbox": [14.6159685, 46.1436757, 14.6173971, 46.1465828],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6173971, 46.1465828],
+      [14.6171944, 46.1460919],
+      [14.6168234, 46.1453232],
+      [14.6162016, 46.1441211],
+      [14.6159685, 46.1436757]
+    ]
+  }
+}

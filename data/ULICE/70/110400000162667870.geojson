@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162667870",
+    "SIFRA": 16,
+    "NAZIV": "Obrtniška ulica",
+    "NAZIV_KRATKO": "Obrtniška ulica",
+    "EID_OBCINA": "110200000214279007",
+    "EID_NASELJE": "110300000101492159",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1780050016
+  },
+  "bbox": [15.4944749, 46.5514186, 15.4952666, 46.552352],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.4952666, 46.5514186],
+        [15.49506, 46.5518616],
+        [15.4948336, 46.552352]
+      ],
+      [
+        [15.49506, 46.5518616],
+        [15.4944749, 46.5517344]
+      ]
+    ]
+  }
+}

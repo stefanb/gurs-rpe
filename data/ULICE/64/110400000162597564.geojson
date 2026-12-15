@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162597564",
+    "SIFRA": 496,
+    "NAZIV": "Šlajmerjeva ulica",
+    "NAZIV_KRATKO": "Šlajmerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200496
+  },
+  "bbox": [15.5925413, 46.5375123, 15.5932585, 46.5380283],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5932585, 46.5380283],
+      [15.5925413, 46.5377125],
+      [15.5926948, 46.5375665],
+      [15.5927704, 46.5375123]
+    ]
+  }
+}

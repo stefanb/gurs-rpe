@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161899284",
+    "SIFRA": 103,
+    "NAZIV": "Zustovičeva ulica",
+    "NAZIV_KRATKO": "Zustovičeva ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Ivan Zustovič",
+    "SESTAVLJENA_SIFRA": 400040103
+  },
+  "bbox": [13.661792, 45.5384855, 13.6625831, 45.539538],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.661792, 45.5384855],
+      [13.6622997, 45.538903],
+      [13.6623551, 45.5389567],
+      [13.6623992, 45.5390103],
+      [13.6624282, 45.539061],
+      [13.6624787, 45.5391625],
+      [13.6625831, 45.539538]
+    ]
+  }
+}

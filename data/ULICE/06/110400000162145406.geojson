@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162145406",
+    "SIFRA": 1415,
+    "NAZIV": "Vrhovci, cesta XV",
+    "NAZIV_KRATKO": "Vrhovci, cesta XV",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111415
+  },
+  "bbox": [14.4549857, 46.0426714, 14.4557156, 46.04358],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4557156, 46.04358],
+      [14.4554368, 46.0432199],
+      [14.455169, 46.0428958],
+      [14.4549857, 46.0426714]
+    ]
+  }
+}

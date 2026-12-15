@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162087103",
+    "SIFRA": 750,
+    "NAZIV": "Omejčeva ulica",
+    "NAZIV_KRATKO": "Omejčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110750
+  },
+  "bbox": [14.4702859, 46.090707, 14.4705745, 46.0913006],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4705745, 46.090707],
+      [14.4702859, 46.0913006]
+    ]
+  }
+}

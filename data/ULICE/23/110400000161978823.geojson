@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161978823",
+    "SIFRA": 73,
+    "NAZIV": "Brankova ulica",
+    "NAZIV_KRATKO": "Brankova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110073
+  },
+  "bbox": [14.5164275, 46.0647494, 14.5169782, 46.0652861],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5164275, 46.0652861],
+      [14.5166676, 46.0650798],
+      [14.5169177, 46.0648597],
+      [14.5169579, 46.0647908],
+      [14.5169782, 46.0647494]
+    ]
+  }
+}

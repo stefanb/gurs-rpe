@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162367646",
+    "SIFRA": 17,
+    "NAZIV": "Majnikova ulica",
+    "NAZIV_KRATKO": "Majnikova ulica",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640017
+  },
+  "bbox": [14.7258816, 45.7416551, 14.7285011, 45.7440709],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.7258816, 45.7416551],
+        [14.727446, 45.7430619]
+      ],
+      [
+        [14.727446, 45.7430618],
+        [14.7285011, 45.7440709]
+      ]
+    ]
+  }
+}

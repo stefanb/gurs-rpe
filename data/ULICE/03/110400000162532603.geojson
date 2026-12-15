@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162532603",
+    "SIFRA": 10,
+    "NAZIV": "Račka cesta",
+    "NAZIV_KRATKO": "Račka cesta",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101477861",
+    "DATUM_SYS": "2024-09-12",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600050010
+  },
+  "bbox": [15.6548117, 46.4638496, 15.6558673, 46.4639848],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6548117, 46.4639848],
+      [15.6558673, 46.4638496]
+    ]
+  }
+}

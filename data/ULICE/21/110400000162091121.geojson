@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162091121",
+    "SIFRA": 1165,
+    "NAZIV": "Štularjeva ulica",
+    "NAZIV_KRATKO": "Štularjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111165
+  },
+  "bbox": [14.4686013, 46.0951057, 14.4699271, 46.0960893],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4686013, 46.0951057],
+      [14.4690787, 46.0953742],
+      [14.4694085, 46.0956185],
+      [14.4697054, 46.0958223],
+      [14.469903, 46.0959966],
+      [14.4699271, 46.0960893]
+    ]
+  }
+}

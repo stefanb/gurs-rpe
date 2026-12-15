@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162457553",
+    "SIFRA": 33,
+    "NAZIV": "Ulica Petra Skalarja",
+    "NAZIV_KRATKO": "Ulica Petra Skalarja",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600033
+  },
+  "bbox": [13.7333149, 46.1819346, 13.7341012, 46.1822763],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7333149, 46.1822763],
+      [13.733533, 46.1820699],
+      [13.7337416, 46.1819559],
+      [13.7339713, 46.1819346],
+      [13.7341012, 46.1819897]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162377876",
+    "SIFRA": 21,
+    "NAZIV": "Ulica Stanka Volka",
+    "NAZIV_KRATKO": "Ulica Stanka Volka",
+    "EID_OBCINA": "110200000110267296",
+    "EID_NASELJE": "110300000101306201",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 190050021
+  },
+  "bbox": [13.969942, 45.6820248, 13.9704984, 45.682517],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9704984, 45.682517],
+      [13.969942, 45.6820248]
+    ]
+  }
+}

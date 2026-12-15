@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162128733",
+    "SIFRA": 200,
+    "NAZIV": "Divjakova ulica",
+    "NAZIV_KRATKO": "Divjakova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110200
+  },
+  "bbox": [14.4534056, 46.0340996, 14.4538258, 46.0347781],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4538258, 46.0340996],
+      [14.4538251, 46.0341009],
+      [14.4536157, 46.0344463],
+      [14.4534056, 46.0347781]
+    ]
+  }
+}

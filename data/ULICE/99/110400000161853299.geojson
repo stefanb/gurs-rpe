@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161853299",
+    "SIFRA": 53,
+    "NAZIV": "Vrazova ulica",
+    "NAZIV_KRATKO": "Vrazova ulica",
+    "EID_OBCINA": "110200000110268260",
+    "EID_NASELJE": "110300000100927528",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 290060053
+  },
+  "bbox": [15.9909954, 46.6690353, 15.9929551, 46.6691191],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.9929551, 46.6690353],
+      [15.9926141, 46.6690403],
+      [15.9919674, 46.669052],
+      [15.9909954, 46.6691191]
+    ]
+  }
+}

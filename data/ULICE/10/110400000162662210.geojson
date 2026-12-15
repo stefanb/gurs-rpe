@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162662210",
+    "SIFRA": 45,
+    "NAZIV": "Pri kolodvoru",
+    "NAZIV_KRATKO": "Pri kolodvoru",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160045
+  },
+  "bbox": [15.5040559, 46.5405526, 15.5059435, 46.5413301],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5041547, 46.5405526],
+      [15.5040559, 46.5406809],
+      [15.5059435, 46.5413301]
+    ]
+  }
+}

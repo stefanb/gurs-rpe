@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161852648",
+    "SIFRA": 47,
+    "NAZIV": "Ulica Marije Rožman",
+    "NAZIV_KRATKO": "Ulica Marije Rožman",
+    "EID_OBCINA": "110200000110268260",
+    "EID_NASELJE": "110300000100927528",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 290060047
+  },
+  "bbox": [15.9909309, 46.6665284, 15.9930621, 46.6666913],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.9930621, 46.6666913],
+      [15.9918338, 46.6665992],
+      [15.9909309, 46.6665284]
+    ]
+  }
+}

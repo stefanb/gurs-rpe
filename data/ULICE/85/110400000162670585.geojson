@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162670585",
+    "SIFRA": 9,
+    "NAZIV": "Ob gozdu",
+    "NAZIV_KRATKO": "Ob gozdu",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101493397",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080020009
+  },
+  "bbox": [15.5419405, 46.5515306, 15.5422696, 46.552785],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5419405, 46.552785],
+      [15.5420642, 46.5520993],
+      [15.5421009, 46.5519403],
+      [15.5422696, 46.5515306]
+    ]
+  }
+}

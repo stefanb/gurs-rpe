@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000172637731",
+    "SIFRA": 79,
+    "NAZIV": "Kamnarska ulica",
+    "NAZIV_KRATKO": "Kamnarska ulica",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480079
+  },
+  "bbox": [13.8750296, 45.7006637, 13.8763375, 45.7008226],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8750296, 45.7008226],
+      [13.875033, 45.7008222],
+      [13.8763375, 45.7006637]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162082138",
+    "SIFRA": 271,
+    "NAZIV": "Gola Loka",
+    "NAZIV_KRATKO": "Gola Loka",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110271
+  },
+  "bbox": [14.4587121, 46.1115306, 14.4604529, 46.1117389],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4587121, 46.1115306],
+      [14.458995, 46.1117389],
+      [14.4595742, 46.1117284],
+      [14.4597813, 46.1117231],
+      [14.4604529, 46.111706]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162630100",
+    "SIFRA": 27,
+    "NAZIV": "Pri kozolcih",
+    "NAZIV_KRATKO": "Pri kozolcih",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101479057",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980100027
+  },
+  "bbox": [15.6849056, 46.4526055, 15.6869277, 46.4527497],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6849056, 46.4526055],
+      [15.6861412, 46.4527037],
+      [15.6869277, 46.4527497]
+    ]
+  }
+}

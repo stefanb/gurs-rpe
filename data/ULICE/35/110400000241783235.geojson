@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241783235",
+    "SIFRA": 66,
+    "NAZIV": "Zelena ulica",
+    "NAZIV_KRATKO": "Zelena ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2024-05-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030066
+  },
+  "bbox": [15.6989352, 46.5097159, 15.7014564, 46.5101405],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7014564, 46.5101405],
+      [15.6989352, 46.5097159]
+    ]
+  }
+}

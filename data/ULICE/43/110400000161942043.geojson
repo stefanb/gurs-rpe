@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161942043",
+    "SIFRA": 51,
+    "NAZIV": "Trata IV",
+    "NAZIV_KRATKO": "Trata IV",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470051
+  },
+  "bbox": [14.8618643, 45.6467843, 14.8634663, 45.6469894],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8618643, 45.6467843],
+      [14.8634663, 45.6469894]
+    ]
+  }
+}

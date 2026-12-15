@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162025418",
+    "SIFRA": 1187,
+    "NAZIV": "Tobačna ulica",
+    "NAZIV_KRATKO": "Tobačna ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111187
+  },
+  "bbox": [14.4927369, 46.047121, 14.4943309, 46.0495177],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4943309, 46.047121],
+      [14.4943208, 46.0471365],
+      [14.4932189, 46.0488114],
+      [14.4927369, 46.0495177]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162025681",
+    "SIFRA": 1203,
+    "NAZIV": "Trdinova ulica",
+    "NAZIV_KRATKO": "Trdinova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111203
+  },
+  "bbox": [14.5052301, 46.0554066, 14.5076326, 46.0559121],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5052301, 46.0559121],
+      [14.5064143, 46.0556682],
+      [14.506493, 46.0556381],
+      [14.5065678, 46.0556095],
+      [14.5076326, 46.0554066]
+    ]
+  }
+}

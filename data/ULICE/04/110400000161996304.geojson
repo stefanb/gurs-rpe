@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161996304",
+    "SIFRA": 1204,
+    "NAZIV": "Trebinjska ulica",
+    "NAZIV_KRATKO": "Trebinjska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111204
+  },
+  "bbox": [14.5166036, 46.0787024, 14.5197533, 46.0788144],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5197533, 46.0787024],
+      [14.5188259, 46.0787335],
+      [14.5180155, 46.0787679],
+      [14.5177023, 46.0787782],
+      [14.5171091, 46.0787962],
+      [14.5166036, 46.0788144]
+    ]
+  }
+}

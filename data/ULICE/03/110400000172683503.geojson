@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000172683503",
+    "SIFRA": 17,
+    "NAZIV": "Gozdna pot",
+    "NAZIV_KRATKO": "Gozdna pot",
+    "EID_OBCINA": "110200000110277097",
+    "EID_NASELJE": "110300000101309569",
+    "DATUM_SYS": "2023-08-08",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 350100017
+  },
+  "bbox": [13.9421848, 45.6025597, 13.9436367, 45.6028315],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9436367, 45.6028315],
+      [13.943634, 45.6028309],
+      [13.9421851, 45.6025597],
+      [13.9421848, 45.6025597]
+    ]
+  }
+}

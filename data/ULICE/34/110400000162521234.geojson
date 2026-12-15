@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162521234",
+    "SIFRA": 18,
+    "NAZIV": "Hausenbichlerjeva ulica",
+    "NAZIV_KRATKO": "Hausenbichlerjeva ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380018
+  },
+  "bbox": [15.1676308, 46.2525472, 15.1692298, 46.2526898],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1676308, 46.2526898],
+      [15.1678503, 46.2526661],
+      [15.168405, 46.2525931],
+      [15.1690292, 46.2525784],
+      [15.1692298, 46.2525472]
+    ]
+  }
+}

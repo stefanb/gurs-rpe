@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162289824",
+    "SIFRA": 41,
+    "NAZIV": "Prečna ulica",
+    "NAZIV_KRATKO": "Prečna ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Traversale",
+    "SESTAVLJENA_SIFRA": 900060041
+  },
+  "bbox": [13.5638064, 45.5300828, 13.5638341, 45.5302727],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5638307, 45.5300828],
+      [13.5638341, 45.5301567],
+      [13.563823, 45.5301824],
+      [13.5638064, 45.5302154],
+      [13.5638294, 45.530236],
+      [13.5638075, 45.5302727]
+    ]
+  }
+}

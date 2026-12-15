@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162066362",
+    "SIFRA": 456,
+    "NAZIV": "Kolmanova ulica",
+    "NAZIV_KRATKO": "Kolmanova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-08-22",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110456
+  },
+  "bbox": [14.4792443, 46.068973, 14.4793787, 46.0694072],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4792443, 46.068973],
+      [14.4793787, 46.0694072]
+    ]
+  }
+}

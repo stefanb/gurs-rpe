@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162586369",
+    "SIFRA": 396,
+    "NAZIV": "Prelogova ulica",
+    "NAZIV_KRATKO": "Prelogova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200396
+  },
+  "bbox": [15.6670481, 46.5460573, 15.6679126, 46.5479186],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6670481, 46.5460573],
+      [15.6679126, 46.5479186]
+    ]
+  }
+}

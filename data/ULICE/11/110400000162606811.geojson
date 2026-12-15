@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162606811",
+    "SIFRA": 582,
+    "NAZIV": "Ulica Milana Skrbinška",
+    "NAZIV_KRATKO": "Ulica Milana Skrbinška",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200582
+  },
+  "bbox": [15.6787539, 46.5297405, 15.6799895, 46.530176],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6799895, 46.5297405],
+      [15.6787539, 46.530176]
+    ]
+  }
+}

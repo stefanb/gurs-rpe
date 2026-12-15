@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162553864",
+    "SIFRA": 106,
+    "NAZIV": "Glinškova ulica",
+    "NAZIV_KRATKO": "Glinškova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200106
+  },
+  "bbox": [15.6777853, 46.5263479, 15.6785033, 46.5285532],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6785033, 46.5285532],
+      [15.6777853, 46.5263479]
+    ]
+  }
+}

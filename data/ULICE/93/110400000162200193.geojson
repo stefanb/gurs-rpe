@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162200193",
+    "SIFRA": 8,
+    "NAZIV": "Kranjčeva ulica",
+    "NAZIV_KRATKO": "Kranjčeva ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101156986",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800020008
+  },
+  "bbox": [16.1410896, 46.6547896, 16.1440673, 46.6575472],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1440673, 46.6573988],
+      [16.1414638, 46.6575472],
+      [16.1410896, 46.6547896]
+    ]
+  }
+}

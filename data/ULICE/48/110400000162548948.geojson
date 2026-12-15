@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162548948",
+    "SIFRA": 64,
+    "NAZIV": "Dajnkova ulica",
+    "NAZIV_KRATKO": "Dajnkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200064
+  },
+  "bbox": [15.6527503, 46.5415957, 15.6544987, 46.5425738],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6544987, 46.5425738],
+      [15.6536512, 46.5421065],
+      [15.6527503, 46.5415957]
+    ]
+  }
+}

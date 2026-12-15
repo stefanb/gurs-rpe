@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162640323",
+    "SIFRA": 9,
+    "NAZIV": "Peršikova ulica",
+    "NAZIV_KRATKO": "Peršikova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101480063",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690040009
+  },
+  "bbox": [15.6956234, 46.4833436, 15.6974437, 46.4844431],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6974437, 46.4833436],
+      [15.6966895, 46.4837809],
+      [15.6964976, 46.4838977],
+      [15.6960525, 46.484166],
+      [15.6956234, 46.4844431]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000198321807",
+    "SIFRA": 56,
+    "NAZIV": "Ploščad Silvana Furlana",
+    "NAZIV_KRATKO": "Ploščad Silvana Furlana",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260056
+  },
+  "bbox": [13.6496167, 45.9571774, 13.6499758, 45.9574314],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6497151, 45.9574314],
+      [13.6499758, 45.9573879],
+      [13.6499043, 45.9571774],
+      [13.6496167, 45.9572346],
+      [13.6497151, 45.9574314]
+    ]
+  }
+}

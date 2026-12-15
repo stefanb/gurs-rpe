@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241879264",
+    "SIFRA": 18,
+    "NAZIV": "Prisojna ulica",
+    "NAZIV_KRATKO": "Prisojna ulica",
+    "EID_OBCINA": "110200000214336674",
+    "EID_NASELJE": "110300000101071052",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2040050018
+  },
+  "bbox": [15.8769864, 46.5728194, 15.8774088, 46.5735829],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8774088, 46.5735829],
+      [15.8773945, 46.5734745],
+      [15.8769864, 46.5728194]
+    ]
+  }
+}

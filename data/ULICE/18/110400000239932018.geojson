@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239932018",
+    "SIFRA": 33,
+    "NAZIV": "Kotnikova ulica",
+    "NAZIV_KRATKO": "Kotnikova ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480659",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600120033
+  },
+  "bbox": [15.6413514, 46.4956101, 15.6425017, 46.4971085],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6413514, 46.4971085],
+      [15.641627, 46.4967805],
+      [15.6416596, 46.4967369],
+      [15.6425017, 46.4956101]
+    ]
+  }
+}

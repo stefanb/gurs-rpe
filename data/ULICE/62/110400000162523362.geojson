@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162523362",
+    "SIFRA": 49,
+    "NAZIV": "Ulica Janka Kača",
+    "NAZIV_KRATKO": "Ulica Janka Kača",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380049
+  },
+  "bbox": [15.1544088, 46.255096, 15.1560854, 46.255278],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1544088, 46.255278],
+      [15.1548154, 46.2552297],
+      [15.1554122, 46.2551643],
+      [15.1557803, 46.2551259],
+      [15.1560854, 46.255096]
+    ]
+  }
+}

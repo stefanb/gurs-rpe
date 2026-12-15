@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162417250",
+    "SIFRA": 11,
+    "NAZIV": "Kanclerjeva ulica",
+    "NAZIV_KRATKO": "Kanclerjeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101340135",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1131230011
+  },
+  "bbox": [15.6259556, 46.4246044, 15.6262867, 46.4253416],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6262867, 46.4253416],
+      [15.6262855, 46.4253388],
+      [15.6259556, 46.4246044]
+    ]
+  }
+}

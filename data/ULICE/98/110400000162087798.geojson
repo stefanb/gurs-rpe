@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162087798",
+    "SIFRA": 801,
+    "NAZIV": "Planinškova ulica",
+    "NAZIV_KRATKO": "Planinškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110801
+  },
+  "bbox": [14.4591086, 46.1093134, 14.4604463, 46.1102043],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4604463, 46.1102043],
+      [14.4599221, 46.1098537],
+      [14.4591086, 46.1093134]
+    ]
+  }
+}

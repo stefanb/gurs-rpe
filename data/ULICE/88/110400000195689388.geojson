@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000195689388",
+    "SIFRA": 42,
+    "NAZIV": "Pod letališčem",
+    "NAZIV_KRATKO": "Pod letališčem",
+    "EID_OBCINA": "110200000110265167",
+    "EID_NASELJE": "110300000100839319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 10010042
+  },
+  "bbox": [13.8883202, 45.8846592, 13.8886566, 45.8861193],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8886566, 45.8861193],
+      [13.8883202, 45.8846592]
+    ]
+  }
+}

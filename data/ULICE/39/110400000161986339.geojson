@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161986339",
+    "SIFRA": 600,
+    "NAZIV": "Marice Kovačeve ulica",
+    "NAZIV_KRATKO": "Marice Kovačeve ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110600
+  },
+  "bbox": [14.5111113, 46.0856438, 14.5132829, 46.0856767],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5132829, 46.0856438],
+      [14.5122707, 46.0856576],
+      [14.5111113, 46.0856767]
+    ]
+  }
+}

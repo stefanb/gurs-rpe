@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162144771",
+    "SIFRA": 1408,
+    "NAZIV": "Vrhovci, cesta VIII",
+    "NAZIV_KRATKO": "Vrhovci, cesta VIII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111408
+  },
+  "bbox": [14.4561642, 46.0433747, 14.4572201, 46.0444558],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4561642, 46.0433747],
+      [14.4561642, 46.0433748],
+      [14.4564505, 46.0436624],
+      [14.4566903, 46.0439416],
+      [14.4570434, 46.044291],
+      [14.4572201, 46.0444558]
+    ]
+  }
+}

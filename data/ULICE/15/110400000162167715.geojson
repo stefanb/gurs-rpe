@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162167715",
+    "SIFRA": 19,
+    "NAZIV": "Kerenčičeva ulica",
+    "NAZIV_KRATKO": "Kerenčičeva ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340019
+  },
+  "bbox": [16.1950143, 46.5179734, 16.1955051, 46.5183064],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1955051, 46.5183064],
+      [16.1950143, 46.5179734]
+    ]
+  }
+}

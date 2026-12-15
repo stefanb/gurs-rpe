@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161995322",
+    "SIFRA": 79,
+    "NAZIV": "Bratovševa ploščad",
+    "NAZIV_KRATKO": "Bratovševa ploščad",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110079
+  },
+  "bbox": [14.50775, 46.0890396, 14.5128666, 46.0891676],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5128666, 46.0890396],
+      [14.5115986, 46.089065],
+      [14.5107744, 46.0890791],
+      [14.5092591, 46.0891211],
+      [14.50775, 46.0891676]
+    ]
+  }
+}

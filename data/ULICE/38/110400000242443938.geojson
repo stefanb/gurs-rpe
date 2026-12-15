@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242443938",
+    "SIFRA": 10,
+    "NAZIV": "K ribniku",
+    "NAZIV_KRATKO": "K ribniku",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101474843",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980020010
+  },
+  "bbox": [15.6369294, 46.4524311, 15.6378072, 46.4535823],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6378072, 46.4535823],
+      [15.6377102, 46.4534302],
+      [15.6374917, 46.4531466],
+      [15.6369294, 46.4524311]
+    ]
+  }
+}

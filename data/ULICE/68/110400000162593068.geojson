@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162593068",
+    "SIFRA": 456,
+    "NAZIV": "Schreinerjev trg",
+    "NAZIV_KRATKO": "Schreinerjev trg",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200456
+  },
+  "bbox": [15.6370614, 46.5459326, 15.6391876, 46.546258],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6370614, 46.546258],
+      [15.6376896, 46.5461436],
+      [15.638566, 46.5460037],
+      [15.638967, 46.5459528],
+      [15.6391876, 46.5459326]
+    ]
+  }
+}

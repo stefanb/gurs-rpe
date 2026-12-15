@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162402906",
+    "SIFRA": 3,
+    "NAZIV": "Cankarjeva ulica",
+    "NAZIV_KRATKO": "Cankarjeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101334831",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130750003
+  },
+  "bbox": [15.6552069, 46.3977819, 15.6563723, 46.3998089],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6552069, 46.3977819],
+      [15.6556505, 46.3987998],
+      [15.6557066, 46.3989222],
+      [15.6557579, 46.3990196],
+      [15.6558089, 46.3991012],
+      [15.6563723, 46.3998089]
+    ]
+  }
+}

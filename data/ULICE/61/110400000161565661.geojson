@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161565661",
+    "SIFRA": 50,
+    "NAZIV": "Vrvarska ulica",
+    "NAZIV_KRATKO": "Vrvarska ulica",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650050
+  },
+  "bbox": [14.8313015, 46.0566785, 14.8315636, 46.0571182],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8313015, 46.0571182],
+      [14.8315281, 46.05674],
+      [14.8315636, 46.0566785]
+    ]
+  }
+}

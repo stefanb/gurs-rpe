@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088259",
+    "SIFRA": 892,
+    "NAZIV": "Pot k skakalnici",
+    "NAZIV_KRATKO": "Pot k skakalnici",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110892
+  },
+  "bbox": [14.4549939, 46.1003538, 14.4558217, 46.1017124],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4558217, 46.1017124],
+      [14.4555772, 46.101306],
+      [14.4553805, 46.1009771],
+      [14.4549939, 46.1003538]
+    ]
+  }
+}

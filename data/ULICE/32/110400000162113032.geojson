@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162113032",
+    "SIFRA": 9,
+    "NAZIV": "Jevčeva pot",
+    "NAZIV_KRATKO": "Jevčeva pot",
+    "EID_OBCINA": "110200000110265910",
+    "EID_NASELJE": "110300000101112427",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 80010009
+  },
+  "bbox": [14.4179309, 46.0211136, 14.4184973, 46.0219337],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4184973, 46.0211136],
+      [14.4183459, 46.0213193],
+      [14.4181782, 46.021542],
+      [14.4180694, 46.0217108],
+      [14.4179309, 46.0219337]
+    ]
+  }
+}

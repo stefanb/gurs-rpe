@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162402732",
+    "SIFRA": 13,
+    "NAZIV": "Cvetlična ulica",
+    "NAZIV_KRATKO": "Cvetlična ulica",
+    "EID_OBCINA": "110200000214364882",
+    "EID_NASELJE": "110300000101334757",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2000130013
+  },
+  "bbox": [15.577495, 46.3161763, 15.5781207, 46.317226],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5781207, 46.3161763],
+      [15.5781188, 46.3161789],
+      [15.5777823, 46.3166541],
+      [15.577508, 46.3171069],
+      [15.577495, 46.317226]
+    ]
+  }
+}

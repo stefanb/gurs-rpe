@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161765675",
+    "SIFRA": 177,
+    "NAZIV": "Savinjska ulica",
+    "NAZIV_KRATKO": "Savinjska ulica",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030177
+  },
+  "bbox": [15.2648977, 46.2261342, 15.2649418, 46.2265179],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2649382, 46.2265179],
+      [15.2649418, 46.2263624],
+      [15.2649399, 46.2262255],
+      [15.2648977, 46.2261342]
+    ]
+  }
+}

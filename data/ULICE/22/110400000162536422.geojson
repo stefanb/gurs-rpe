@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162536422",
+    "SIFRA": 17,
+    "NAZIV": "Ulica Klinčevih",
+    "NAZIV_KRATKO": "Ulica Klinčevih",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101475907",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700150017
+  },
+  "bbox": [15.6129351, 46.573849, 15.613647, 46.5748346],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.613647, 46.573849],
+      [15.6129351, 46.5748346]
+    ]
+  }
+}

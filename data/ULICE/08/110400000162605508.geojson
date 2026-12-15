@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162605508",
+    "SIFRA": 570,
+    "NAZIV": "Ulica Jožeta Lampreta",
+    "NAZIV_KRATKO": "Ulica Jožeta Lampreta",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200570
+  },
+  "bbox": [15.6769729, 46.5311232, 15.6781602, 46.5317167],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6769729, 46.5314721],
+      [15.6773618, 46.5317167],
+      [15.6781602, 46.5311232]
+    ]
+  }
+}

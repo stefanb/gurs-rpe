@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161843142",
+    "SIFRA": 20,
+    "NAZIV": "Osojna ulica",
+    "NAZIV_KRATKO": "Osojna ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100919939",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230430020
+  },
+  "bbox": [14.6024015, 46.1559268, 14.6052872, 46.1560799],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6052872, 46.1560799],
+      [14.6049748, 46.1560747],
+      [14.6034923, 46.1559819],
+      [14.602627, 46.1559403],
+      [14.6024015, 46.1559268]
+    ]
+  }
+}

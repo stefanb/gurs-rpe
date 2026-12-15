@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162036886",
+    "SIFRA": 972,
+    "NAZIV": "Puterlejeva ulica",
+    "NAZIV_KRATKO": "Puterlejeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110972
+  },
+  "bbox": [14.5365784, 46.050092, 14.5383398, 46.0525902],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5365784, 46.0525902],
+      [14.536633, 46.0524624],
+      [14.5367035, 46.0523245],
+      [14.5370049, 46.0518903],
+      [14.537698, 46.0508911],
+      [14.5383398, 46.050092]
+    ]
+  }
+}

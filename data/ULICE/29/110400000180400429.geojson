@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000180400429",
+    "SIFRA": 8,
+    "NAZIV": "Pod kostanji",
+    "NAZIV_KRATKO": "Pod kostanji",
+    "EID_OBCINA": "110200000214278025",
+    "EID_NASELJE": "110300000180398772",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1640150008
+  },
+  "bbox": [14.5295325, 46.188296, 14.5321015, 46.1897015],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5295325, 46.1897015],
+      [14.5321007, 46.1882963],
+      [14.5321015, 46.188296]
+    ]
+  }
+}

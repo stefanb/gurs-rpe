@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161742112",
+    "SIFRA": 32,
+    "NAZIV": "Kogojeva ulica",
+    "NAZIV_KRATKO": "Kogojeva ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120032
+  },
+  "bbox": [15.5881979, 45.9146129, 15.5896386, 45.9153442],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.5881979, 45.9146129],
+        [15.5885405, 45.9146234],
+        [15.5891178, 45.9146368],
+        [15.5891299, 45.9153442]
+      ],
+      [
+        [15.5891178, 45.9146368],
+        [15.5896386, 45.9146407]
+      ]
+    ]
+  }
+}

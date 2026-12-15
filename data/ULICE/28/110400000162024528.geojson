@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162024528",
+    "SIFRA": 1121,
+    "NAZIV": "Strupijevo nabrežje",
+    "NAZIV_KRATKO": "Strupijevo nabrežje",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111121
+  },
+  "bbox": [14.5198137, 46.0454109, 14.525195, 46.047267],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5198137, 46.0454109],
+      [14.5209417, 46.0458162],
+      [14.5227236, 46.0464181],
+      [14.5237084, 46.0467665],
+      [14.524425, 46.047001],
+      [14.525195, 46.047267]
+    ]
+  }
+}

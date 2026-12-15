@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162598455",
+    "SIFRA": 505,
+    "NAZIV": "Šušmeljeva ulica",
+    "NAZIV_KRATKO": "Šušmeljeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200505
+  },
+  "bbox": [15.6139634, 46.5605513, 15.6141727, 46.561403],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6141727, 46.561403],
+      [15.6140716, 46.5609529],
+      [15.6139634, 46.5605513]
+    ]
+  }
+}

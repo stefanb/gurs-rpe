@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162589462",
+    "SIFRA": 424,
+    "NAZIV": "Ramovševa ulica",
+    "NAZIV_KRATKO": "Ramovševa ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200424
+  },
+  "bbox": [15.6327605, 46.5452683, 15.6336668, 46.5457109],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6336668, 46.5452683],
+      [15.6332213, 46.5454766],
+      [15.6327605, 46.5457109]
+    ]
+  }
+}

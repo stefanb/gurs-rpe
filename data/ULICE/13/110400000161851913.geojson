@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161851913",
+    "SIFRA": 35,
+    "NAZIV": "Prečna ulica",
+    "NAZIV_KRATKO": "Prečna ulica",
+    "EID_OBCINA": "110200000110268260",
+    "EID_NASELJE": "110300000100927528",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 290060035
+  },
+  "bbox": [15.9923688, 46.6681642, 15.9926193, 46.6690402],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.9926193, 46.6690402],
+      [15.9923719, 46.6681747],
+      [15.9923688, 46.6681642]
+    ]
+  }
+}

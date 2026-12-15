@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162410081",
+    "SIFRA": 51,
+    "NAZIV": "Ingoličeva ulica",
+    "NAZIV_KRATKO": "Ingoličeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870051
+  },
+  "bbox": [15.5652475, 46.3864054, 15.5667821, 46.3877278],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5667821, 46.3877278],
+      [15.5661675, 46.3872221],
+      [15.5657806, 46.3869248],
+      [15.5652475, 46.3864054]
+    ]
+  }
+}

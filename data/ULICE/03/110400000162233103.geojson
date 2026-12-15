@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162233103",
+    "SIFRA": 31,
+    "NAZIV": "Sedejeva ulica",
+    "NAZIV_KRATKO": "Sedejeva ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260031
+  },
+  "bbox": [13.6500286, 45.9603003, 13.6524947, 45.9607721],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6500286, 45.9603003],
+      [13.6512313, 45.9605192],
+      [13.6524947, 45.9607721]
+    ]
+  }
+}

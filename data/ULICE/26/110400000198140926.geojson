@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000198140926",
+    "SIFRA": 54,
+    "NAZIV": "Trg Evrope",
+    "NAZIV_KRATKO": "Trg Evrope",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2024-09-13",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260054
+  },
+  "bbox": [13.6347778, 45.9550703, 13.6350357, 45.9554674],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6348959, 45.9554674],
+      [13.6350357, 45.9554341],
+      [13.6349255, 45.9550703],
+      [13.6347778, 45.9550806],
+      [13.6348959, 45.9554674]
+    ]
+  }
+}

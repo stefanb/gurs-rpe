@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162575834",
+    "SIFRA": 304,
+    "NAZIV": "Murkova ulica",
+    "NAZIV_KRATKO": "Murkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200304
+  },
+  "bbox": [15.6324521, 46.5508875, 15.6329689, 46.5519889],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6329689, 46.5519889],
+      [15.6324521, 46.5508875]
+    ]
+  }
+}

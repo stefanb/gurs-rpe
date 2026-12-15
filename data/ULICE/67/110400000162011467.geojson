@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162011467",
+    "SIFRA": 262,
+    "NAZIV": "Gledališka pasaža",
+    "NAZIV_KRATKO": "Gledališka pasaža",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110262
+  },
+  "bbox": [14.5042506, 46.0521041, 14.5045374, 46.0526468],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5042506, 46.0521041],
+      [14.5044147, 46.0523956],
+      [14.5045374, 46.0526468]
+    ]
+  }
+}

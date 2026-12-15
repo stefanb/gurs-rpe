@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000108965339",
+    "SIFRA": 15,
+    "NAZIV": "Poljska ulica",
+    "NAZIV_KRATKO": "Poljska ulica",
+    "EID_OBCINA": "110200000110276016",
+    "EID_NASELJE": "110300000101082174",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1320040015
+  },
+  "bbox": [16.3172293, 46.6195237, 16.3202284, 46.6200254],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3202284, 46.6200254],
+      [16.3198112, 46.6199542],
+      [16.3186438, 46.6197551],
+      [16.3180869, 46.619645],
+      [16.3172293, 46.6195237]
+    ]
+  }
+}

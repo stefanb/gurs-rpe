@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000177996579",
+    "SIFRA": 42,
+    "NAZIV": "Borovec",
+    "NAZIV_KRATKO": "Borovec",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010042
+  },
+  "bbox": [14.5491247, 46.1212646, 14.5506726, 46.122012],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.5506726, 46.1212646],
+        [14.5493305, 46.1217177],
+        [14.5491247, 46.1214906]
+      ],
+      [
+        [14.5493305, 46.1217177],
+        [14.5495219, 46.122012]
+      ]
+    ]
+  }
+}

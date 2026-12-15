@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162229689",
+    "SIFRA": 6,
+    "NAZIV": "Na potoku",
+    "NAZIV_KRATKO": "Na potoku",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101184418",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840390006
+  },
+  "bbox": [13.6419825, 45.9647849, 13.6434194, 45.9653496],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6419825, 45.9653496],
+      [13.6428431, 45.9647849],
+      [13.643145, 45.9650027],
+      [13.6434194, 45.9652442]
+    ]
+  }
+}

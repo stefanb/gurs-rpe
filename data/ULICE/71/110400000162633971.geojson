@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162633971",
+    "SIFRA": 1,
+    "NAZIV": "Ajdova pot",
+    "NAZIV_KRATKO": "Ajdova pot",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101479305",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700320001
+  },
+  "bbox": [15.6341147, 46.5117307, 15.6343928, 46.5125242],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6343928, 46.5117307],
+      [15.6341147, 46.5125242]
+    ]
+  }
+}

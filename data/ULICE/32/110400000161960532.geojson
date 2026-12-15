@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161960532",
+    "SIFRA": 140,
+    "NAZIV": "Tumova ulica",
+    "NAZIV_KRATKO": "Tumova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle Henrik Tuma",
+    "SESTAVLJENA_SIFRA": 500410140
+  },
+  "bbox": [13.7284021, 45.5465134, 13.7289931, 45.5468338],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7289931, 45.5465134],
+      [13.7285756, 45.5467487],
+      [13.7284021, 45.5468338]
+    ]
+  }
+}

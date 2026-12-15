@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161853372",
+    "SIFRA": 1,
+    "NAZIV": "Boračevska cesta",
+    "NAZIV_KRATKO": "Boračevska cesta",
+    "EID_OBCINA": "110200000110272536",
+    "EID_NASELJE": "110300000100933179",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1000140001
+  },
+  "bbox": [16.0339164, 46.6432781, 16.0343356, 46.6436627],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.0343356, 46.6436627],
+      [16.0341974, 46.6435394],
+      [16.0341192, 46.6434625],
+      [16.0340442, 46.6433978],
+      [16.0339571, 46.643323],
+      [16.0339164, 46.6432781]
+    ]
+  }
+}

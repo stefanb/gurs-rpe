@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000184371634",
+    "SIFRA": 1512,
+    "NAZIV": "Lovrenčičeva ulica",
+    "NAZIV_KRATKO": "Lovrenčičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111512
+  },
+  "bbox": [14.5365292, 46.1035081, 14.5368609, 46.1044748],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5365292, 46.1044748],
+      [14.5366357, 46.1042019],
+      [14.5367135, 46.1039338],
+      [14.5367836, 46.103716],
+      [14.5368609, 46.1035081]
+    ]
+  }
+}

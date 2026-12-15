@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162001583",
+    "SIFRA": 365,
+    "NAZIV": "Janova ulica",
+    "NAZIV_KRATKO": "Janova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110365
+  },
+  "bbox": [14.5561621, 46.0993476, 14.5564752, 46.0999431],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5564752, 46.0999431],
+      [14.5563579, 46.0997077],
+      [14.5561621, 46.0993476]
+    ]
+  }
+}

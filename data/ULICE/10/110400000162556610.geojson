@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162556610",
+    "SIFRA": 131,
+    "NAZIV": "Gvajčeva ulica",
+    "NAZIV_KRATKO": "Gvajčeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2024-08-26",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200131
+  },
+  "bbox": [15.6704843, 46.5435168, 15.6737639, 46.5439539],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6704843, 46.5439539],
+      [15.6721706, 46.5437203],
+      [15.6737639, 46.5435168]
+    ]
+  }
+}

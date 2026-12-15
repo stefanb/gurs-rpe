@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162410677",
+    "SIFRA": 69,
+    "NAZIV": "Ulica dr. Jagodiča",
+    "NAZIV_KRATKO": "Ulica dr. Jagodiča",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870069
+  },
+  "bbox": [15.5726026, 46.3879587, 15.5733602, 46.3887348],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5733602, 46.3887348],
+      [15.5731712, 46.3885397],
+      [15.5730238, 46.3883939],
+      [15.5728493, 46.3882071],
+      [15.5726026, 46.3879587]
+    ]
+  }
+}

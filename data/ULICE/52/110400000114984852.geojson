@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000114984852",
+    "SIFRA": 11,
+    "NAZIV": "Prade - cesta IX",
+    "NAZIV_KRATKO": "Prade - cesta IX",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101024051",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Prade - Strada IX",
+    "SESTAVLJENA_SIFRA": 500700011
+  },
+  "bbox": [13.7740441, 45.5388199, 13.7742806, 45.5401564],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7740441, 45.5388199],
+      [13.7742804, 45.5401548],
+      [13.7742806, 45.5401564]
+    ]
+  }
+}

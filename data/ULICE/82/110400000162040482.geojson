@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162040482",
+    "SIFRA": 1322,
+    "NAZIV": "Ulica Vide Janežičeve",
+    "NAZIV_KRATKO": "Ulica Vide Janežičeve",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111322
+  },
+  "bbox": [14.5455934, 46.0520755, 14.5471455, 46.0521678],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5455934, 46.0521617],
+      [14.5471282, 46.0521678],
+      [14.5471455, 46.0520755]
+    ]
+  }
+}

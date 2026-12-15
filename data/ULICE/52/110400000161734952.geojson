@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161734952",
+    "SIFRA": 22,
+    "NAZIV": "Ulica Milana Bajca",
+    "NAZIV_KRATKO": "Ulica Milana Bajca",
+    "EID_OBCINA": "110200000110276362",
+    "EID_NASELJE": "110300000100844822",
+    "DATUM_SYS": "2024-07-03",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1360180022
+  },
+  "bbox": [13.9606234, 45.8474903, 13.9614353, 45.8485882],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9614353, 45.8474903],
+      [13.9613244, 45.8478189],
+      [13.9611583, 45.8481057],
+      [13.9610068, 45.8483583],
+      [13.960929, 45.8484065],
+      [13.9606234, 45.8485882]
+    ]
+  }
+}

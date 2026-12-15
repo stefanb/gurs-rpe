@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162093416",
+    "SIFRA": 1286,
+    "NAZIV": "Ulica Marije Mlinar",
+    "NAZIV_KRATKO": "Ulica Marije Mlinar",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111286
+  },
+  "bbox": [14.4623767, 46.0865232, 14.4635289, 46.0865621],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4635289, 46.0865621],
+      [14.4623767, 46.0865232]
+    ]
+  }
+}

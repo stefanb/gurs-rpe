@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000108974166",
+    "SIFRA": 23,
+    "NAZIV": "Ulica 25. maja",
+    "NAZIV_KRATKO": "Ulica 25. maja",
+    "EID_OBCINA": "110200000110276016",
+    "EID_NASELJE": "110300000101082174",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1320040023
+  },
+  "bbox": [16.308945, 46.6270976, 16.3096741, 46.6279141],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3096741, 46.6279141],
+      [16.308945, 46.6270976]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000108977268",
+    "SIFRA": 20,
+    "NAZIV": "Ulica Jožefa Zadravca",
+    "NAZIV_KRATKO": "Ulica Jožefa Zadravca",
+    "EID_OBCINA": "110200000110276016",
+    "EID_NASELJE": "110300000101082174",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1320040020
+  },
+  "bbox": [16.319201, 46.6184762, 16.3202491, 46.6185041],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3202491, 46.6184762],
+      [16.3202401, 46.6184764],
+      [16.319201, 46.6185041]
+    ]
+  }
+}

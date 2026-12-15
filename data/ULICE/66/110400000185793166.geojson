@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000185793166",
+    "SIFRA": 33,
+    "NAZIV": "Ulica za mlinom",
+    "NAZIV_KRATKO": "Ulica za mlinom",
+    "EID_OBCINA": "110200000110266488",
+    "EID_NASELJE": "110300000100872872",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 130090033
+  },
+  "bbox": [14.3634406, 45.798935, 14.3656281, 45.7999198],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3634406, 45.799128],
+      [14.3640349, 45.798935],
+      [14.3656281, 45.7999198]
+    ]
+  }
+}

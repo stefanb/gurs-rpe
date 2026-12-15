@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194931484",
+    "SIFRA": 28,
+    "NAZIV": "Ulica Štefana Smeja",
+    "NAZIV_KRATKO": "Ulica Štefana Smeja",
+    "EID_OBCINA": "110200000110265241",
+    "EID_NASELJE": "110300000101155319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 20010028
+  },
+  "bbox": [16.2397969, 46.5992588, 16.240798, 46.6010136],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.240798, 46.6010136],
+      [16.2397969, 46.5992588]
+    ]
+  }
+}

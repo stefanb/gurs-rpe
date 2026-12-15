@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000210606664",
+    "SIFRA": 11,
+    "NAZIV": "Ulica Antona Peterlina",
+    "NAZIV_KRATKO": "Ulica Antona Peterlina",
+    "EID_OBCINA": "110200000110277410",
+    "EID_NASELJE": "110300000101249302",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 450080011
+  },
+  "bbox": [15.8070676, 46.4053532, 15.8073707, 46.4061731],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8070676, 46.4061731],
+      [15.8070678, 46.4061724],
+      [15.8073707, 46.4053532]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162165933",
+    "SIFRA": 18,
+    "NAZIV": "Ulica bratov Potočnikov",
+    "NAZIV_KRATKO": "Ulica bratov Potočnikov",
+    "EID_OBCINA": "110200000110265910",
+    "EID_NASELJE": "110300000101130593",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 80150018
+  },
+  "bbox": [14.4109548, 46.0059421, 14.4137366, 46.0060088],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4137366, 46.0060088],
+      [14.4134501, 46.0060074],
+      [14.4128094, 46.0059883],
+      [14.4121837, 46.0059642],
+      [14.4113846, 46.0059442],
+      [14.4109548, 46.0059421]
+    ]
+  }
+}

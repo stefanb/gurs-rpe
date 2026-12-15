@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162621372",
+    "SIFRA": 30,
+    "NAZIV": "Praprotnikova ulica",
+    "NAZIV_KRATKO": "Praprotnikova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030030
+  },
+  "bbox": [15.6974167, 46.5073284, 15.6985118, 46.5080549],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6974167, 46.5073284],
+      [15.6985118, 46.5080549]
+    ]
+  }
+}

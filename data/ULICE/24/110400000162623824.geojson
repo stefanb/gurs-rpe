@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162623824",
+    "SIFRA": 54,
+    "NAZIV": "Ulica Zlatke Karer",
+    "NAZIV_KRATKO": "Ulica Zlatke Karer",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030054
+  },
+  "bbox": [15.6888757, 46.5098919, 15.6919541, 46.5109839],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6919541, 46.5109839],
+      [15.6914929, 46.5107216],
+      [15.6906902, 46.5104546],
+      [15.6899163, 46.5102103],
+      [15.6888757, 46.5098919]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161996486",
+    "SIFRA": 604,
+    "NAZIV": "Maroltova ulica",
+    "NAZIV_KRATKO": "Maroltova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110604
+  },
+  "bbox": [14.5167456, 46.08015, 14.5198131, 46.0802606],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5198131, 46.08015],
+      [14.5189681, 46.080166],
+      [14.5183658, 46.0801862],
+      [14.5177823, 46.0802065],
+      [14.5171892, 46.0802365],
+      [14.5167456, 46.0802606]
+    ]
+  }
+}

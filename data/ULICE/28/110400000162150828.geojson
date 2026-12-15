@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162150828",
+    "SIFRA": 1320,
+    "NAZIV": "Ulica Tončke Čečeve",
+    "NAZIV_KRATKO": "Ulica Tončke Čečeve",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111320
+  },
+  "bbox": [14.5220793, 46.0290708, 14.5242741, 46.0309743],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5220793, 46.0290708],
+      [14.5242741, 46.0309743]
+    ]
+  }
+}

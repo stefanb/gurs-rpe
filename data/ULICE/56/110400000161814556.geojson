@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161814556",
+    "SIFRA": 82,
+    "NAZIV": "Železniška cesta",
+    "NAZIV_KRATKO": "Železniška cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100082
+  },
+  "bbox": [14.5921421, 46.1407815, 14.5922221, 46.1418589],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5921421, 46.1407815],
+      [14.5921877, 46.1408672],
+      [14.5922221, 46.1418589]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162079936",
+    "SIFRA": 20,
+    "NAZIV": "Artačeva ulica",
+    "NAZIV_KRATKO": "Artačeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110020
+  },
+  "bbox": [14.4628274, 46.1111494, 14.4644138, 46.1112134],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4628274, 46.1112134],
+      [14.4636725, 46.1111818],
+      [14.4644138, 46.1111494]
+    ]
+  }
+}

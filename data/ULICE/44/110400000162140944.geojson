@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162140944",
+    "SIFRA": 1169,
+    "NAZIV": "Švabićeva ulica",
+    "NAZIV_KRATKO": "Švabićeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111169
+  },
+  "bbox": [14.5025941, 46.0415246, 14.505019, 46.0416076],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.505019, 46.0416076],
+      [14.5026035, 46.0415249],
+      [14.5025941, 46.0415246]
+    ]
+  }
+}

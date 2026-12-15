@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162163482",
+    "SIFRA": 17,
+    "NAZIV": "Rabska ulica",
+    "NAZIV_KRATKO": "Rabska ulica",
+    "EID_OBCINA": "110200000110275042",
+    "EID_NASELJE": "110300000101128936",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1230150017
+  },
+  "bbox": [14.5805705, 45.985707, 14.5817337, 45.986582],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5805705, 45.985707],
+      [14.5808463, 45.9859291],
+      [14.581142, 45.9861582],
+      [14.5814477, 45.9863736],
+      [14.5817337, 45.986582]
+    ]
+  }
+}

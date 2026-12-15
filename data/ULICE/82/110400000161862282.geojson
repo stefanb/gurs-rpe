@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161862282",
+    "SIFRA": 42,
+    "NAZIV": "Pod gozdom cesta VII",
+    "NAZIV_KRATKO": "Pod gozdom cesta VII",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170042
+  },
+  "bbox": [14.6473148, 45.9613946, 14.6486663, 45.9619489],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6486663, 45.9613946],
+      [14.6484115, 45.9614587],
+      [14.6473148, 45.9619489]
+    ]
+  }
+}

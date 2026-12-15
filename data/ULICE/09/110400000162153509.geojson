@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162153509",
+    "SIFRA": 1272,
+    "NAZIV": "Ulica Jožeta Mirtiča",
+    "NAZIV_KRATKO": "Ulica Jožeta Mirtiča",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111272
+  },
+  "bbox": [14.5020153, 46.0325382, 14.5076573, 46.03334],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5020153, 46.0325382],
+      [14.5020269, 46.0325397],
+      [14.5038201, 46.0327922],
+      [14.5055592, 46.033039],
+      [14.5068333, 46.0332169],
+      [14.5076573, 46.03334]
+    ]
+  }
+}

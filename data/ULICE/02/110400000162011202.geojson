@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162011202",
+    "SIFRA": 258,
+    "NAZIV": "Gerberjevo stopnišče",
+    "NAZIV_KRATKO": "Gerberjevo stopnišče",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110258
+  },
+  "bbox": [14.5050178, 46.0503275, 14.505351, 46.0503887],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5050178, 46.0503887],
+      [14.505351, 46.0503275]
+    ]
+  }
+}

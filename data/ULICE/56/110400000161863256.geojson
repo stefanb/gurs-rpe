@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161863256",
+    "SIFRA": 63,
+    "NAZIV": "Ulica Ane Galetove",
+    "NAZIV_KRATKO": "Ulica Ane Galetove",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170063
+  },
+  "bbox": [14.6615087, 45.9577756, 14.6639462, 45.9591208],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6615087, 45.9577756],
+      [14.6615696, 45.9580371],
+      [14.6617121, 45.9582074],
+      [14.6628305, 45.9591208],
+      [14.6639462, 45.958423]
+    ]
+  }
+}

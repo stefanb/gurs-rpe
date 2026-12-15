@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239879888",
+    "SIFRA": 27,
+    "NAZIV": "Vodomčeva ulica",
+    "NAZIV_KRATKO": "Vodomčeva ulica",
+    "EID_OBCINA": "110200000110269078",
+    "EID_NASELJE": "110300000101116923",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 370050027
+  },
+  "bbox": [14.5349192, 45.9552945, 14.5372229, 45.9561367],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5349192, 45.9552945],
+      [14.5349206, 45.9552949],
+      [14.535609, 45.9555323],
+      [14.5372229, 45.9561367]
+    ]
+  }
+}

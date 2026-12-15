@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162577889",
+    "SIFRA": 321,
+    "NAZIV": "Neratova ulica",
+    "NAZIV_KRATKO": "Neratova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200321
+  },
+  "bbox": [15.65683, 46.5653599, 15.658101, 46.5662509],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.65683, 46.5653599],
+      [15.6568954, 46.5662509],
+      [15.6575916, 46.5662385],
+      [15.658101, 46.5662321]
+    ]
+  }
+}

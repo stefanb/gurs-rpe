@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154516374",
+    "SIFRA": 42,
+    "NAZIV": "Ribiška ulica",
+    "NAZIV_KRATKO": "Ribiška ulica",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046534",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540850042
+  },
+  "bbox": [15.4881364, 45.9560573, 15.4887923, 45.959344],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4881364, 45.959344],
+      [15.4887553, 45.9576303],
+      [15.4887923, 45.9570402],
+      [15.4886922, 45.9560573]
+    ]
+  }
+}

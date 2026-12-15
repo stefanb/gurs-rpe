@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162387321",
+    "SIFRA": 56,
+    "NAZIV": "Ulica Ivana Rozmana",
+    "NAZIV_KRATKO": "Ulica Ivana Rozmana",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480056
+  },
+  "bbox": [13.8639306, 45.7071914, 13.8652129, 45.7080364],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8652129, 45.7071914],
+      [13.8648633, 45.7079923],
+      [13.8648163, 45.7080308],
+      [13.8647236, 45.7080364],
+      [13.8639306, 45.7078663]
+    ]
+  }
+}

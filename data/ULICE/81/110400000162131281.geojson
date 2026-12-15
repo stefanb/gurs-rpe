@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162131281",
+    "SIFRA": 626,
+    "NAZIV": "Merčnikova ulica",
+    "NAZIV_KRATKO": "Merčnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110626
+  },
+  "bbox": [14.4751662, 46.0400411, 14.4760095, 46.0408569],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4751662, 46.0408569],
+      [14.4755246, 46.0405093],
+      [14.475876, 46.0401666],
+      [14.4760095, 46.0400411]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000200098963",
+    "SIFRA": 37,
+    "NAZIV": "Taborska ulica",
+    "NAZIV_KRATKO": "Taborska ulica",
+    "EID_OBCINA": "110200000110273427",
+    "EID_NASELJE": "110300000100900160",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1090440037
+  },
+  "bbox": [15.181165, 45.6516484, 15.1831837, 45.6523073],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.181165, 45.6523073],
+      [15.1814856, 45.6522333],
+      [15.1820509, 45.6521139],
+      [15.1823334, 45.6519848],
+      [15.1826885, 45.651829],
+      [15.1831837, 45.6516484]
+    ]
+  }
+}

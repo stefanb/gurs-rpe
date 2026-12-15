@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162592417",
+    "SIFRA": 450,
+    "NAZIV": "Rusjanova ulica",
+    "NAZIV_KRATKO": "Rusjanova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200450
+  },
+  "bbox": [15.6609529, 46.5332458, 15.6626136, 46.534625],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6626136, 46.534625],
+      [15.6620258, 46.5341433],
+      [15.6614991, 46.533703],
+      [15.6609529, 46.5332458]
+    ]
+  }
+}

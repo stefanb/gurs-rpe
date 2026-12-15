@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162543048",
+    "SIFRA": 11,
+    "NAZIV": "Barvarska ulica",
+    "NAZIV_KRATKO": "Barvarska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200011
+  },
+  "bbox": [15.6460845, 46.5595062, 15.6461055, 46.5603225],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6460845, 46.5595062],
+      [15.6461055, 46.5603225]
+    ]
+  }
+}

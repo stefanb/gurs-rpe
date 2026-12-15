@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161763381",
+    "SIFRA": 145,
+    "NAZIV": "Pleteršnikova ulica",
+    "NAZIV_KRATKO": "Pleteršnikova ulica",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030145
+  },
+  "bbox": [15.2659822, 46.227101, 15.2670254, 46.2271906],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2670254, 46.227101],
+      [15.2668664, 46.2271262],
+      [15.2666119, 46.2271489],
+      [15.2663094, 46.2271745],
+      [15.2661066, 46.2271887],
+      [15.2659822, 46.2271906]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162232394",
+    "SIFRA": 52,
+    "NAZIV": "Železničarska pot",
+    "NAZIV_KRATKO": "Železničarska pot",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260052
+  },
+  "bbox": [13.6345713, 45.9515212, 13.6348802, 45.9527332],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6348802, 45.9527332],
+      [13.6348045, 45.9525902],
+      [13.6346637, 45.9522078],
+      [13.6345713, 45.9515212]
+    ]
+  }
+}

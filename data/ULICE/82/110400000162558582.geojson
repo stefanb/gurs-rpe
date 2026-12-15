@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162558582",
+    "SIFRA": 150,
+    "NAZIV": "Iztokova ulica",
+    "NAZIV_KRATKO": "Iztokova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2025-01-06",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200150
+  },
+  "bbox": [15.6226626, 46.557198, 15.6280613, 46.5585038],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6280613, 46.557198],
+      [15.6262647, 46.5576188],
+      [15.6237226, 46.5582142],
+      [15.6226626, 46.5585038]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161842508",
+    "SIFRA": 14,
+    "NAZIV": "Kuharjeva ulica",
+    "NAZIV_KRATKO": "Kuharjeva ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100919939",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230430014
+  },
+  "bbox": [14.6043628, 46.1530572, 14.605264, 46.1541063],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6043628, 46.1530572],
+      [14.6043763, 46.1532945],
+      [14.6043664, 46.1537181],
+      [14.6043638, 46.1540839],
+      [14.604883, 46.154105],
+      [14.605264, 46.1541063]
+    ]
+  }
+}

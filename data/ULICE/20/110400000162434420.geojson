@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162434420",
+    "SIFRA": 21,
+    "NAZIV": "Lahova ulica",
+    "NAZIV_KRATKO": "Lahova ulica",
+    "EID_OBCINA": "110200000110274664",
+    "EID_NASELJE": "110300000101359820",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1200920021
+  },
+  "bbox": [15.4158093, 46.2031796, 15.4171192, 46.2043992],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4158093, 46.2043992],
+      [15.4171192, 46.2031796]
+    ]
+  }
+}

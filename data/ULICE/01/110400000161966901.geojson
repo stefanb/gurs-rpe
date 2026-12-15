@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161966901",
+    "SIFRA": 40,
+    "NAZIV": "Grajska pot",
+    "NAZIV_KRATKO": "Grajska pot",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo del Castello",
+    "SESTAVLJENA_SIFRA": 500410040
+  },
+  "bbox": [13.7492781, 45.5375076, 13.7511809, 45.5408235],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7492781, 45.5408235],
+      [13.7492796, 45.5408209],
+      [13.7496364, 45.5401827],
+      [13.7499558, 45.5396442],
+      [13.7503895, 45.538887],
+      [13.7511809, 45.5375076]
+    ]
+  }
+}

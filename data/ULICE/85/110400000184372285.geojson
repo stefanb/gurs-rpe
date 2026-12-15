@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000184372285",
+    "SIFRA": 1513,
+    "NAZIV": "Park slovenske reformacije",
+    "NAZIV_KRATKO": "Park slovenske reformacije",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111513
+  },
+  "bbox": [14.502517, 46.0548553, 14.5025762, 46.0548555],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.502517, 46.0548553],
+      [14.5025762, 46.0548555]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000180399159",
+    "SIFRA": 2,
+    "NAZIV": "Pod javorji",
+    "NAZIV_KRATKO": "Pod javorji",
+    "EID_OBCINA": "110200000214278025",
+    "EID_NASELJE": "110300000180398772",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1640150002
+  },
+  "bbox": [14.5198231, 46.1914257, 14.5224525, 46.1916389],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5198231, 46.1914257],
+      [14.5224525, 46.1916389]
+    ]
+  }
+}

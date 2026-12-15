@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178451798",
+    "SIFRA": 20,
+    "NAZIV": "Capudrova ulica",
+    "NAZIV_KRATKO": "Capudrova ulica",
+    "EID_OBCINA": "110200000110278731",
+    "EID_NASELJE": "110300000100911449",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 680230020
+  },
+  "bbox": [14.691257, 46.1682274, 14.6943195, 46.1696845],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.691257, 46.1682274],
+      [14.6943195, 46.1696845]
+    ]
+  }
+}

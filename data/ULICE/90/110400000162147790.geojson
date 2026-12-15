@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162147790",
+    "SIFRA": 1466,
+    "NAZIV": "Zeljarska ulica",
+    "NAZIV_KRATKO": "Zeljarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111466
+  },
+  "bbox": [14.4964811, 46.0419738, 14.4982166, 46.0428599],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4982166, 46.0428599],
+      [14.4977226, 46.0426101],
+      [14.4973555, 46.0424169],
+      [14.4969885, 46.042219],
+      [14.496608, 46.0420351],
+      [14.4964811, 46.0419738]
+    ]
+  }
+}

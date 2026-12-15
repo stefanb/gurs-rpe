@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162378684",
+    "SIFRA": 14,
+    "NAZIV": "Ulica Albina Dujca",
+    "NAZIV_KRATKO": "Ulica Albina Dujca",
+    "EID_OBCINA": "110200000110267296",
+    "EID_NASELJE": "110300000101306201",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 190050014
+  },
+  "bbox": [13.9679711, 45.6819346, 13.9686512, 45.6827918],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9679711, 45.6819346],
+      [13.9683248, 45.6823536],
+      [13.9686512, 45.6827593],
+      [13.9686506, 45.6827918]
+    ]
+  }
+}

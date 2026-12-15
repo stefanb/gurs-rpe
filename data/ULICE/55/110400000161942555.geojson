@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161942555",
+    "SIFRA": 56,
+    "NAZIV": "Trata VIII",
+    "NAZIV_KRATKO": "Trata VIII",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470056
+  },
+  "bbox": [14.8615704, 45.6501189, 14.8625897, 45.6502266],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8615704, 45.6501189],
+      [14.8619719, 45.6501924],
+      [14.862219, 45.6502216],
+      [14.862418, 45.6502266],
+      [14.8625897, 45.6501834]
+    ]
+  }
+}

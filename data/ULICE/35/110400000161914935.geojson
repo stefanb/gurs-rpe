@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161914935",
+    "SIFRA": 18,
+    "NAZIV": "Ulica prvoborca",
+    "NAZIV_KRATKO": "Ulica prvoborca",
+    "EID_OBCINA": "110200000110277253",
+    "EID_NASELJE": "110300000173578083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 410230018
+  },
+  "bbox": [14.0847245, 46.4242204, 14.0861361, 46.4251537],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.0861361, 46.4251537],
+      [14.0860776, 46.4250513],
+      [14.0858854, 46.42492],
+      [14.0856136, 46.4247464],
+      [14.0853216, 46.4245772],
+      [14.0847245, 46.4242204]
+    ]
+  }
+}

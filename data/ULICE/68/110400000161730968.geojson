@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161730968",
+    "SIFRA": 30,
+    "NAZIV": "Trg prve Slovenske vlade",
+    "NAZIV_KRATKO": "Trg prve Slovenske vlade",
+    "EID_OBCINA": "110200000110265167",
+    "EID_NASELJE": "110300000100839319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 10010030
+  },
+  "bbox": [13.904059, 45.8877981, 13.9046009, 45.8882911],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9046009, 45.8877981],
+      [13.904059, 45.8882911]
+    ]
+  }
+}

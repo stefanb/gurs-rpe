@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162003449",
+    "SIFRA": 556,
+    "NAZIV": "Linhartov podhod",
+    "NAZIV_KRATKO": "Linhartov podhod",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-11-22",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110556
+  },
+  "bbox": [14.5087809, 46.0633062, 14.5091866, 46.0650077],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5088442, 46.0633062],
+      [14.5088092, 46.0635463],
+      [14.5087809, 46.0637414],
+      [14.5091866, 46.0650077]
+    ]
+  }
+}

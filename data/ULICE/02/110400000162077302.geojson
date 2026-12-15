@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162077302",
+    "SIFRA": 500,
+    "NAZIV": "Kreljeva ulica",
+    "NAZIV_KRATKO": "Kreljeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110500
+  },
+  "bbox": [14.4517179, 46.0701986, 14.4527653, 46.0702711],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4517179, 46.0701986],
+      [14.4520952, 46.0702173],
+      [14.4523617, 46.070241],
+      [14.4526685, 46.0702594],
+      [14.4527653, 46.0702711]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161984128",
+    "SIFRA": 445,
+    "NAZIV": "Kočenska ulica",
+    "NAZIV_KRATKO": "Kočenska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110445
+  },
+  "bbox": [14.5094129, 46.0800854, 14.5096333, 46.0821733],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5094129, 46.0800854],
+      [14.5095054, 46.0808529],
+      [14.5095874, 46.0816963],
+      [14.5096333, 46.0821181],
+      [14.5096328, 46.0821733]
+    ]
+  }
+}

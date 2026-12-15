@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152360",
+    "SIFRA": 586,
+    "NAZIV": "Makucova ulica",
+    "NAZIV_KRATKO": "Makucova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110586
+  },
+  "bbox": [14.5030207, 46.0287164, 14.5073428, 46.0293472],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5030207, 46.0287164],
+      [14.5030238, 46.0287169],
+      [14.5047345, 46.0289596],
+      [14.5067262, 46.0292495],
+      [14.5073428, 46.0293472]
+    ]
+  }
+}

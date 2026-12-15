@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109324916",
+    "SIFRA": 20,
+    "NAZIV": "Ulica Pod hribom",
+    "NAZIV_KRATKO": "Ulica Pod hribom",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080558",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Hegyalja utca",
+    "SESTAVLJENA_SIFRA": 590170020
+  },
+  "bbox": [16.4618816, 46.5553004, 16.4632076, 46.5559065],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4618816, 46.5559065],
+      [16.4632076, 46.5553004]
+    ]
+  }
+}

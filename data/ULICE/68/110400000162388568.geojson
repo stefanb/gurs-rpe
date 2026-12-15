@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162388568",
+    "SIFRA": 23,
+    "NAZIV": "Mirna pot",
+    "NAZIV_KRATKO": "Mirna pot",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480023
+  },
+  "bbox": [13.88242, 45.6998099, 13.8842955, 45.700089],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8842955, 45.700089],
+      [13.8842106, 45.7000828],
+      [13.8840949, 45.7000709],
+      [13.88242, 45.6998099]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161986099",
+    "SIFRA": 582,
+    "NAZIV": "Majaronova ulica",
+    "NAZIV_KRATKO": "Majaronova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110582
+  },
+  "bbox": [14.5215978, 46.060451, 14.5237021, 46.0627748],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5215978, 46.060451],
+      [14.5226323, 46.0615992],
+      [14.5237021, 46.0627748]
+    ]
+  }
+}

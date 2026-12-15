@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161794691",
+    "SIFRA": 8,
+    "NAZIV": "Kamniti pot",
+    "NAZIV_KRATKO": "Kamniti pot",
+    "EID_OBCINA": "110200000110266488",
+    "EID_NASELJE": "110300000100880388",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 130450008
+  },
+  "bbox": [14.3113019, 45.8138241, 14.3122071, 45.8144709],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3122071, 45.8144709],
+      [14.312093, 45.8144354],
+      [14.3117716, 45.8142602],
+      [14.3115331, 45.8140614],
+      [14.3113019, 45.8138241]
+    ]
+  }
+}

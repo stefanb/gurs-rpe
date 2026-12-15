@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161944502",
+    "SIFRA": 2,
+    "NAZIV": "Borova pot",
+    "NAZIV_KRATKO": "Borova pot",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470002
+  },
+  "bbox": [14.8737005, 45.6299737, 14.8759781, 45.6303985],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8737005, 45.6299737],
+      [14.8759781, 45.6303985]
+    ]
+  }
+}

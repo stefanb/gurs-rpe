@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162205820",
+    "SIFRA": 6,
+    "NAZIV": "Ciril Metodova ulica",
+    "NAZIV_KRATKO": "Ciril Metodova ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2024-06-06",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060006
+  },
+  "bbox": [16.1510502, 46.6631573, 16.1596225, 46.6632909],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1596225, 46.6631573],
+      [16.1575127, 46.6631586],
+      [16.1550928, 46.6632032],
+      [16.1510502, 46.6632909]
+    ]
+  }
+}

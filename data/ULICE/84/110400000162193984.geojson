@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162193984",
+    "SIFRA": 10,
+    "NAZIV": "Tratnikova ulica",
+    "NAZIV_KRATKO": "Tratnikova ulica",
+    "EID_OBCINA": "110200000110279549",
+    "EID_NASELJE": "110300000101151086",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 830060010
+  },
+  "bbox": [14.9425417, 46.3150655, 14.9428711, 46.3167461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.9428711, 46.3150655],
+      [14.9427085, 46.3158558],
+      [14.9426105, 46.3163702],
+      [14.9425657, 46.3165635],
+      [14.9425417, 46.3167461]
+    ]
+  }
+}

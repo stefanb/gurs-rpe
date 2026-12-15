@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162602232",
+    "SIFRA": 540,
+    "NAZIV": "Ulica Antona Neffata",
+    "NAZIV_KRATKO": "Ulica Antona Neffata",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200540
+  },
+  "bbox": [15.6783494, 46.5295685, 15.6790266, 46.5306628],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6790266, 46.5306628],
+      [15.6787539, 46.530176],
+      [15.6783494, 46.5295685]
+    ]
+  }
+}

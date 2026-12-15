@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161807857",
+    "SIFRA": 22,
+    "NAZIV": "Karlovškova cesta",
+    "NAZIV_KRATKO": "Karlovškova cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100022
+  },
+  "bbox": [14.596789, 46.1348748, 14.5983613, 46.1351231],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5983613, 46.1349022],
+      [14.5980457, 46.1348748],
+      [14.5976918, 46.1348955],
+      [14.5973188, 46.13496],
+      [14.5969899, 46.1350335],
+      [14.596789, 46.1351231]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161843902",
+    "SIFRA": 28,
+    "NAZIV": "Šubičeva ulica",
+    "NAZIV_KRATKO": "Šubičeva ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100919939",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230430028
+  },
+  "bbox": [14.6009194, 46.1582089, 14.6050233, 46.1586454],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6050233, 46.1586454],
+      [14.6049006, 46.1586367],
+      [14.6027153, 46.1583977],
+      [14.6017338, 46.1582995],
+      [14.6009194, 46.1582089]
+    ]
+  }
+}

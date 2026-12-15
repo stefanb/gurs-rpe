@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162070398",
+    "SIFRA": 819,
+    "NAZIV": "Pod hruško",
+    "NAZIV_KRATKO": "Pod hruško",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110819
+  },
+  "bbox": [14.4799162, 46.0689983, 14.4806526, 46.0691454],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4799162, 46.0691454],
+      [14.4806526, 46.0689983]
+    ]
+  }
+}

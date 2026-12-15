@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162154069",
+    "SIFRA": 1432,
+    "NAZIV": "Vulčeva ulica",
+    "NAZIV_KRATKO": "Vulčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111432
+  },
+  "bbox": [14.5024493, 46.0308837, 14.5072921, 46.0316117],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5024493, 46.0308837],
+      [14.5024537, 46.0308842],
+      [14.5046889, 46.0312029],
+      [14.5058767, 46.031384],
+      [14.5072921, 46.0316117]
+    ]
+  }
+}

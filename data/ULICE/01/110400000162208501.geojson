@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162208501",
+    "SIFRA": 49,
+    "NAZIV": "Severjeva ulica",
+    "NAZIV_KRATKO": "Severjeva ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060049
+  },
+  "bbox": [16.1541792, 46.6609516, 16.1550934, 46.6631988],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1541792, 46.6609516],
+      [16.1544173, 46.6615778],
+      [16.1546033, 46.6620072],
+      [16.1547697, 46.6623697],
+      [16.1550934, 46.6631988]
+    ]
+  }
+}

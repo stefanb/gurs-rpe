@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161987493",
+    "SIFRA": 701,
+    "NAZIV": "Novinarska ulica",
+    "NAZIV_KRATKO": "Novinarska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110701
+  },
+  "bbox": [14.5070062, 46.073391, 14.5072826, 46.0746846],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5070062, 46.073391],
+      [14.5070253, 46.0734741],
+      [14.5072735, 46.0746085],
+      [14.5072826, 46.0746846]
+    ]
+  }
+}

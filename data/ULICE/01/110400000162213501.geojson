@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162213501",
+    "SIFRA": 10,
+    "NAZIV": "Dijaška ulica",
+    "NAZIV_KRATKO": "Dijaška ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060010
+  },
+  "bbox": [16.1585265, 46.6531312, 16.1594147, 46.6543177],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1594147, 46.6543177],
+      [16.1585265, 46.6531312]
+    ]
+  }
+}

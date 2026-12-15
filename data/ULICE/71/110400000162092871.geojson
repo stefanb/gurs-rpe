@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162092871",
+    "SIFRA": 1257,
+    "NAZIV": "Ulica Francke Jerasove",
+    "NAZIV_KRATKO": "Ulica Francke Jerasove",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111257
+  },
+  "bbox": [14.455235, 46.1018261, 14.45582, 46.1026044],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.455235, 46.1018261],
+      [14.4553831, 46.1020107],
+      [14.4555378, 46.102265],
+      [14.45582, 46.1026044]
+    ]
+  }
+}

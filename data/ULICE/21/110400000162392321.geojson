@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162392321",
+    "SIFRA": 31,
+    "NAZIV": "Pavčkova ulica",
+    "NAZIV_KRATKO": "Pavčkova ulica",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120031
+  },
+  "bbox": [15.0854705, 46.5114671, 15.0871376, 46.5126406],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0854705, 46.5114671],
+      [15.0856307, 46.5115849],
+      [15.0858963, 46.511773],
+      [15.0866098, 46.5122719],
+      [15.0871376, 46.5126406]
+    ]
+  }
+}

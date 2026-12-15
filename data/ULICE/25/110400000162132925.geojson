@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162132925",
+    "SIFRA": 767,
+    "NAZIV": "Park Arturo Toscanini",
+    "NAZIV_KRATKO": "Park Arturo Toscanini",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110767
+  },
+  "bbox": [14.4924043, 46.0442816, 14.4924198, 46.0442962],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4924043, 46.0442816],
+      [14.4924198, 46.0442962]
+    ]
+  }
+}

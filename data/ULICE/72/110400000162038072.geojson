@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162038072",
+    "SIFRA": 1329,
+    "NAZIV": "Ulica 15. aprila",
+    "NAZIV_KRATKO": "Ulica 15. aprila",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111329
+  },
+  "bbox": [14.5309864, 46.0574305, 14.5339258, 46.0582396],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5309864, 46.0574305],
+      [14.531796, 46.0576713],
+      [14.5324686, 46.0578472],
+      [14.5329291, 46.0579712],
+      [14.5339258, 46.0582396]
+    ]
+  }
+}

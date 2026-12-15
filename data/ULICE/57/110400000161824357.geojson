@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161824357",
+    "SIFRA": 2,
+    "NAZIV": "Balantičeva ulica",
+    "NAZIV_KRATKO": "Balantičeva ulica",
+    "EID_OBCINA": "110200000110270910",
+    "EID_NASELJE": "110300000100911951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 720030002
+  },
+  "bbox": [14.5727674, 46.1641393, 14.5758882, 46.1649407],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.5758882, 46.1641393],
+        [14.5737939, 46.1644204],
+        [14.5739216, 46.1649407]
+      ],
+      [
+        [14.5737939, 46.1644204],
+        [14.5727674, 46.1645706]
+      ]
+    ]
+  }
+}

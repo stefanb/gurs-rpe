@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162381985",
+    "SIFRA": 8,
+    "NAZIV": "Devinska ulica",
+    "NAZIV_KRATKO": "Devinska ulica",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480008
+  },
+  "bbox": [13.8748783, 45.7060744, 13.8753713, 45.7066303],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8748783, 45.7066303],
+      [13.8753713, 45.7060744]
+    ]
+  }
+}

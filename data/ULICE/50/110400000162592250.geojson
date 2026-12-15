@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162592250",
+    "SIFRA": 20,
+    "NAZIV": "Rožnodolska ulica",
+    "NAZIV_KRATKO": "Rožnodolska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270020
+  },
+  "bbox": [15.5905631, 46.541408, 15.5922763, 46.5419407],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5922763, 46.541408],
+      [15.5905631, 46.5419407]
+    ]
+  }
+}

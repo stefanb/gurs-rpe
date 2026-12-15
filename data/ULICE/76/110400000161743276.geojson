@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161743276",
+    "SIFRA": 46,
+    "NAZIV": "Meškova ulica",
+    "NAZIV_KRATKO": "Meškova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120046
+  },
+  "bbox": [15.6057733, 45.9049699, 15.6066242, 45.9053592],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6057733, 45.9049699],
+      [15.606051, 45.9050877],
+      [15.6066242, 45.9053592]
+    ]
+  }
+}

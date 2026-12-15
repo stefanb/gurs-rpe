@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162072501",
+    "SIFRA": 615,
+    "NAZIV": "Mazijeva ulica",
+    "NAZIV_KRATKO": "Mazijeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110615
+  },
+  "bbox": [14.4970435, 46.0646446, 14.4977196, 46.0663942],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4970435, 46.0646446],
+      [14.4971959, 46.0650067],
+      [14.497466, 46.0657486],
+      [14.4976517, 46.0662372],
+      [14.4977196, 46.0663942]
+    ]
+  }
+}

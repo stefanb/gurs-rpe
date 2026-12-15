@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000208911654",
+    "SIFRA": 36,
+    "NAZIV": "Grajski trg",
+    "NAZIV_KRATKO": "Grajski trg",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410036
+  },
+  "bbox": [16.1504998, 46.407319, 16.1516299, 46.407324],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1504998, 46.407319],
+      [16.1511841, 46.4073239],
+      [16.1511694, 46.407324],
+      [16.1516299, 46.4073194]
+    ]
+  }
+}

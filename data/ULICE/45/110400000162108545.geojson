@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162108545",
+    "SIFRA": 47,
+    "NAZIV": "Trilerjeva ulica",
+    "NAZIV_KRATKO": "Trilerjeva ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090047
+  },
+  "bbox": [14.4113775, 46.1298737, 14.4116461, 46.1318859],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4116461, 46.1318859],
+      [14.4115417, 46.1311348],
+      [14.4114897, 46.1307448],
+      [14.4114383, 46.1303027],
+      [14.4113775, 46.1298737]
+    ]
+  }
+}

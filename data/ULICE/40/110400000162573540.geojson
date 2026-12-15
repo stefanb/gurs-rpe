@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162573540",
+    "SIFRA": 284,
+    "NAZIV": "Mesarski prehod",
+    "NAZIV_KRATKO": "Mesarski prehod",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200284
+  },
+  "bbox": [15.6447655, 46.5565449, 15.6449706, 46.5574738],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6449706, 46.5574738],
+      [15.6448804, 46.5571759],
+      [15.6448222, 46.5568874],
+      [15.6447822, 46.5566584],
+      [15.6447655, 46.5565449]
+    ]
+  }
+}

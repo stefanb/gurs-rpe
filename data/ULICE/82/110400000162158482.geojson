@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162158482",
+    "SIFRA": 1324,
+    "NAZIV": "Ulica Vladimirja Trampuža",
+    "NAZIV_KRATKO": "Ulica Vladimirja Trampuža",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111324
+  },
+  "bbox": [14.44105, 46.028865, 14.4420234, 46.0299529],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.44105, 46.0299529],
+      [14.4410569, 46.0299456],
+      [14.4412157, 46.0297799],
+      [14.4414825, 46.0294782],
+      [14.4417278, 46.0291963],
+      [14.4420234, 46.028865]
+    ]
+  }
+}

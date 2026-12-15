@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162559630",
+    "SIFRA": 159,
+    "NAZIV": "Jarnikova ulica",
+    "NAZIV_KRATKO": "Jarnikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200159
+  },
+  "bbox": [15.6274462, 46.5413686, 15.6297551, 46.5423101],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6297551, 46.5413686],
+      [15.6287377, 46.5417824],
+      [15.628668, 46.5417886],
+      [15.6286111, 46.5418039],
+      [15.6274462, 46.5423101]
+    ]
+  }
+}

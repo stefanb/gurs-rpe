@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162538634",
+    "SIFRA": 1,
+    "NAZIV": "Domadenikova ulica",
+    "NAZIV_KRATKO": "Domadenikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180001
+  },
+  "bbox": [15.5803322, 46.558957, 15.580705, 46.5604487],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.580705, 46.558957],
+      [15.5806172, 46.5592684],
+      [15.5803322, 46.5604487]
+    ]
+  }
+}

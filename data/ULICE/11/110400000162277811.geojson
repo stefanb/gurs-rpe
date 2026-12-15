@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162277811",
+    "SIFRA": 23,
+    "NAZIV": "Ulica dr. Kovačiča",
+    "NAZIV_KRATKO": "Ulica dr. Kovačiča",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410023
+  },
+  "bbox": [16.1562354, 46.4059789, 16.1566402, 46.4073586],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1562354, 46.4073586],
+      [16.1564076, 46.4069566],
+      [16.1566402, 46.4064105],
+      [16.1565939, 46.4063645],
+      [16.1563942, 46.4059789]
+    ]
+  }
+}

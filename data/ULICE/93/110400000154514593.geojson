@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154514593",
+    "SIFRA": 25,
+    "NAZIV": "Levstikova pot",
+    "NAZIV_KRATKO": "Levstikova pot",
+    "EID_OBCINA": "110200000110269821",
+    "EID_NASELJE": "110300000101046534",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 540850025
+  },
+  "bbox": [15.4976324, 45.9556034, 15.498372, 45.9563883],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4976324, 45.9556034],
+      [15.4978111, 45.9557937],
+      [15.4979444, 45.9559328],
+      [15.4980916, 45.9560973],
+      [15.4982385, 45.9562333],
+      [15.498372, 45.9563883]
+    ]
+  }
+}

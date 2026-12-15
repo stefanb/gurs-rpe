@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175400418",
+    "SIFRA": 186,
+    "NAZIV": "Žimarska ulica",
+    "NAZIV_KRATKO": "Žimarska ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140186
+  },
+  "bbox": [14.3377693, 46.2280802, 14.3379236, 46.2290875],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3379236, 46.2290875],
+      [14.3377693, 46.2280802]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162558319",
+    "SIFRA": 148,
+    "NAZIV": "Iršičeva ulica",
+    "NAZIV_KRATKO": "Iršičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200148
+  },
+  "bbox": [15.6546352, 46.5314473, 15.6565833, 46.5333191],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6565833, 46.5333191],
+      [15.6546352, 46.5314473]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000208123037",
+    "SIFRA": 58,
+    "NAZIV": "Ulica Karla Pečka",
+    "NAZIV_KRATKO": "Ulica Karla Pečka",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120058
+  },
+  "bbox": [15.0795991, 46.5053053, 15.08101, 46.5061645],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.08101, 46.5053053],
+      [15.080551, 46.5055421],
+      [15.0803214, 46.5055829],
+      [15.0799456, 46.5058669],
+      [15.0795991, 46.5061645]
+    ]
+  }
+}

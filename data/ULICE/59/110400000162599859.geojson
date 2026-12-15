@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162599859",
+    "SIFRA": 518,
+    "NAZIV": "Tomanova ulica",
+    "NAZIV_KRATKO": "Tomanova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200518
+  },
+  "bbox": [15.6307666, 46.5614521, 15.6325474, 46.5638763],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6307666, 46.5614521],
+      [15.6311868, 46.5623283],
+      [15.6321779, 46.5636932],
+      [15.6325474, 46.5638763]
+    ]
+  }
+}

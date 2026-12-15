@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162552890",
+    "SIFRA": 97,
+    "NAZIV": "Frankopanova ulica",
+    "NAZIV_KRATKO": "Frankopanova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200097
+  },
+  "bbox": [15.6153148, 46.5551111, 15.6158669, 46.5571459],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6158669, 46.5571459],
+      [15.6156966, 46.5565683],
+      [15.6154351, 46.5556117],
+      [15.6153148, 46.5551111]
+    ]
+  }
+}

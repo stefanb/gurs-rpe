@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000197995734",
+    "SIFRA": 53,
+    "NAZIV": "Ulica Zorka Jelinčiča",
+    "NAZIV_KRATKO": "Ulica Zorka Jelinčiča",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260053
+  },
+  "bbox": [13.646649, 45.9585433, 13.648704, 45.958875],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.646649, 45.958875],
+      [13.648704, 45.9585433]
+    ]
+  }
+}

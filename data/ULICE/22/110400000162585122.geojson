@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162585122",
+    "SIFRA": 385,
+    "NAZIV": "Poštna ulica",
+    "NAZIV_KRATKO": "Poštna ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200385
+  },
+  "bbox": [15.6446804, 46.5575775, 15.6448629, 46.5587907],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6446804, 46.5575775],
+      [15.6447486, 46.5578827],
+      [15.6447913, 46.5580987],
+      [15.6448243, 46.5584053],
+      [15.6448629, 46.5587907]
+    ]
+  }
+}

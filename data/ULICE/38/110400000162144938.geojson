@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162144938",
+    "SIFRA": 1410,
+    "NAZIV": "Vrhovci, cesta XI",
+    "NAZIV_KRATKO": "Vrhovci, cesta XI",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111410
+  },
+  "bbox": [14.4556475, 46.0426595, 14.4569256, 46.0430146],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4569256, 46.0430146],
+      [14.4567343, 46.0427582],
+      [14.4566435, 46.0426595],
+      [14.4563613, 46.0426631],
+      [14.4558602, 46.042695],
+      [14.4556475, 46.0427132]
+    ]
+  }
+}

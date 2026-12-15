@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189879532",
+    "SIFRA": 19,
+    "NAZIV": "Sončna vas",
+    "NAZIV_KRATKO": "Sončna vas",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101475907",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700150019
+  },
+  "bbox": [15.6141477, 46.5736001, 15.615304, 46.5737578],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.615304, 46.5737578],
+      [15.6141477, 46.5736001]
+    ]
+  }
+}

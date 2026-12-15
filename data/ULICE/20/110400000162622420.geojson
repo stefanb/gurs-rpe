@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162622420",
+    "SIFRA": 41,
+    "NAZIV": "Ulica Franca Vauhnika",
+    "NAZIV_KRATKO": "Ulica Franca Vauhnika",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030041
+  },
+  "bbox": [15.6963192, 46.5099566, 15.6984363, 46.5105795],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6963192, 46.5099566],
+      [15.6979775, 46.5104423],
+      [15.6984363, 46.5105795]
+    ]
+  }
+}

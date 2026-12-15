@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162277738",
+    "SIFRA": 22,
+    "NAZIV": "Ulica dr. Kelemine",
+    "NAZIV_KRATKO": "Ulica dr. Kelemine",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410022
+  },
+  "bbox": [16.1436033, 46.4092906, 16.1439168, 46.4100681],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1439168, 46.4092906],
+      [16.1436442, 46.409299],
+      [16.1436033, 46.4100681]
+    ]
+  }
+}

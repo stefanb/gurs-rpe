@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161865038",
+    "SIFRA": 48,
+    "NAZIV": "Preska",
+    "NAZIV_KRATKO": "Preska",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170048
+  },
+  "bbox": [14.6576594, 45.9598935, 14.6586354, 45.960479],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6576594, 45.9598935],
+      [14.657747, 45.9601214],
+      [14.6583264, 45.960479],
+      [14.6586354, 45.9604096]
+    ]
+  }
+}

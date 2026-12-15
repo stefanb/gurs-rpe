@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162147873",
+    "SIFRA": 1468,
+    "NAZIV": "Zidarjev štradon",
+    "NAZIV_KRATKO": "Zidarjev štradon",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111468
+  },
+  "bbox": [14.4806715, 45.9984218, 14.4879206, 46.0063577],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4806715, 46.0063577],
+      [14.4835241, 46.0032288],
+      [14.4835253, 46.0032276],
+      [14.4879206, 45.9984218]
+    ]
+  }
+}

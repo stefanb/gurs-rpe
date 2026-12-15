@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162284270",
+    "SIFRA": 7,
+    "NAZIV": "Kajuhova ulica",
+    "NAZIV_KRATKO": "Kajuhova ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101229619",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Karel Destovnik-Kajuh",
+    "SESTAVLJENA_SIFRA": 900020007
+  },
+  "bbox": [13.6039542, 45.5090576, 13.603998, 45.5099573],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.603998, 45.5090576],
+      [13.6039542, 45.5099573]
+    ]
+  }
+}

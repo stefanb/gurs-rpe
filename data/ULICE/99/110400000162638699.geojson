@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162638699",
+    "SIFRA": 9,
+    "NAZIV": "Na polju",
+    "NAZIV_KRATKO": "Na polju",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479560",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600090009
+  },
+  "bbox": [15.683607, 46.499531, 15.6857506, 46.5000453],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.683607, 46.499531],
+      [15.6857506, 46.5000453]
+    ]
+  }
+}

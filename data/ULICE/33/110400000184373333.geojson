@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000184373333",
+    "SIFRA": 1518,
+    "NAZIV": "Ulica Lojzeta Spacala",
+    "NAZIV_KRATKO": "Ulica Lojzeta Spacala",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111518
+  },
+  "bbox": [14.4717637, 46.0659012, 14.4725147, 46.068358],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4725147, 46.068358],
+      [14.4725123, 46.068351],
+      [14.4722053, 46.0674996],
+      [14.472091, 46.0669878],
+      [14.4719437, 46.0668212],
+      [14.4717637, 46.0659012]
+    ]
+  }
+}

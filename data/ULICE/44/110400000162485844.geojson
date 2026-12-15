@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162485844",
+    "SIFRA": 10,
+    "NAZIV": "Cesta I",
+    "NAZIV_KRATKO": "Cesta I",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240010
+  },
+  "bbox": [15.1246848, 46.3573813, 15.1279807, 46.3598128],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.1279807, 46.3573813],
+        [15.1268959, 46.3582154]
+      ],
+      [
+        [15.1265749, 46.3584003],
+        [15.1246848, 46.3598128]
+      ]
+    ]
+  }
+}

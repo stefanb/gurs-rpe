@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162522125",
+    "SIFRA": 31,
+    "NAZIV": "Pohorska ulica",
+    "NAZIV_KRATKO": "Pohorska ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380031
+  },
+  "bbox": [15.1670724, 46.2538176, 15.1679535, 46.2539395],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1679535, 46.2538176],
+      [15.167427, 46.2538895],
+      [15.1670724, 46.2539395]
+    ]
+  }
+}

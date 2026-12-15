@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239993663",
+    "SIFRA": 79,
+    "NAZIV": "Vivatova ulica",
+    "NAZIV_KRATKO": "Vivatova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160079
+  },
+  "bbox": [15.490913, 46.5366787, 15.4927307, 46.5376771],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.490913, 46.5370632],
+      [15.4921503, 46.5376771],
+      [15.4927307, 46.5373548],
+      [15.4913481, 46.5366787]
+    ]
+  }
+}

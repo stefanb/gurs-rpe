@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162550688",
+    "SIFRA": 78,
+    "NAZIV": "Dravinjska ulica",
+    "NAZIV_KRATKO": "Dravinjska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200078
+  },
+  "bbox": [15.6855719, 46.5422557, 15.6862593, 46.5437461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6862593, 46.5422557],
+      [15.6859724, 46.5428184],
+      [15.6855719, 46.5437461]
+    ]
+  }
+}

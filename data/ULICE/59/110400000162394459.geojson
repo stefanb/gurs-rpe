@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162394459",
+    "SIFRA": 14,
+    "NAZIV": "Jaskova ulica",
+    "NAZIV_KRATKO": "Jaskova ulica",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120014
+  },
+  "bbox": [15.0879195, 46.510222, 15.089821, 46.5116617],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0879195, 46.510222],
+      [15.0889202, 46.5109724],
+      [15.088978, 46.5110413],
+      [15.0892283, 46.5112269],
+      [15.089821, 46.5116617]
+    ]
+  }
+}

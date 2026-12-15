@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242145160",
+    "SIFRA": 1573,
+    "NAZIV": "Kumerjeve ulica",
+    "NAZIV_KRATKO": "Kumerjeve ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111573
+  },
+  "bbox": [14.5364953, 46.0187221, 14.5408386, 46.0205328],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5364953, 46.0187221],
+      [14.5408386, 46.0205328]
+    ]
+  }
+}

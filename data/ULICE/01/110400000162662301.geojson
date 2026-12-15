@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162662301",
+    "SIFRA": 46,
+    "NAZIV": "Segulinova ulica",
+    "NAZIV_KRATKO": "Segulinova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160046
+  },
+  "bbox": [15.5003301, 46.535274, 15.5011664, 46.5371474],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5011664, 46.535274],
+      [15.5009415, 46.5356374],
+      [15.5007869, 46.5359358],
+      [15.5005959, 46.5363007],
+      [15.5004662, 46.5366729],
+      [15.5003301, 46.5371474]
+    ]
+  }
+}

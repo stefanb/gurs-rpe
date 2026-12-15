@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161814630",
+    "SIFRA": 6,
+    "NAZIV": "Breznikova ulica",
+    "NAZIV_KRATKO": "Breznikova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100006
+  },
+  "bbox": [14.5970097, 46.1461666, 14.6008312, 46.1472817],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.6008312, 46.1471812],
+        [14.5974495, 46.1465693],
+        [14.5970801, 46.1472817]
+      ],
+      [
+        [14.5970097, 46.1464976],
+        [14.5974495, 46.1465693],
+        [14.5976852, 46.1461666]
+      ]
+    ]
+  }
+}

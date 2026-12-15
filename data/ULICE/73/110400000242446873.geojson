@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242446873",
+    "SIFRA": 23,
+    "NAZIV": "Ulica talcev",
+    "NAZIV_KRATKO": "Ulica talcev",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101474843",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980020023
+  },
+  "bbox": [15.6415011, 46.4581996, 15.6424487, 46.4583138],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6415011, 46.458203],
+      [15.6415629, 46.4581996],
+      [15.6418455, 46.4582303],
+      [15.6420339, 46.4582516],
+      [15.6424487, 46.4583138]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162609591",
+    "SIFRA": 606,
+    "NAZIV": "Ulica Vala Bratina",
+    "NAZIV_KRATKO": "Ulica Vala Bratina",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200606
+  },
+  "bbox": [15.6801414, 46.5297533, 15.6806356, 46.5299398],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6801414, 46.5299398],
+      [15.6806356, 46.5297533]
+    ]
+  }
+}

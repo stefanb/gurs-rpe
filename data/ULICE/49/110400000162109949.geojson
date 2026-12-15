@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162109949",
+    "SIFRA": 9,
+    "NAZIV": "Lebarška pot",
+    "NAZIV_KRATKO": "Lebarška pot",
+    "EID_OBCINA": "110200000110276446",
+    "EID_NASELJE": "110300000101110132",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1380140009
+  },
+  "bbox": [14.4853779, 46.1871729, 14.4856972, 46.188353],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4856972, 46.1871729],
+      [14.4855838, 46.1876008],
+      [14.4855325, 46.1877595],
+      [14.4853779, 46.188353]
+    ]
+  }
+}

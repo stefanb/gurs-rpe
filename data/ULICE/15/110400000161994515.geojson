@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161994515",
+    "SIFRA": 1450,
+    "NAZIV": "Zagrebška ulica",
+    "NAZIV_KRATKO": "Zagrebška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111450
+  },
+  "bbox": [14.5167725, 46.0694742, 14.5191807, 46.0704621],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5167725, 46.0704621],
+      [14.518007, 46.0700142],
+      [14.5180975, 46.0699728],
+      [14.5181924, 46.0699293],
+      [14.5191807, 46.0694742]
+    ]
+  }
+}

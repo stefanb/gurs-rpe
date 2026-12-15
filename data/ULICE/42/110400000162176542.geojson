@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162176542",
+    "SIFRA": 29,
+    "NAZIV": "Nazorjeva ulica",
+    "NAZIV_KRATKO": "Nazorjeva ulica",
+    "EID_OBCINA": "110200000110270597",
+    "EID_NASELJE": "110300000101141798",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 640090029
+  },
+  "bbox": [14.2177209, 45.9170661, 14.2190119, 45.9182517],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2190119, 45.9170661],
+      [14.2185741, 45.91747],
+      [14.2179975, 45.9180022],
+      [14.2177209, 45.9182517]
+    ]
+  }
+}

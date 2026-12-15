@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544798",
+    "SIFRA": 25,
+    "NAZIV": "Bernekerjeva ulica",
+    "NAZIV_KRATKO": "Bernekerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200025
+  },
+  "bbox": [15.6350575, 46.5628479, 15.6362157, 46.5631466],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6350575, 46.5628479],
+      [15.6362157, 46.5631466]
+    ]
+  }
+}

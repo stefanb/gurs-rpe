@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242287897",
+    "SIFRA": 723,
+    "NAZIV": "Ulica slovenske osamosvojitve",
+    "NAZIV_KRATKO": "Ulica slovenske osamosvojitve",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200723
+  },
+  "bbox": [15.6488732, 46.557439, 15.6491709, 46.5589081],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6491709, 46.5589081],
+      [15.6491704, 46.5589057],
+      [15.6490801, 46.5584058],
+      [15.6490801, 46.5584057],
+      [15.6490508, 46.5582001],
+      [15.6490505, 46.5581984],
+      [15.6488732, 46.557439]
+    ]
+  }
+}

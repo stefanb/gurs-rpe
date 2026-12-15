@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243570150",
+    "SIFRA": 1605,
+    "NAZIV": "Ulica Ekvorna",
+    "NAZIV_KRATKO": "Ulica Ekvorna",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111605
+  },
+  "bbox": [14.5011603, 46.0315678, 14.5022407, 46.0316895],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5022407, 46.0316895],
+      [14.5011603, 46.0315678]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162664935",
+    "SIFRA": 74,
+    "NAZIV": "Vrtna ulica",
+    "NAZIV_KRATKO": "Vrtna ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160074
+  },
+  "bbox": [15.5058905, 46.5429351, 15.5094713, 46.5442846],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5058905, 46.5429351],
+      [15.5078375, 46.5436934],
+      [15.5094713, 46.5442846]
+    ]
+  }
+}

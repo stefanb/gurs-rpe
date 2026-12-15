@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161903060",
+    "SIFRA": 8,
+    "NAZIV": "Krajna pot",
+    "NAZIV_KRATKO": "Krajna pot",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Limitanea",
+    "SESTAVLJENA_SIFRA": 400050008
+  },
+  "bbox": [13.644579, 45.5277236, 13.6448869, 45.5280862],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6448869, 45.5277236],
+      [13.644579, 45.5280862]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162404191",
+    "SIFRA": 13,
+    "NAZIV": "Prenarjeva ulica",
+    "NAZIV_KRATKO": "Prenarjeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101334831",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130750013
+  },
+  "bbox": [15.6581041, 46.3956646, 15.6598822, 46.3967889],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6581041, 46.3956646],
+      [15.6598822, 46.3967889]
+    ]
+  }
+}

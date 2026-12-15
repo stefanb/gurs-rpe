@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162108461",
+    "SIFRA": 46,
+    "NAZIV": "Trampuževa ulica",
+    "NAZIV_KRATKO": "Trampuževa ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090046
+  },
+  "bbox": [14.4086542, 46.1459944, 14.4103896, 46.14619],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4103896, 46.14619],
+      [14.4099149, 46.1461302],
+      [14.4094299, 46.1460884],
+      [14.409139, 46.1460531],
+      [14.4086542, 46.1459944]
+    ]
+  }
+}

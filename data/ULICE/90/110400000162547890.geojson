@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162547890",
+    "SIFRA": 54,
+    "NAZIV": "Crnekova ulica",
+    "NAZIV_KRATKO": "Crnekova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200054
+  },
+  "bbox": [15.6338075, 46.5349218, 15.6353387, 46.5355545],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6338075, 46.5355545],
+      [15.6353387, 46.5349218]
+    ]
+  }
+}

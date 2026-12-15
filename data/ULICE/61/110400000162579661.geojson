@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162579661",
+    "SIFRA": 338,
+    "NAZIV": "Obradovičeva ulica",
+    "NAZIV_KRATKO": "Obradovičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200338
+  },
+  "bbox": [15.6709782, 46.5501498, 15.6720499, 46.5514041],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6709782, 46.5501498],
+      [15.6714318, 46.5509163],
+      [15.6717117, 46.5508413],
+      [15.6720499, 46.5514041]
+    ]
+  }
+}

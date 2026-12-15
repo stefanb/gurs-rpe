@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162315256",
+    "SIFRA": 88,
+    "NAZIV": "Nova cesta",
+    "NAZIV_KRATKO": "Nova cesta",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160088
+  },
+  "bbox": [15.8803046, 46.4170832, 15.8811363, 46.4185559],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8803046, 46.4170832],
+      [15.8808073, 46.4178936],
+      [15.8811363, 46.41842],
+      [15.8803807, 46.4185559]
+    ]
+  }
+}

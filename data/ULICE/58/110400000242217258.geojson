@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242217258",
+    "SIFRA": 47,
+    "NAZIV": "Ulica Matije Kelemine",
+    "NAZIV_KRATKO": "Ulica Matije Kelemine",
+    "EID_OBCINA": "110200000110274409",
+    "EID_NASELJE": "110300000101488553",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1180150047
+  },
+  "bbox": [15.6457196, 46.6794383, 15.6465811, 46.6809591],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6465811, 46.6794383],
+      [15.646563, 46.6794751],
+      [15.6457196, 46.6809591]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162138880",
+    "SIFRA": 1073,
+    "NAZIV": "Snojeva ulica",
+    "NAZIV_KRATKO": "Snojeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111073
+  },
+  "bbox": [14.4503089, 46.0496112, 14.4512686, 46.0500899],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4503089, 46.0496112],
+      [14.4507173, 46.0497941],
+      [14.4512686, 46.0500899]
+    ]
+  }
+}

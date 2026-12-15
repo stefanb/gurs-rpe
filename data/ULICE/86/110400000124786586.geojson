@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000124786586",
+    "SIFRA": 5,
+    "NAZIV": "Bičkova ulica",
+    "NAZIV_KRATKO": "Bičkova ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2024-03-07",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140005
+  },
+  "bbox": [14.3453701, 46.2360379, 14.3476521, 46.236135],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3453701, 46.2360379],
+      [14.3463814, 46.2360797],
+      [14.3471075, 46.2361139],
+      [14.3476521, 46.236135]
+    ]
+  }
+}

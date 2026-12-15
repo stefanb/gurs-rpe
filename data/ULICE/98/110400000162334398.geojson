@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162334398",
+    "SIFRA": 5,
+    "NAZIV": "Lackova ulica",
+    "NAZIV_KRATKO": "Lackova ulica",
+    "EID_OBCINA": "110200000110272619",
+    "EID_NASELJE": "110300000101263477",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1010040005
+  },
+  "bbox": [15.2236624, 46.6127153, 15.2239505, 46.6137347],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2236624, 46.6127153],
+      [15.2238193, 46.6132372],
+      [15.2239505, 46.6137347]
+    ]
+  }
+}

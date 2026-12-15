@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162455854",
+    "SIFRA": 14,
+    "NAZIV": "Lavričeva ulica",
+    "NAZIV_KRATKO": "Lavričeva ulica",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600014
+  },
+  "bbox": [13.7370753, 46.1829661, 13.737944, 46.1840182],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7377834, 46.1829661],
+      [13.7370753, 46.1835155],
+      [13.737944, 46.1840182]
+    ]
+  }
+}

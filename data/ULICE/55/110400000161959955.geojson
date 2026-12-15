@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161959955",
+    "SIFRA": 134,
+    "NAZIV": "Tovarniška ulica",
+    "NAZIV_KRATKO": "Tovarniška ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via della Fabbrica",
+    "SESTAVLJENA_SIFRA": 500410134
+  },
+  "bbox": [13.7336793, 45.5459918, 13.7340973, 45.5464379],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7336793, 45.5464379],
+      [13.7337359, 45.5463764],
+      [13.7340968, 45.5459924],
+      [13.7340973, 45.5459918]
+    ]
+  }
+}

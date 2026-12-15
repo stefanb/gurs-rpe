@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161951622",
+    "SIFRA": 30,
+    "NAZIV": "Gallusova ulica",
+    "NAZIV_KRATKO": "Gallusova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Jacobus Gallus",
+    "SESTAVLJENA_SIFRA": 500410030
+  },
+  "bbox": [13.7311617, 45.5465668, 13.7314389, 45.5474678],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7311617, 45.5474678],
+      [13.7313214, 45.5469877],
+      [13.7313228, 45.5469842],
+      [13.7313276, 45.5469713],
+      [13.7314356, 45.5465853],
+      [13.7314389, 45.5465668]
+    ]
+  }
+}

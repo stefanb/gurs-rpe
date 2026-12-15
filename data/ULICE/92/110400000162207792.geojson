@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162207792",
+    "SIFRA": 31,
+    "NAZIV": "Mladinska ulica",
+    "NAZIV_KRATKO": "Mladinska ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060031
+  },
+  "bbox": [16.1647369, 46.652138, 16.166194, 46.6582653],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.166194, 46.6582653],
+      [16.1658085, 46.6566114],
+      [16.1655438, 46.6554899],
+      [16.1653163, 46.6546667],
+      [16.1649833, 46.6531547],
+      [16.1647369, 46.652138]
+    ]
+  }
+}

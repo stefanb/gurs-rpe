@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162153251",
+    "SIFRA": 1231,
+    "NAZIV": "Ulica Andreja Kumarja",
+    "NAZIV_KRATKO": "Ulica Andreja Kumarja",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111231
+  },
+  "bbox": [14.5023947, 46.0311077, 14.5074597, 46.0318895],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5023947, 46.0311077],
+      [14.5023956, 46.0311078],
+      [14.5047756, 46.0314663],
+      [14.5067775, 46.0317669],
+      [14.5074597, 46.0318895]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162542743",
+    "SIFRA": 9,
+    "NAZIV": "Balaševa ulica",
+    "NAZIV_KRATKO": "Balaševa ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200009
+  },
+  "bbox": [15.6909345, 46.5324364, 15.691369, 46.5332997],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6909345, 46.5324364],
+      [15.691369, 46.5332997]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162603123",
+    "SIFRA": 548,
+    "NAZIV": "Ulica Darinke Flis",
+    "NAZIV_KRATKO": "Ulica Darinke Flis",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200548
+  },
+  "bbox": [15.678603, 46.5439489, 15.6786802, 46.5449336],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.678603, 46.5439489],
+      [15.6786361, 46.5441079],
+      [15.6786615, 46.5442672],
+      [15.6786802, 46.5444603],
+      [15.6786784, 46.5446826],
+      [15.6786505, 46.5449336]
+    ]
+  }
+}

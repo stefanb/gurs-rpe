@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162388212",
+    "SIFRA": 51,
+    "NAZIV": "Ulica Antona Bonete",
+    "NAZIV_KRATKO": "Ulica Antona Bonete",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480051
+  },
+  "bbox": [13.8784832, 45.7006198, 13.8786059, 45.7028952],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8786059, 45.7006198],
+      [13.8784832, 45.7028952]
+    ]
+  }
+}

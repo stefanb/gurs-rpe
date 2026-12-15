@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162639408",
+    "SIFRA": 17,
+    "NAZIV": "Zagorska ulica",
+    "NAZIV_KRATKO": "Zagorska ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479560",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600090017
+  },
+  "bbox": [15.6811466, 46.4989453, 15.6835346, 46.4996317],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6811466, 46.4989453],
+      [15.681799, 46.4991381],
+      [15.6823241, 46.4992956],
+      [15.6835346, 46.4996317]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162370194",
+    "SIFRA": 1,
+    "NAZIV": "Bukovška ulica",
+    "NAZIV_KRATKO": "Bukovška ulica",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640001
+  },
+  "bbox": [14.7191067, 45.7374033, 14.7200443, 45.7379258],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7200443, 45.7374033],
+      [14.7191067, 45.7379258]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162133733",
+    "SIFRA": 839,
+    "NAZIV": "Podsmreška cesta",
+    "NAZIV_KRATKO": "Podsmreška cesta",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110839
+  },
+  "bbox": [14.4406362, 46.0384177, 14.443147, 46.0385969],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.443147, 46.0385969],
+      [14.4420532, 46.0385026],
+      [14.4412596, 46.0384486],
+      [14.4406362, 46.0384177]
+    ]
+  }
+}

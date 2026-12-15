@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162527785",
+    "SIFRA": 8,
+    "NAZIV": "Na gaj",
+    "NAZIV_KRATKO": "Na gaj",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101474330",
+    "DATUM_SYS": "2024-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690010008
+  },
+  "bbox": [15.6974375, 46.4805047, 15.7013172, 46.4811312],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7013172, 46.4805047],
+      [15.7001337, 46.4806805],
+      [15.6985078, 46.4809498],
+      [15.6974375, 46.4811312]
+    ]
+  }
+}

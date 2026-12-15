@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194705474",
+    "SIFRA": 97,
+    "NAZIV": "Ulica Miška Baranje",
+    "NAZIV_KRATKO": "Ulica Miška Baranje",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060097
+  },
+  "bbox": [16.1551155, 46.651547, 16.1565139, 46.6524992],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1565139, 46.651547],
+      [16.1558307, 46.6518093],
+      [16.1558328, 46.6518121],
+      [16.156085, 46.6521739],
+      [16.1551155, 46.6524992]
+    ]
+  }
+}

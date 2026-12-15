@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162007192",
+    "SIFRA": 763,
+    "NAZIV": "Palmejeva ulica",
+    "NAZIV_KRATKO": "Palmejeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110763
+  },
+  "bbox": [14.5139029, 46.0820085, 14.5156875, 46.0820778],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5139029, 46.0820778],
+      [14.5156875, 46.0820085]
+    ]
+  }
+}

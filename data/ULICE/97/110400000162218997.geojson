@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162218997",
+    "SIFRA": 9,
+    "NAZIV": "Ulica Črnce",
+    "NAZIV_KRATKO": "Ulica Črnce",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101172322",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440050009
+  },
+  "bbox": [13.6127186, 46.0514967, 13.6134276, 46.0518528],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6134276, 46.0518528],
+      [13.6127186, 46.0514967]
+    ]
+  }
+}

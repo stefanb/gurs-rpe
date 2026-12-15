@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162210408",
+    "SIFRA": 72,
+    "NAZIV": "Ulica ob kanalu",
+    "NAZIV_KRATKO": "Ulica ob kanalu",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060072
+  },
+  "bbox": [16.1508734, 46.656743, 16.1511701, 46.6587123],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1511701, 46.6587123],
+      [16.1510229, 46.657797],
+      [16.1508734, 46.656743]
+    ]
+  }
+}

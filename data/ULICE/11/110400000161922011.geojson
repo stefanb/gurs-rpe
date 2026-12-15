@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161922011",
+    "SIFRA": 43,
+    "NAZIV": "Miklavčičeva ulica",
+    "NAZIV_KRATKO": "Miklavčičeva ulica",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230043
+  },
+  "bbox": [14.6012552, 46.2177141, 14.6033742, 46.2186622],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6033742, 46.2177141],
+      [14.6031193, 46.2178468],
+      [14.6012552, 46.2186622]
+    ]
+  }
+}

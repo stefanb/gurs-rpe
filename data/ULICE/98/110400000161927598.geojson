@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161927598",
+    "SIFRA": 30,
+    "NAZIV": "Klavčičeva ulica",
+    "NAZIV_KRATKO": "Klavčičeva ulica",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230030
+  },
+  "bbox": [14.5981598, 46.21041, 14.5990533, 46.2120888],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5990533, 46.21041],
+      [14.5984303, 46.2105256],
+      [14.5981598, 46.2106263],
+      [14.5987142, 46.2120888]
+    ]
+  }
+}

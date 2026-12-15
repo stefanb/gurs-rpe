@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162665312",
+    "SIFRA": 68,
+    "NAZIV": "Urbasova ulica",
+    "NAZIV_KRATKO": "Urbasova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160068
+  },
+  "bbox": [15.4958418, 46.5364513, 15.4968684, 46.5366285],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4968684, 46.5366285],
+      [15.4958418, 46.5364513]
+    ]
+  }
+}

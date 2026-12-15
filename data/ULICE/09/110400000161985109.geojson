@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161985109",
+    "SIFRA": 531,
+    "NAZIV": "Kuzmičeva ulica",
+    "NAZIV_KRATKO": "Kuzmičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110531
+  },
+  "bbox": [14.5066483, 46.0662802, 14.508609, 46.0668346],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.508609, 46.0668346],
+      [14.5081138, 46.0666943],
+      [14.5074206, 46.0665047],
+      [14.5068662, 46.0663365],
+      [14.5066483, 46.0662802]
+    ]
+  }
+}

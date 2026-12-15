@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161809473",
+    "SIFRA": 33,
+    "NAZIV": "Lobodova ulica",
+    "NAZIV_KRATKO": "Lobodova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100033
+  },
+  "bbox": [14.5971447, 46.140124, 14.5972909, 46.1419297],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5971447, 46.140124],
+      [14.5971452, 46.1401312],
+      [14.5972909, 46.1419297]
+    ]
+  }
+}

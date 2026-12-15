@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162545688",
+    "SIFRA": 34,
+    "NAZIV": "Bolfenška ulica",
+    "NAZIV_KRATKO": "Bolfenška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200034
+  },
+  "bbox": [15.630975, 46.5376203, 15.633141, 46.5446753],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.6330945, 46.5446753],
+        [15.6331124, 46.5440308],
+        [15.6331217, 46.5436948],
+        [15.633141, 46.5433333]
+      ],
+      [
+        [15.6321064, 46.5391268],
+        [15.630975, 46.5376203]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161809044",
+    "SIFRA": 30,
+    "NAZIV": "Krožna cesta",
+    "NAZIV_KRATKO": "Krožna cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2024-06-11",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100030
+  },
+  "bbox": [14.5793877, 46.1344948, 14.5813044, 46.135871],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.5813044, 46.135871],
+        [14.5812657, 46.1347165]
+      ],
+      [
+        [14.5793877, 46.1357105],
+        [14.579586, 46.1344948]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162594629",
+    "SIFRA": 471,
+    "NAZIV": "Sodna ulica",
+    "NAZIV_KRATKO": "Sodna ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200471
+  },
+  "bbox": [15.6514967, 46.5589146, 15.6545582, 46.5590928],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6514967, 46.5590928],
+      [15.6516241, 46.5590855],
+      [15.6528332, 46.5590165],
+      [15.6538322, 46.5589634],
+      [15.6545582, 46.5589146]
+    ]
+  }
+}

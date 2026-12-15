@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162229846",
+    "SIFRA": 8,
+    "NAZIV": "Partizanska ulica",
+    "NAZIV_KRATKO": "Partizanska ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101184418",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840390008
+  },
+  "bbox": [13.6439906, 45.963936, 13.6446426, 45.9640372],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6439906, 45.9640372],
+      [13.6440641, 45.9639876],
+      [13.6443549, 45.963936],
+      [13.6445715, 45.9639615],
+      [13.6446426, 45.9640128]
+    ]
+  }
+}

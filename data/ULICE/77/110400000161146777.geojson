@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161146777",
+    "SIFRA": 32,
+    "NAZIV": "Vodovodna ulica",
+    "NAZIV_KRATKO": "Vodovodna ulica",
+    "EID_OBCINA": "110200000110280554",
+    "EID_NASELJE": "110300000101064511",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 990150032
+  },
+  "bbox": [15.1648579, 46.0651841, 15.1654758, 46.0658114],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1648692, 46.0651841],
+      [15.1648579, 46.0654988],
+      [15.164868, 46.0658114],
+      [15.1654758, 46.065801]
+    ]
+  }
+}

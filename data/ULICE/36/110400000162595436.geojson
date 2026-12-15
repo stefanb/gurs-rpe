@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162595436",
+    "SIFRA": 476,
+    "NAZIV": "Stefanova ulica",
+    "NAZIV_KRATKO": "Stefanova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200476
+  },
+  "bbox": [15.6170486, 46.55155, 15.6179628, 46.5518446],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6179628, 46.55155],
+      [15.6170486, 46.5518446]
+    ]
+  }
+}

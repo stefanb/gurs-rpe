@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162039047",
+    "SIFRA": 1452,
+    "NAZIV": "Zakotnikova ulica",
+    "NAZIV_KRATKO": "Zakotnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111452
+  },
+  "bbox": [14.5389868, 46.0572249, 14.5390917, 46.0584301],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5389868, 46.0584301],
+      [14.5390592, 46.0575426],
+      [14.5390917, 46.0572249]
+    ]
+  }
+}

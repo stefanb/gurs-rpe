@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162634946",
+    "SIFRA": 10,
+    "NAZIV": "Nad klancem",
+    "NAZIV_KRATKO": "Nad klancem",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101479305",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700320010
+  },
+  "bbox": [15.6285494, 46.5144933, 15.6311276, 46.5145021],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6311276, 46.5144933],
+      [15.6300303, 46.5144971],
+      [15.6285494, 46.5145021]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161803864",
+    "SIFRA": 63,
+    "NAZIV": "Marentičeva ulica",
+    "NAZIV_KRATKO": "Marentičeva ulica",
+    "EID_OBCINA": "110200000110266991",
+    "EID_NASELJE": "110300000100888282",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 170140063
+  },
+  "bbox": [15.1811152, 45.5653265, 15.1824565, 45.566829],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1824565, 45.5653265],
+      [15.182183, 45.5656229],
+      [15.1811152, 45.566829]
+    ]
+  }
+}

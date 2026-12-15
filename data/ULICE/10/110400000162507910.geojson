@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162507910",
+    "SIFRA": 51,
+    "NAZIV": "Prečna pot",
+    "NAZIV_KRATKO": "Prečna pot",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190051
+  },
+  "bbox": [14.2983491, 45.9594649, 14.2993406, 45.9607611],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2993406, 45.9607611],
+      [14.2983491, 45.9594649]
+    ]
+  }
+}

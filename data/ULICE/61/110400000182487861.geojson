@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000182487861",
+    "SIFRA": 52,
+    "NAZIV": "Litijska Dobrava I",
+    "NAZIV_KRATKO": "Litijska Dobrava I",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650052
+  },
+  "bbox": [14.8384574, 46.0537558, 14.8386344, 46.0542722],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8384574, 46.0542722],
+      [14.8386344, 46.0537558]
+    ]
+  }
+}

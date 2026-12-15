@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162075272",
+    "SIFRA": 236,
+    "NAZIV": "Ferberjeva ulica",
+    "NAZIV_KRATKO": "Ferberjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110236
+  },
+  "bbox": [14.4660335, 46.0694154, 14.4680454, 46.0702065],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4680454, 46.0694154],
+      [14.468035, 46.0694191],
+      [14.4675153, 46.0696022],
+      [14.4668523, 46.0698804],
+      [14.4662831, 46.0700995],
+      [14.4660335, 46.0702065]
+    ]
+  }
+}

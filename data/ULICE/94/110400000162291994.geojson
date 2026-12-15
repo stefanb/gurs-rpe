@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162291994",
+    "SIFRA": 59,
+    "NAZIV": "Trinkova ulica",
+    "NAZIV_KRATKO": "Trinkova ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Ivan Trinko",
+    "SESTAVLJENA_SIFRA": 900060059
+  },
+  "bbox": [13.5670158, 45.5281778, 13.567257, 45.5283984],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.567257, 45.5281778],
+      [13.5672557, 45.5281789],
+      [13.5670158, 45.5283984]
+    ]
+  }
+}

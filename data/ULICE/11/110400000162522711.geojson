@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162522711",
+    "SIFRA": 38,
+    "NAZIV": "Šarhova ulica",
+    "NAZIV_KRATKO": "Šarhova ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380038
+  },
+  "bbox": [15.1701693, 46.2522692, 15.1729535, 46.2528761],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1701693, 46.2528761],
+      [15.1707047, 46.2527694],
+      [15.1711082, 46.2526775],
+      [15.172129, 46.2524531],
+      [15.1729535, 46.2522692]
+    ]
+  }
+}

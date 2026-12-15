@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161860310",
+    "SIFRA": 46,
+    "NAZIV": "Pod hribom cesta III",
+    "NAZIV_KRATKO": "Pod hribom cesta III",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170046
+  },
+  "bbox": [14.6591121, 45.9530903, 14.6604023, 45.9534224],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6591121, 45.9534224],
+      [14.6593026, 45.9533882],
+      [14.6597034, 45.9532777],
+      [14.6604023, 45.9530903]
+    ]
+  }
+}

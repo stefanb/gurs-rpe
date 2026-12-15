@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162231826",
+    "SIFRA": 48,
+    "NAZIV": "Valenčičeva ulica",
+    "NAZIV_KRATKO": "Valenčičeva ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260048
+  },
+  "bbox": [13.6383305, 45.9553017, 13.6387718, 45.9556782],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6383305, 45.9553017],
+      [13.6387718, 45.9556782]
+    ]
+  }
+}

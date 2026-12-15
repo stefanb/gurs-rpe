@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162172988",
+    "SIFRA": 10,
+    "NAZIV": "Prešernova ulica",
+    "NAZIV_KRATKO": "Prešernova ulica",
+    "EID_OBCINA": "110200000214279775",
+    "EID_NASELJE": "110300000101138737",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1880030010
+  },
+  "bbox": [16.1658892, 46.5789289, 16.1675226, 46.5807514],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1658892, 46.5789289],
+      [16.1658905, 46.5789302],
+      [16.1663544, 46.5794068],
+      [16.1668324, 46.5799407],
+      [16.1672112, 46.5803792],
+      [16.1675226, 46.5807514]
+    ]
+  }
+}

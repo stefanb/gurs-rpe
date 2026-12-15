@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161966141",
+    "SIFRA": 161,
+    "NAZIV": "Vatovčeva ulica",
+    "NAZIV_KRATKO": "Vatovčeva ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Nazarij Vatovec",
+    "SESTAVLJENA_SIFRA": 500410161
+  },
+  "bbox": [13.7251337, 45.5374119, 13.7257641, 45.5379294],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7251337, 45.5379294],
+      [13.7257641, 45.5374119]
+    ]
+  }
+}

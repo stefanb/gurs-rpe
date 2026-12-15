@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162540705",
+    "SIFRA": 21,
+    "NAZIV": "Ulica Erbežnikovih",
+    "NAZIV_KRATKO": "Ulica Erbežnikovih",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180021
+  },
+  "bbox": [15.5795343, 46.5589617, 15.579626, 46.5596343],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.579626, 46.5589617],
+      [15.5795343, 46.5596343]
+    ]
+  }
+}

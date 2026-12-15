@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162390622",
+    "SIFRA": 5,
+    "NAZIV": "Čebularjeva ulica",
+    "NAZIV_KRATKO": "Čebularjeva ulica",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2024-03-11",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120005
+  },
+  "bbox": [15.0841045, 46.5064108, 15.0850489, 46.5074716],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0850489, 46.5065865],
+      [15.0843344, 46.5072261],
+      [15.0841045, 46.5074716],
+      [15.0841791, 46.5071779],
+      [15.0843083, 46.5066112],
+      [15.0843881, 46.5064108]
+    ]
+  }
+}

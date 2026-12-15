@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162604360",
+    "SIFRA": 559,
+    "NAZIV": "Ulica heroja Šlandra",
+    "NAZIV_KRATKO": "Ulica heroja Šlandra",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200559
+  },
+  "bbox": [15.6537736, 46.5573918, 15.6540446, 46.5605217],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6540446, 46.5605217],
+      [15.6538322, 46.5589634],
+      [15.6537979, 46.5578662],
+      [15.6537736, 46.5573918]
+    ]
+  }
+}

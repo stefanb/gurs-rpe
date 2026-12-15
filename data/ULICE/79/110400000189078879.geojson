@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189078879",
+    "SIFRA": 687,
+    "NAZIV": "Pri jezu",
+    "NAZIV_KRATKO": "Pri jezu",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200687
+  },
+  "bbox": [15.6711805, 46.5569594, 15.6723861, 46.5573882],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6711805, 46.5573882],
+      [15.6723861, 46.5569594]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245144160",
+    "SIFRA": 37,
+    "NAZIV": "Ulica Ivana Šumana",
+    "NAZIV_KRATKO": "Ulica Ivana Šumana",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480659",
+    "DATUM_SYS": "2026-09-09",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600120037
+  },
+  "bbox": [15.6373985, 46.4925554, 15.6385118, 46.4931712],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6373985, 46.4931712],
+      [15.6374597, 46.4928835],
+      [15.637563, 46.4925554],
+      [15.6385118, 46.4927863]
+    ]
+  }
+}

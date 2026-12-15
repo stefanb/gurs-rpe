@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162650710",
+    "SIFRA": 32,
+    "NAZIV": "Ulica 19. septembra",
+    "NAZIV_KRATKO": "Ulica 19. septembra",
+    "EID_OBCINA": "110200000110267965",
+    "EID_NASELJE": "110300000101480733",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 260050032
+  },
+  "bbox": [15.7425929, 46.5058362, 15.7478638, 46.5060902],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7425929, 46.5060902],
+      [15.7445906, 46.5060008],
+      [15.7456612, 46.5059378],
+      [15.7468437, 46.5058807],
+      [15.7478638, 46.5058362]
+    ]
+  }
+}

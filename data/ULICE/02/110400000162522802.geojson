@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162522802",
+    "SIFRA": 39,
+    "NAZIV": "Šilihova ulica",
+    "NAZIV_KRATKO": "Šilihova ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380039
+  },
+  "bbox": [15.1639042, 46.2539335, 15.1658479, 46.2542669],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1639042, 46.2542669],
+      [15.1648858, 46.2540993],
+      [15.1658479, 46.2539335]
+    ]
+  }
+}

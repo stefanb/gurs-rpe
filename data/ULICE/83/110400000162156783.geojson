@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162156783",
+    "SIFRA": 1053,
+    "NAZIV": "Simonitijeva ulica",
+    "NAZIV_KRATKO": "Simonitijeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111053
+  },
+  "bbox": [14.4434613, 46.0372331, 14.444117, 46.0386207],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4434613, 46.0386207],
+      [14.4434623, 46.0386185],
+      [14.4436727, 46.0381647],
+      [14.4440001, 46.0375157],
+      [14.444117, 46.0372331]
+    ]
+  }
+}

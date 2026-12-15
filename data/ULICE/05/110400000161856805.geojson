@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161856805",
+    "SIFRA": 33,
+    "NAZIV": "Slavka Osterca ulica",
+    "NAZIV_KRATKO": "Slavka Osterca ulica",
+    "EID_OBCINA": "110200000110272536",
+    "EID_NASELJE": "110300000100933179",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1000140033
+  },
+  "bbox": [16.0329228, 46.6460846, 16.0343092, 46.6475552],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.0343092, 46.6475552],
+      [16.0339049, 46.6471137],
+      [16.0332416, 46.6464244],
+      [16.0329252, 46.6460872],
+      [16.0329228, 46.6460846]
+    ]
+  }
+}

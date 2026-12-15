@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162126877",
+    "SIFRA": 382,
+    "NAZIV": "Jezerska pot",
+    "NAZIV_KRATKO": "Jezerska pot",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110382
+  },
+  "bbox": [14.5251244, 45.9999953, 14.5357744, 46.0046094],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5251244, 46.0046094],
+      [14.5314766, 46.0018575],
+      [14.5357744, 45.9999953]
+    ]
+  }
+}

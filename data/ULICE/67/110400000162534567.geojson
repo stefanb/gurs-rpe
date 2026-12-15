@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162534567",
+    "SIFRA": 3,
+    "NAZIV": "Čelofigova ulica",
+    "NAZIV_KRATKO": "Čelofigova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101475907",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700150003
+  },
+  "bbox": [15.6134449, 46.5740094, 15.614154, 46.5750223],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.614154, 46.5740094],
+      [15.6134449, 46.5750223]
+    ]
+  }
+}

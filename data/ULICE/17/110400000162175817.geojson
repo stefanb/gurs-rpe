@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162175817",
+    "SIFRA": 20,
+    "NAZIV": "Kraigherjeva ulica",
+    "NAZIV_KRATKO": "Kraigherjeva ulica",
+    "EID_OBCINA": "110200000110270597",
+    "EID_NASELJE": "110300000101141798",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 640090020
+  },
+  "bbox": [14.2206054, 45.918544, 14.2225854, 45.9187797],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2225854, 45.918544],
+      [14.2219088, 45.918622],
+      [14.2213108, 45.918697],
+      [14.2206054, 45.9187797]
+    ]
+  }
+}

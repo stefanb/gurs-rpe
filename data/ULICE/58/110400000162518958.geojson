@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162518958",
+    "SIFRA": 50,
+    "NAZIV": "Ulica Nade Cilenšek",
+    "NAZIV_KRATKO": "Ulica Nade Cilenšek",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380050
+  },
+  "bbox": [15.1670024, 46.2500942, 15.1692861, 46.2504904],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1670024, 46.2504904],
+      [15.1674978, 46.2503919],
+      [15.1679153, 46.2503197],
+      [15.1685968, 46.2502087],
+      [15.1692861, 46.2500942]
+    ]
+  }
+}

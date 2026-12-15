@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162120326",
+    "SIFRA": 69,
+    "NAZIV": "Borsetova ulica",
+    "NAZIV_KRATKO": "Borsetova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110069
+  },
+  "bbox": [14.5062005, 46.0405024, 14.5075313, 46.0412821],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5062005, 46.0412821],
+      [14.5062086, 46.0412727],
+      [14.5062803, 46.0411882],
+      [14.5065122, 46.0410714],
+      [14.5070159, 46.0408222],
+      [14.5075313, 46.0405024]
+    ]
+  }
+}

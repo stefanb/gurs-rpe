@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000108968358",
+    "SIFRA": 15,
+    "NAZIV": "Jerebova ulica",
+    "NAZIV_KRATKO": "Jerebova ulica",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650015
+  },
+  "bbox": [14.8304294, 46.0564813, 14.8308399, 46.0573519],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8304294, 46.0573519],
+      [14.830819, 46.0565197],
+      [14.8308399, 46.0564813]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161751709",
+    "SIFRA": 5,
+    "NAZIV": "Berksova ulica",
+    "NAZIV_KRATKO": "Berksova ulica",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030005
+  },
+  "bbox": [15.281094, 46.2548119, 15.2821049, 46.2551308],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2821049, 46.2548119],
+      [15.2819198, 46.254874],
+      [15.2817036, 46.2549308],
+      [15.2814296, 46.2550227],
+      [15.281094, 46.2551308]
+    ]
+  }
+}

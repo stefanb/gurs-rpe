@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161745990",
+    "SIFRA": 76,
+    "NAZIV": "Trg vstaje",
+    "NAZIV_KRATKO": "Trg vstaje",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120076
+  },
+  "bbox": [15.5892966, 45.9229994, 15.5900325, 45.9236031],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5897438, 45.9229994],
+      [15.5898386, 45.9231366],
+      [15.5900325, 45.9234487],
+      [15.5896529, 45.9236031],
+      [15.5892966, 45.923173]
+    ]
+  }
+}

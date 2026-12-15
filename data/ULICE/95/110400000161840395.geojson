@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161840395",
+    "SIFRA": 2,
+    "NAZIV": "Blatnica",
+    "NAZIV_KRATKO": "Blatnica",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010002
+  },
+  "bbox": [14.5496796, 46.1199369, 14.5519734, 46.1230604],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5496796, 46.1199369],
+      [14.5502617, 46.1207239],
+      [14.5506726, 46.1212646],
+      [14.5513026, 46.1221239],
+      [14.5519734, 46.1230604]
+    ]
+  }
+}

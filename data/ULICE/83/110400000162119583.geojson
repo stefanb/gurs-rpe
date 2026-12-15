@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162119583",
+    "SIFRA": 26,
+    "NAZIV": "Ažbetova ulica",
+    "NAZIV_KRATKO": "Ažbetova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110026
+  },
+  "bbox": [14.4898704, 46.0506549, 14.4908666, 46.0508801],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4908666, 46.0506549],
+      [14.4904494, 46.0507485],
+      [14.4900634, 46.0508313],
+      [14.4898704, 46.0508801]
+    ]
+  }
+}

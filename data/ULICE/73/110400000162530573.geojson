@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162530573",
+    "SIFRA": 7,
+    "NAZIV": "Križna ulica",
+    "NAZIV_KRATKO": "Križna ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101475220",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600040007
+  },
+  "bbox": [15.6664418, 46.4653962, 15.6674424, 46.4660607],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6664418, 46.4660607],
+      [15.6664785, 46.4660562],
+      [15.6665124, 46.4660482],
+      [15.6665372, 46.4660324],
+      [15.6674424, 46.4653962]
+    ]
+  }
+}

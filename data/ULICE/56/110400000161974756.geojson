@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161974756",
+    "SIFRA": 13,
+    "NAZIV": "Grumova ulica",
+    "NAZIV_KRATKO": "Grumova ulica",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650013
+  },
+  "bbox": [14.8206418, 46.0604027, 14.8213137, 46.0621711],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8213137, 46.0604027],
+      [14.8212688, 46.060728],
+      [14.8211505, 46.0609733],
+      [14.8209139, 46.0614592],
+      [14.8206418, 46.0621711]
+    ]
+  }
+}

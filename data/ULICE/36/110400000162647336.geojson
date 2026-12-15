@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162647336",
+    "SIFRA": 1,
+    "NAZIV": "Bezgovje",
+    "NAZIV_KRATKO": "Bezgovje",
+    "EID_OBCINA": "110200000110267965",
+    "EID_NASELJE": "110300000101480733",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 260050001
+  },
+  "bbox": [15.7427727, 46.5054617, 15.7444824, 46.5055202],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7427727, 46.5055001],
+      [15.7432082, 46.5055155],
+      [15.7435211, 46.5055202],
+      [15.7438091, 46.5055133],
+      [15.7444824, 46.5054617]
+    ]
+  }
+}

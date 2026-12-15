@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162320843",
+    "SIFRA": 175,
+    "NAZIV": "Vrazov trg",
+    "NAZIV_KRATKO": "Vrazov trg",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160175
+  },
+  "bbox": [15.8696689, 46.419096, 15.8700543, 46.4191007],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8696689, 46.419096],
+      [15.8700543, 46.4191007]
+    ]
+  }
+}

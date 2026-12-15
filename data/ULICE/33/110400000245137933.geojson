@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245137933",
+    "SIFRA": 736,
+    "NAZIV": "Ulica Iva Štandekerja",
+    "NAZIV_KRATKO": "Ulica Iva Štandekerja",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2024-01-26",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200736
+  },
+  "bbox": [15.5920784, 46.5405005, 15.5942425, 46.5411167],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5942425, 46.5408169],
+      [15.5940261, 46.5405026],
+      [15.5940033, 46.5405005],
+      [15.5937639, 46.540578],
+      [15.5920784, 46.5411167]
+    ]
+  }
+}

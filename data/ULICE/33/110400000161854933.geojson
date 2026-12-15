@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161854933",
+    "SIFRA": 16,
+    "NAZIV": "Korotanska ulica",
+    "NAZIV_KRATKO": "Korotanska ulica",
+    "EID_OBCINA": "110200000110272536",
+    "EID_NASELJE": "110300000100933179",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1000140016
+  },
+  "bbox": [16.0339116, 46.6463447, 16.0356168, 46.6471154],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.0356168, 46.6463447],
+      [16.0356129, 46.6463465],
+      [16.0339116, 46.6471154]
+    ]
+  }
+}

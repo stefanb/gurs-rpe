@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241915670",
+    "SIFRA": 1547,
+    "NAZIV": "Ameriška ulica",
+    "NAZIV_KRATKO": "Ameriška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-10-07",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111547
+  },
+  "bbox": [14.5407263, 46.0648745, 14.5431815, 46.0690758],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5407263, 46.0690758],
+      [14.5413218, 46.0680567],
+      [14.5413236, 46.0680538],
+      [14.5431815, 46.0648745]
+    ]
+  }
+}

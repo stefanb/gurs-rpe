@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162130473",
+    "SIFRA": 551,
+    "NAZIV": "Levčeva ulica",
+    "NAZIV_KRATKO": "Levčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110551
+  },
+  "bbox": [14.4878583, 46.0482547, 14.4889137, 46.0494235],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4889137, 46.0482547],
+      [14.4889121, 46.0482565],
+      [14.4878703, 46.0494101],
+      [14.4878583, 46.0494235]
+    ]
+  }
+}

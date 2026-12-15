@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192393067",
+    "SIFRA": 7,
+    "NAZIV": "Pokopališka ulica",
+    "NAZIV_KRATKO": "Pokopališka ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101079386",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Temető utca",
+    "SESTAVLJENA_SIFRA": 590100007
+  },
+  "bbox": [16.3982682, 46.5553815, 16.3996899, 46.5562074],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3982682, 46.5562074],
+      [16.3989154, 46.5558451],
+      [16.399478, 46.5555028],
+      [16.3996887, 46.5553823],
+      [16.3996899, 46.5553815]
+    ]
+  }
+}

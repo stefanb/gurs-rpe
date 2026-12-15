@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162132412",
+    "SIFRA": 732,
+    "NAZIV": "Ob pristanu",
+    "NAZIV_KRATKO": "Ob pristanu",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110732
+  },
+  "bbox": [14.5072294, 46.0412989, 14.5080182, 46.0419298],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5080182, 46.0419298],
+      [14.5080115, 46.0419248],
+      [14.5075884, 46.0416068],
+      [14.5072294, 46.0412989]
+    ]
+  }
+}

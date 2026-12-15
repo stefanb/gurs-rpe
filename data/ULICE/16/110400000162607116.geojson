@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162607116",
+    "SIFRA": 585,
+    "NAZIV": "Ulica obnove",
+    "NAZIV_KRATKO": "Ulica obnove",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200585
+  },
+  "bbox": [15.6714482, 46.5448617, 15.6737168, 46.5452991],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6714482, 46.5452991],
+      [15.6726364, 46.5450761],
+      [15.6737168, 46.5448617]
+    ]
+  }
+}

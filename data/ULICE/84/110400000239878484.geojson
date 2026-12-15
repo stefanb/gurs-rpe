@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239878484",
+    "SIFRA": 21,
+    "NAZIV": "Rakarjeva ulica",
+    "NAZIV_KRATKO": "Rakarjeva ulica",
+    "EID_OBCINA": "110200000110269078",
+    "EID_NASELJE": "110300000101116923",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 370050021
+  },
+  "bbox": [14.534606, 45.9556472, 14.5367302, 45.9564554],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.534606, 45.9556472],
+      [14.5350673, 45.9558107],
+      [14.5355774, 45.9559829],
+      [14.5362449, 45.9562451],
+      [14.5367302, 45.9564554]
+    ]
+  }
+}

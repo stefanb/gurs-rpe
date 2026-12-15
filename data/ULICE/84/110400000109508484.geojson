@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109508484",
+    "SIFRA": 9,
+    "NAZIV": "Naselje Gredice",
+    "NAZIV_KRATKO": "Naselje Gredice",
+    "EID_OBCINA": "110200000110271645",
+    "EID_NASELJE": "110300000101081010",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 860010009
+  },
+  "bbox": [16.2795531, 46.580301, 16.2820154, 46.5826068],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2820154, 46.5826068],
+      [16.2812644, 46.5818784],
+      [16.2805214, 46.5811842],
+      [16.2795531, 46.580301]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162083029",
+    "SIFRA": 378,
+    "NAZIV": "Jerančičeva ulica",
+    "NAZIV_KRATKO": "Jerančičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110378
+  },
+  "bbox": [14.4650829, 46.1026261, 14.4666281, 46.1034843],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4650829, 46.1034843],
+      [14.4653935, 46.1033107],
+      [14.4658095, 46.103114],
+      [14.4661612, 46.102912],
+      [14.4666281, 46.1026261]
+    ]
+  }
+}

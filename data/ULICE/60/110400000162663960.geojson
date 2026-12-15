@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162663960",
+    "SIFRA": 61,
+    "NAZIV": "Ulica Črnkovih",
+    "NAZIV_KRATKO": "Ulica Črnkovih",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160061
+  },
+  "bbox": [15.5139617, 46.5401988, 15.5141555, 46.5406763],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5141555, 46.5401988],
+      [15.5139617, 46.5406763]
+    ]
+  }
+}

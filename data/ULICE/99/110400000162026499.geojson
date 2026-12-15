@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162026499",
+    "SIFRA": 1226,
+    "NAZIV": "Turjaška ulica",
+    "NAZIV_KRATKO": "Turjaška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111226
+  },
+  "bbox": [14.5032655, 46.0476855, 14.5041694, 46.0478175],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5041694, 46.0476855],
+      [14.5034265, 46.0477942],
+      [14.5032655, 46.0478175]
+    ]
+  }
+}

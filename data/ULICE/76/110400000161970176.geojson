@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161970176",
+    "SIFRA": 13,
+    "NAZIV": "Sončna pot",
+    "NAZIV_KRATKO": "Sončna pot",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101019994",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 500640013
+  },
+  "bbox": [13.7844822, 45.5422372, 13.7846453, 45.5429011],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7844822, 45.5422372],
+      [13.7846453, 45.5428817],
+      [13.7845171, 45.5429011]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162129384",
+    "SIFRA": 502,
+    "NAZIV": "Krimska ulica",
+    "NAZIV_KRATKO": "Krimska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110502
+  },
+  "bbox": [14.4892057, 46.0368298, 14.4900541, 46.0399104],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4892057, 46.0399104],
+      [14.4892073, 46.0399047],
+      [14.4895893, 46.0385264],
+      [14.4898768, 46.0374946],
+      [14.4900541, 46.0368298]
+    ]
+  }
+}

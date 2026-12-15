@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241916215",
+    "SIFRA": 1550,
+    "NAZIV": "Hrvaška ulica",
+    "NAZIV_KRATKO": "Hrvaška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111550
+  },
+  "bbox": [14.5440386, 46.0636598, 14.5473526, 46.0693331],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5440386, 46.0693331],
+      [14.5461986, 46.0656355],
+      [14.5473376, 46.0636857],
+      [14.5473526, 46.0636598]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201995712",
+    "SIFRA": 203,
+    "NAZIV": "Ulica Elizabete Soklič",
+    "NAZIV_KRATKO": "Ulica Elizabete Soklič",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320203
+  },
+  "bbox": [15.1592955, 45.8246792, 15.1601851, 45.8261399],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1592955, 45.8261399],
+      [15.1595162, 45.8259712],
+      [15.15973, 45.8256882],
+      [15.1597939, 45.8255304],
+      [15.1599824, 45.8251549],
+      [15.1601851, 45.8246792]
+    ]
+  }
+}

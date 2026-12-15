@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178373620",
+    "SIFRA": 12,
+    "NAZIV": "Cesta Petra Majdiča",
+    "NAZIV_KRATKO": "Cesta Petra Majdiča",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100917305",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230350012
+  },
+  "bbox": [14.5993018, 46.1541485, 14.5995235, 46.1550117],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5995235, 46.1541485],
+      [14.5993947, 46.1545215],
+      [14.5993943, 46.1545226],
+      [14.5993018, 46.1550117]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162508132",
+    "SIFRA": 55,
+    "NAZIV": "Ribiška pot",
+    "NAZIV_KRATKO": "Ribiška pot",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190055
+  },
+  "bbox": [14.2982379, 45.9621161, 14.2998365, 45.9621801],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2982379, 45.9621801],
+      [14.2987556, 45.9621617],
+      [14.2990993, 45.9621464],
+      [14.2998365, 45.9621161]
+    ]
+  }
+}

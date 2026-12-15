@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162388139",
+    "SIFRA": 31,
+    "NAZIV": "Pod Sablanico",
+    "NAZIV_KRATKO": "Pod Sablanico",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480031
+  },
+  "bbox": [13.8792883, 45.7001975, 13.8793891, 45.7021135],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8793359, 45.7001975],
+      [13.8793627, 45.7002432],
+      [13.8793891, 45.700315],
+      [13.8792883, 45.7021135]
+    ]
+  }
+}

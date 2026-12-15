@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161979128",
+    "SIFRA": 76,
+    "NAZIV": "Bratov Čebuljev ulica",
+    "NAZIV_KRATKO": "Bratov Čebuljev ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110076
+  },
+  "bbox": [14.5107895, 46.0916363, 14.5119687, 46.0930649],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5119687, 46.0930649],
+      [14.5117231, 46.0927667],
+      [14.5113988, 46.0923576],
+      [14.5110746, 46.0919623],
+      [14.5107895, 46.0916363]
+    ]
+  }
+}

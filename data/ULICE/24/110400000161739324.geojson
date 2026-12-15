@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161739324",
+    "SIFRA": 63,
+    "NAZIV": "Razlagova ulica",
+    "NAZIV_KRATKO": "Razlagova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2024-09-18",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120063
+  },
+  "bbox": [15.5994944, 45.9043195, 15.6001297, 45.9050819],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6001297, 45.9043195],
+      [15.599845, 45.9046648],
+      [15.5995702, 45.9050205],
+      [15.5994944, 45.9050819]
+    ]
+  }
+}

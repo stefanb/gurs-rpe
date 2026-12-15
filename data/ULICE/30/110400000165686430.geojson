@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165686430",
+    "SIFRA": 6,
+    "NAZIV": "Mlinska ulica",
+    "NAZIV_KRATKO": "Mlinska ulica",
+    "EID_OBCINA": "110200000110274078",
+    "EID_NASELJE": "110300000101344632",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1140210006
+  },
+  "bbox": [15.493818, 46.3020029, 15.4944256, 46.3032268],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4944256, 46.3020029],
+      [15.494165, 46.302212],
+      [15.4941019, 46.3024851],
+      [15.493818, 46.3032268]
+    ]
+  }
+}

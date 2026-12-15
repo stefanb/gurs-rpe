@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241716987",
+    "SIFRA": 1537,
+    "NAZIV": "Lavrinova ulica",
+    "NAZIV_KRATKO": "Lavrinova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111537
+  },
+  "bbox": [14.5735171, 46.0791452, 14.5735874, 46.0801646],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5735171, 46.0791452],
+      [14.5735487, 46.07961],
+      [14.5735873, 46.0801639],
+      [14.5735874, 46.0801646]
+    ]
+  }
+}

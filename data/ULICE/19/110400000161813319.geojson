@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161813319",
+    "SIFRA": 74,
+    "NAZIV": "Ulica Urha Stenovca",
+    "NAZIV_KRATKO": "Ulica Urha Stenovca",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100074
+  },
+  "bbox": [14.5902476, 46.1399852, 14.5921666, 46.1401031],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5902476, 46.1399852],
+      [14.5911587, 46.1400423],
+      [14.5921666, 46.1401031]
+    ]
+  }
+}

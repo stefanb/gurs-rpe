@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162066792",
+    "SIFRA": 483,
+    "NAZIV": "Kovaška ulica",
+    "NAZIV_KRATKO": "Kovaška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110483
+  },
+  "bbox": [14.470955, 46.0795293, 14.4724695, 46.0798448],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4724695, 46.0798448],
+      [14.4724524, 46.0798412],
+      [14.4709934, 46.0795373],
+      [14.470955, 46.0795293]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162018983",
+    "SIFRA": 692,
+    "NAZIV": "Nebotičnikov prehod",
+    "NAZIV_KRATKO": "Nebotičnikov prehod",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110692
+  },
+  "bbox": [14.5029736, 46.0529933, 14.5029822, 46.0530246],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5029736, 46.0529933],
+      [14.5029822, 46.0530246]
+    ]
+  }
+}

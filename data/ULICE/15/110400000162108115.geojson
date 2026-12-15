@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162108115",
+    "SIFRA": 42,
+    "NAZIV": "Šlosarjeva ulica",
+    "NAZIV_KRATKO": "Šlosarjeva ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090042
+  },
+  "bbox": [14.4013303, 46.1466332, 14.402224, 46.1466777],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.402224, 46.1466777],
+      [14.4019389, 46.1466675],
+      [14.401742, 46.1466572],
+      [14.4015048, 46.1466404],
+      [14.4013303, 46.1466332]
+    ]
+  }
+}

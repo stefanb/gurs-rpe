@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162552544",
+    "SIFRA": 95,
+    "NAZIV": "Framska ulica",
+    "NAZIV_KRATKO": "Framska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200095
+  },
+  "bbox": [15.6463904, 46.54605, 15.6469078, 46.5475099],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6469078, 46.5475099],
+      [15.6468686, 46.5474962],
+      [15.6468079, 46.5474549],
+      [15.6464686, 46.5467885],
+      [15.6463904, 46.54605]
+    ]
+  }
+}

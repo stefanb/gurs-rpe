@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243065185",
+    "SIFRA": 1590,
+    "NAZIV": "Podhod Bežigrajska vrata",
+    "NAZIV_KRATKO": "Podhod Bežigrajska vrata",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111590
+  },
+  "bbox": [14.5122908, 46.057472, 14.5132798, 46.060572],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5122908, 46.057472],
+      [14.5124721, 46.0576451],
+      [14.5129802, 46.0581302],
+      [14.5129465, 46.0596436],
+      [14.5129689, 46.0597565],
+      [14.5130331, 46.0600789],
+      [14.5132798, 46.060572]
+    ]
+  }
+}

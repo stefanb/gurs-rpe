@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161901106",
+    "SIFRA": 76,
+    "NAZIV": "Ulica Emilia Driolia",
+    "NAZIV_KRATKO": "Ulica Emilia Driolia",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Emilio Drioli",
+    "SESTAVLJENA_SIFRA": 400040076
+  },
+  "bbox": [13.6584716, 45.5291725, 13.6611106, 45.529837],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6611106, 45.529837],
+      [13.6584716, 45.5291725]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162625365",
+    "SIFRA": 2,
+    "NAZIV": "Apostlova ulica",
+    "NAZIV_KRATKO": "Apostlova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270002
+  },
+  "bbox": [15.5894522, 46.5471943, 15.591111, 46.5473425],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.591111, 46.5471943],
+      [15.5894522, 46.5473425]
+    ]
+  }
+}

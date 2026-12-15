@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162405321",
+    "SIFRA": 1,
+    "NAZIV": "Bevkova ulica",
+    "NAZIV_KRATKO": "Bevkova ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101334831",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130750001
+  },
+  "bbox": [15.6543607, 46.3946784, 15.6557618, 46.3957369],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6557618, 46.3946784],
+      [15.6543607, 46.3957369]
+    ]
+  }
+}

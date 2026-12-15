@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162206802",
+    "SIFRA": 21,
+    "NAZIV": "Kocljeva ulica",
+    "NAZIV_KRATKO": "Kocljeva ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060021
+  },
+  "bbox": [16.1633058, 46.658921, 16.163567, 46.661205],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.163567, 46.661205],
+      [16.1635362, 46.6610046],
+      [16.1634892, 46.6604639],
+      [16.1633058, 46.658921]
+    ]
+  }
+}

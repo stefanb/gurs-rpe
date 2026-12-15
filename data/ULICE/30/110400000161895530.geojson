@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161895530",
+    "SIFRA": 51,
+    "NAZIV": "Premrlova ulica",
+    "NAZIV_KRATKO": "Premrlova ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Janko Premrl-Vojko",
+    "SESTAVLJENA_SIFRA": 400040051
+  },
+  "bbox": [13.6613002, 45.5388198, 13.661902, 45.5396826],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6613002, 45.5388198],
+      [13.6613867, 45.5388964],
+      [13.661902, 45.5396826]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000160881457",
+    "SIFRA": 23,
+    "NAZIV": "Ulica ilegalcev",
+    "NAZIV_KRATKO": "Ulica ilegalcev",
+    "EID_OBCINA": "110200000110280554",
+    "EID_NASELJE": "110300000101064511",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 990150023
+  },
+  "bbox": [15.174391, 46.0624668, 15.1755236, 46.0637226],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1755236, 46.0637226],
+      [15.1747062, 46.0632343],
+      [15.1746031, 46.0629969],
+      [15.1745343, 46.0628189],
+      [15.1744769, 46.0626606],
+      [15.174391, 46.0624668]
+    ]
+  }
+}

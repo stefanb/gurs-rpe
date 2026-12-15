@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162156940",
+    "SIFRA": 1081,
+    "NAZIV": "Soussenska ulica",
+    "NAZIV_KRATKO": "Soussenska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111081
+  },
+  "bbox": [14.5171209, 46.0317138, 14.5207744, 46.0335805],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5171209, 46.0335805],
+      [14.5171336, 46.0335736],
+      [14.5181931, 46.0330083],
+      [14.5191847, 46.0325166],
+      [14.5203878, 46.0319095],
+      [14.5207744, 46.0317138]
+    ]
+  }
+}

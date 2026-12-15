@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162558665",
+    "SIFRA": 151,
+    "NAZIV": "Jadranska cesta",
+    "NAZIV_KRATKO": "Jadranska cesta",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200151
+  },
+  "bbox": [15.6425791, 46.5354784, 15.6466961, 46.5441843],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6466961, 46.5441843],
+      [15.6447549, 46.54008],
+      [15.6425791, 46.5354784]
+    ]
+  }
+}

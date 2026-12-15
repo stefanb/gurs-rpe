@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162027547",
+    "SIFRA": 1381,
+    "NAZIV": "Vodmatski trg",
+    "NAZIV_KRATKO": "Vodmatski trg",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111381
+  },
+  "bbox": [14.5249676, 46.0550753, 14.5255458, 46.0553192],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5249676, 46.0553192],
+      [14.5255458, 46.0550753]
+    ]
+  }
+}

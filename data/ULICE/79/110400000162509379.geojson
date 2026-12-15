@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162509379",
+    "SIFRA": 68,
+    "NAZIV": "V zatišju",
+    "NAZIV_KRATKO": "V zatišju",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190068
+  },
+  "bbox": [14.2946526, 45.9704441, 14.2958594, 45.971257],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2958594, 45.9704441],
+      [14.295851, 45.9704497],
+      [14.295401, 45.9707535],
+      [14.2946526, 45.971257]
+    ]
+  }
+}

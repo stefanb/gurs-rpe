@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162222759",
+    "SIFRA": 15,
+    "NAZIV": "Vogrinki",
+    "NAZIV_KRATKO": "Vogrinki",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090015
+  },
+  "bbox": [13.6759832, 46.1600285, 13.6760175, 46.1600289],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6759832, 46.1600285],
+      [13.6760175, 46.1600289]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000190325822",
+    "SIFRA": 97,
+    "NAZIV": "Ulica dr. Jožeta Pučnika",
+    "NAZIV_KRATKO": "Ulica dr. Jožeta Pučnika",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870097
+  },
+  "bbox": [15.5673496, 46.3896127, 15.5714175, 46.3914731],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5714175, 46.3896127],
+      [15.5673496, 46.3914731]
+    ]
+  }
+}

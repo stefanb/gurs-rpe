@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162626256",
+    "SIFRA": 13,
+    "NAZIV": "Mirkova ulica",
+    "NAZIV_KRATKO": "Mirkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101478083",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700270013
+  },
+  "bbox": [15.5925743, 46.5458851, 15.5932175, 46.5461253],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5932175, 46.5458851],
+      [15.5925743, 46.5461253]
+    ]
+  }
+}

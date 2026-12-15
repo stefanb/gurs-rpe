@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162161940",
+    "SIFRA": 1,
+    "NAZIV": "Ahlinova ulica",
+    "NAZIV_KRATKO": "Ahlinova ulica",
+    "EID_OBCINA": "110200000110275042",
+    "EID_NASELJE": "110300000101128936",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1230150001
+  },
+  "bbox": [14.5659105, 45.9851226, 14.5688465, 45.9865184],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5688465, 45.9851226],
+      [14.568093, 45.9854742],
+      [14.5674412, 45.9857989],
+      [14.5659105, 45.9865184]
+    ]
+  }
+}

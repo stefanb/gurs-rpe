@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165797187",
+    "SIFRA": 49,
+    "NAZIV": "Ulica Ivana Minattija",
+    "NAZIV_KRATKO": "Ulica Ivana Minattija",
+    "EID_OBCINA": "110200000110274078",
+    "EID_NASELJE": "110300000101346926",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1140360049
+  },
+  "bbox": [15.4321159, 46.3387209, 15.4333941, 46.3388332],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4321159, 46.3387209],
+      [15.4321388, 46.3387243],
+      [15.4324422, 46.3387696],
+      [15.4326935, 46.3388186],
+      [15.4331145, 46.338809],
+      [15.4333164, 46.3388122],
+      [15.4333941, 46.3388332]
+    ]
+  }
+}

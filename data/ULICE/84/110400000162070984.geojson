@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162070984",
+    "SIFRA": 880,
+    "NAZIV": "Porentova ulica",
+    "NAZIV_KRATKO": "Porentova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110880
+  },
+  "bbox": [14.4780641, 46.0724612, 14.4797065, 46.072786],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4780641, 46.072786],
+      [14.4794551, 46.0725125],
+      [14.4797034, 46.0724618],
+      [14.4797065, 46.0724612]
+    ]
+  }
+}

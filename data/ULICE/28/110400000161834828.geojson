@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161834828",
+    "SIFRA": 7,
+    "NAZIV": "Masarykova ulica",
+    "NAZIV_KRATKO": "Masarykova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100915432",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230310007
+  },
+  "bbox": [14.5898506, 46.1445893, 14.5921912, 46.1449731],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5898506, 46.1445893],
+      [14.5900529, 46.1446075],
+      [14.5910135, 46.1447813],
+      [14.5916754, 46.1449011],
+      [14.5921912, 46.1449731]
+    ]
+  }
+}

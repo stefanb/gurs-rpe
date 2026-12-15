@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165687750",
+    "SIFRA": 12,
+    "NAZIV": "Ulica Dr. Lautnerja",
+    "NAZIV_KRATKO": "Ulica Dr. Lautnerja",
+    "EID_OBCINA": "110200000110274078",
+    "EID_NASELJE": "110300000101344632",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1140210012
+  },
+  "bbox": [15.5013098, 46.300972, 15.5022015, 46.302787],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5013794, 46.302787],
+      [15.5013636, 46.302079],
+      [15.5013098, 46.3013387],
+      [15.5015967, 46.3012202],
+      [15.5019506, 46.3010773],
+      [15.5022015, 46.300972]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243171454",
+    "SIFRA": 7,
+    "NAZIV": "Svetla ulica",
+    "NAZIV_KRATKO": "Svetla ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101474686",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690020007
+  },
+  "bbox": [15.712201, 46.461351, 15.7130709, 46.4619975],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.712201, 46.4619975],
+      [15.7130709, 46.461351]
+    ]
+  }
+}

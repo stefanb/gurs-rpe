@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162062700",
+    "SIFRA": 170,
+    "NAZIV": "Čepelnikova ulica",
+    "NAZIV_KRATKO": "Čepelnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110170
+  },
+  "bbox": [14.4779566, 46.068421, 14.4795241, 46.0688736],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4779566, 46.0688736],
+      [14.4779831, 46.068866],
+      [14.4795241, 46.068421]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162168440",
+    "SIFRA": 28,
+    "NAZIV": "Postružnikova ulica",
+    "NAZIV_KRATKO": "Postružnikova ulica",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340028
+  },
+  "bbox": [16.1950105, 46.5171698, 16.1974773, 46.5179734],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1974773, 46.5171698],
+      [16.1963388, 46.5174807],
+      [16.195901, 46.5176042],
+      [16.1951183, 46.5178656],
+      [16.1950105, 46.5179734]
+    ]
+  }
+}

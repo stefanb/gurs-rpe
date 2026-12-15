@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161905354",
+    "SIFRA": 9,
+    "NAZIV": "Kratka ulica",
+    "NAZIV_KRATKO": "Kratka ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo Corto",
+    "SESTAVLJENA_SIFRA": 400050009
+  },
+  "bbox": [13.6523282, 45.5265707, 13.6530706, 45.526801],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6530706, 45.5265707],
+      [13.6530664, 45.5265721],
+      [13.6523282, 45.526801]
+    ]
+  }
+}

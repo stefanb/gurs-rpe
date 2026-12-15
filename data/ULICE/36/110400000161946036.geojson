@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161946036",
+    "SIFRA": 1,
+    "NAZIV": "Bertokova ulica",
+    "NAZIV_KRATKO": "Bertokova ulica",
+    "EID_OBCINA": "110200000240635263",
+    "EID_NASELJE": "110300000101013104",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Danjel Bertok-Churchill",
+    "SESTAVLJENA_SIFRA": 2130010001
+  },
+  "bbox": [13.7376364, 45.5773026, 13.7384102, 45.5786884],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7376364, 45.5773026],
+      [13.7381867, 45.5783417],
+      [13.7384102, 45.5786884]
+    ]
+  }
+}

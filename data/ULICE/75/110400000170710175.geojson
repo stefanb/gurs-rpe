@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000170710175",
+    "SIFRA": 30,
+    "NAZIV": "Šantoma",
+    "NAZIV_KRATKO": "Šantoma",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101024051",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "San Tomá",
+    "SESTAVLJENA_SIFRA": 500700030
+  },
+  "bbox": [13.7715337, 45.536856, 13.7724559, 45.5375439],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7724559, 45.5375439],
+      [13.7724503, 45.536856],
+      [13.7715337, 45.5368678]
+    ]
+  }
+}

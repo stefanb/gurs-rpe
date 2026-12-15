@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162539442",
+    "SIFRA": 10,
+    "NAZIV": "Na kosmate",
+    "NAZIV_KRATKO": "Na kosmate",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180010
+  },
+  "bbox": [15.5849581, 46.5520683, 15.5871223, 46.5527228],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5849581, 46.5520683],
+      [15.5871223, 46.5527228]
+    ]
+  }
+}

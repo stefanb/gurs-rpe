@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243112797",
+    "SIFRA": 39,
+    "NAZIV": "Trg slovenske osamosvojitve",
+    "NAZIV_KRATKO": "Trg slovenske osamosvojitve",
+    "EID_OBCINA": "110200000110267965",
+    "EID_NASELJE": "110300000101480733",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 260050039
+  },
+  "bbox": [15.7546466, 46.5005776, 15.7549311, 46.5007636],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7548188, 46.5007618],
+      [15.7549311, 46.5007601],
+      [15.7547876, 46.5005776],
+      [15.7546466, 46.5007636],
+      [15.7548188, 46.5007618]
+    ]
+  }
+}

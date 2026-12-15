@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000195689628",
+    "SIFRA": 43,
+    "NAZIV": "Ulica Milana Klemenčiča",
+    "NAZIV_KRATKO": "Ulica Milana Klemenčiča",
+    "EID_OBCINA": "110200000110265167",
+    "EID_NASELJE": "110300000100839319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 10010043
+  },
+  "bbox": [13.9126303, 45.8806559, 13.9164973, 45.8833412],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9126303, 45.8833412],
+      [13.9144023, 45.8819574],
+      [13.9153142, 45.8813932],
+      [13.9164973, 45.8806559]
+    ]
+  }
+}

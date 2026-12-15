@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162095031",
+    "SIFRA": 1489,
+    "NAZIV": "Žerjalova ulica",
+    "NAZIV_KRATKO": "Žerjalova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111489
+  },
+  "bbox": [14.4628011, 46.110882, 14.4644243, 46.110951],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4644243, 46.110882],
+      [14.464424, 46.1108821],
+      [14.4636156, 46.1109083],
+      [14.4628011, 46.110951]
+    ]
+  }
+}

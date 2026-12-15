@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162149903",
+    "SIFRA": 830,
+    "NAZIV": "Pod vrbami",
+    "NAZIV_KRATKO": "Pod vrbami",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110830
+  },
+  "bbox": [14.4860494, 46.0322468, 14.4862263, 46.0334711],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4862263, 46.0322468],
+      [14.4862261, 46.0322491],
+      [14.4860494, 46.0334711]
+    ]
+  }
+}

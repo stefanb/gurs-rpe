@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162028784",
+    "SIFRA": 1436,
+    "NAZIV": "Za čreslom",
+    "NAZIV_KRATKO": "Za čreslom",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111436
+  },
+  "bbox": [14.507762, 46.0518483, 14.5079729, 46.0521086],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.507762, 46.0521086],
+      [14.5079729, 46.0518483]
+    ]
+  }
+}

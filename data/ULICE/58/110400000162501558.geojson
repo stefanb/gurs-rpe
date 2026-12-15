@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162501558",
+    "SIFRA": 14,
+    "NAZIV": "Stranska cesta",
+    "NAZIV_KRATKO": "Stranska cesta",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453334",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400180014
+  },
+  "bbox": [14.3009176, 45.9650733, 14.3019218, 45.9652923],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3009176, 45.9650733],
+      [14.3012531, 45.9651418],
+      [14.3019218, 45.9652923]
+    ]
+  }
+}

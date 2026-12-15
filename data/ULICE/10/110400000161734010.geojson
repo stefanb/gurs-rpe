@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161734010",
+    "SIFRA": 15,
+    "NAZIV": "Na Produ",
+    "NAZIV_KRATKO": "Na Produ",
+    "EID_OBCINA": "110200000110276362",
+    "EID_NASELJE": "110300000100844822",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1360180015
+  },
+  "bbox": [13.9558937, 45.8475363, 13.958129, 45.848016],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.958129, 45.848016],
+      [13.9576425, 45.8478649],
+      [13.9568551, 45.8477209],
+      [13.9558937, 45.8475363]
+    ]
+  }
+}

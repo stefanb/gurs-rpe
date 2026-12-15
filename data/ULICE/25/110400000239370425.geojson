@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239370425",
+    "SIFRA": 2,
+    "NAZIV": "Cvetlična pot",
+    "NAZIV_KRATKO": "Cvetlična pot",
+    "EID_OBCINA": "110200000214277720",
+    "EID_NASELJE": "110300000101116501",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1620010002
+  },
+  "bbox": [14.2939286, 46.021018, 14.2942403, 46.0217417],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2939286, 46.0217417],
+      [14.2940262, 46.0214797],
+      [14.2942403, 46.021018]
+    ]
+  }
+}

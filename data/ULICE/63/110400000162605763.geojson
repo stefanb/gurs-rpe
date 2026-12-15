@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162605763",
+    "SIFRA": 572,
+    "NAZIV": "Ulica Karla Glaserja",
+    "NAZIV_KRATKO": "Ulica Karla Glaserja",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200572
+  },
+  "bbox": [15.6310002, 46.5413233, 15.631528, 46.5418463],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6312473, 46.5413233],
+      [15.631528, 46.5416046],
+      [15.6310002, 46.5418463]
+    ]
+  }
+}

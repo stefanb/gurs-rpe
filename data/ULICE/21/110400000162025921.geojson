@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162025921",
+    "SIFRA": 1209,
+    "NAZIV": "Trg narodnih herojev",
+    "NAZIV_KRATKO": "Trg narodnih herojev",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111209
+  },
+  "bbox": [14.5002888, 46.051812, 14.5003562, 46.0518477],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5002888, 46.051812],
+      [14.5003562, 46.0518477]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162256906",
+    "SIFRA": 105,
+    "NAZIV": "Resslova ulica",
+    "NAZIV_KRATKO": "Resslova ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320105
+  },
+  "bbox": [15.1693531, 45.7996964, 15.1704426, 45.8010068],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1693531, 45.8010068],
+      [15.1694001, 45.8008429],
+      [15.1696404, 45.8005717],
+      [15.1700026, 45.8001816],
+      [15.1704426, 45.7996964]
+    ]
+  }
+}

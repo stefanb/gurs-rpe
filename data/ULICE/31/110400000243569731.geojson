@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243569731",
+    "SIFRA": 1603,
+    "NAZIV": "Hieronimova ulica",
+    "NAZIV_KRATKO": "Hieronimova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111603
+  },
+  "bbox": [14.4540659, 46.0460603, 14.5025918, 46.0802755],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.5025918, 46.0470672],
+        [14.5025918, 46.0470655],
+        [14.5025764, 46.0460616],
+        [14.5025764, 46.0460603]
+      ],
+      [
+        [14.4540663, 46.0802745],
+        [14.4540659, 46.0802755]
+      ]
+    ]
+  }
+}

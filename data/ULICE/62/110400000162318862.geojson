@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162318862",
+    "SIFRA": 144,
+    "NAZIV": "Toplakova ulica",
+    "NAZIV_KRATKO": "Toplakova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160144
+  },
+  "bbox": [15.8546157, 46.4004021, 15.8564162, 46.4014554],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8546157, 46.4014554],
+      [15.8554004, 46.4009899],
+      [15.8564162, 46.4004021]
+    ]
+  }
+}

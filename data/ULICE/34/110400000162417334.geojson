@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162417334",
+    "SIFRA": 12,
+    "NAZIV": "Lampretova ulica",
+    "NAZIV_KRATKO": "Lampretova ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101340135",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1131230012
+  },
+  "bbox": [15.626084, 46.4274018, 15.6272412, 46.4274377],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.626084, 46.4274018],
+      [15.6260983, 46.4274022],
+      [15.6272412, 46.4274377]
+    ]
+  }
+}

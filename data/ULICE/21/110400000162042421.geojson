@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162042421",
+    "SIFRA": 23,
+    "NAZIV": "Avgustinčičeva ulica",
+    "NAZIV_KRATKO": "Avgustinčičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110023
+  },
+  "bbox": [14.5973196, 46.0493892, 14.5973279, 46.0512732],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5973245, 46.0493892],
+      [14.5973223, 46.0496901],
+      [14.5973279, 46.0501115],
+      [14.5973241, 46.0506352],
+      [14.5973196, 46.0512731],
+      [14.5973196, 46.0512732]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162571502",
+    "SIFRA": 265,
+    "NAZIV": "Majarjeva ulica",
+    "NAZIV_KRATKO": "Majarjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200265
+  },
+  "bbox": [15.633849, 46.5401658, 15.6370963, 46.541146],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.633849, 46.541146],
+        [15.6353745, 46.540685]
+      ],
+      [
+        [15.6353745, 46.540685],
+        [15.6370963, 46.5401658]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162101961",
+    "SIFRA": 1376,
+    "NAZIV": "Vipotnikova ulica",
+    "NAZIV_KRATKO": "Vipotnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111376
+  },
+  "bbox": [14.4723008, 46.1194836, 14.4726055, 46.1211043],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4726055, 46.1211043],
+      [14.4725378, 46.1208456],
+      [14.4724965, 46.1206864],
+      [14.4724428, 46.1203385],
+      [14.4723824, 46.119926],
+      [14.4723008, 46.1194836]
+    ]
+  }
+}

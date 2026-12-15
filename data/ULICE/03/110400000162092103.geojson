@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162092103",
+    "SIFRA": 1216,
+    "NAZIV": "Trnovčeva ulica",
+    "NAZIV_KRATKO": "Trnovčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111216
+  },
+  "bbox": [14.4662355, 46.111437, 14.4667725, 46.1127164],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4662355, 46.1127164],
+      [14.4664445, 46.1122467],
+      [14.4666855, 46.1116816],
+      [14.4667725, 46.111437]
+    ]
+  }
+}

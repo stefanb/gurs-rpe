@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162488608",
+    "SIFRA": 90,
+    "NAZIV": "Toledova ulica",
+    "NAZIV_KRATKO": "Toledova ulica",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240090
+  },
+  "bbox": [15.0868644, 46.3657647, 15.0869599, 46.3669552],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0869599, 46.3669552],
+      [15.0868644, 46.3657647]
+    ]
+  }
+}

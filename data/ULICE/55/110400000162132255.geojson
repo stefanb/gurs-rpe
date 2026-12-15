@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162132255",
+    "SIFRA": 687,
+    "NAZIV": "Nahlikova ulica",
+    "NAZIV_KRATKO": "Nahlikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110687
+  },
+  "bbox": [14.4782618, 46.0441577, 14.4800641, 46.0447682],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4800641, 46.0447682],
+      [14.4793132, 46.0445184],
+      [14.4787777, 46.0443334],
+      [14.4782618, 46.0441577]
+    ]
+  }
+}

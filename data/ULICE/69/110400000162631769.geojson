@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162631769",
+    "SIFRA": 9,
+    "NAZIV": "Ličarska ulica",
+    "NAZIV_KRATKO": "Ličarska ulica",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479131",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600080009
+  },
+  "bbox": [15.6565371, 46.4670075, 15.6565597, 46.4680699],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6565597, 46.4680699],
+      [15.6565371, 46.4670075]
+    ]
+  }
+}

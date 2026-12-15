@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162141165",
+    "SIFRA": 1179,
+    "NAZIV": "Tesna ulica",
+    "NAZIV_KRATKO": "Tesna ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111179
+  },
+  "bbox": [14.480582, 46.0437321, 14.481572, 46.0439734],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.481572, 46.0439734],
+      [14.4815637, 46.0439712],
+      [14.4807206, 46.0437473],
+      [14.480582, 46.0437321]
+    ]
+  }
+}

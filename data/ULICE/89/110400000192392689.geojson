@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192392689",
+    "SIFRA": 5,
+    "NAZIV": "Marof",
+    "NAZIV_KRATKO": "Marof",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101079386",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Major",
+    "SESTAVLJENA_SIFRA": 590100005
+  },
+  "bbox": [16.4103407, 46.5501412, 16.4121994, 46.551227],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4103407, 46.551227],
+      [16.411098, 46.5509899],
+      [16.4121994, 46.5506716],
+      [16.4118051, 46.5501412]
+    ]
+  }
+}

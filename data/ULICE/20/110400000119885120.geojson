@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000119885120",
+    "SIFRA": 19,
+    "NAZIV": "Prade - cesta XIII",
+    "NAZIV_KRATKO": "Prade - cesta XIII",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101024051",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Prade - Strada XIII",
+    "SESTAVLJENA_SIFRA": 500700019
+  },
+  "bbox": [13.7758412, 45.538691, 13.7760198, 45.5397331],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7758412, 45.538691],
+      [13.7758416, 45.5386924],
+      [13.7760198, 45.5397331]
+    ]
+  }
+}

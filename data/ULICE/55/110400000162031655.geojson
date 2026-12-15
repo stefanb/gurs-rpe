@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162031655",
+    "SIFRA": 32,
+    "NAZIV": "Bavdkova ulica",
+    "NAZIV_KRATKO": "Bavdkova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110032
+  },
+  "bbox": [14.5320549, 46.0612083, 14.5336914, 46.0634062],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5320549, 46.0634062],
+      [14.5322358, 46.0631305],
+      [14.5328281, 46.062352],
+      [14.53328, 46.061725],
+      [14.5336012, 46.0613185],
+      [14.5336914, 46.0612083]
+    ]
+  }
+}

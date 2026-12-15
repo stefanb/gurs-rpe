@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161985950",
+    "SIFRA": 575,
+    "NAZIV": "Lužiško-srbska ulica",
+    "NAZIV_KRATKO": "Lužiško-srbska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110575
+  },
+  "bbox": [14.5164834, 46.0695231, 14.5177074, 46.0699935],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5177074, 46.0695231],
+      [14.5175963, 46.0695643],
+      [14.5166033, 46.0699345],
+      [14.5164834, 46.0699935]
+    ]
+  }
+}

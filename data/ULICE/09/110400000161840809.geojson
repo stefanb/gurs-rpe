@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161840809",
+    "SIFRA": 24,
+    "NAZIV": "Peske",
+    "NAZIV_KRATKO": "Peske",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010024
+  },
+  "bbox": [14.5459911, 46.1212685, 14.5476401, 46.1234686],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5459911, 46.1212685],
+      [14.5470934, 46.1227431],
+      [14.5474275, 46.1231854],
+      [14.5476401, 46.1234686]
+    ]
+  }
+}

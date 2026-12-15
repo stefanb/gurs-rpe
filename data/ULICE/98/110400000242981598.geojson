@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242981598",
+    "SIFRA": 23,
+    "NAZIV": "Cesta v Miklavž",
+    "NAZIV_KRATKO": "Cesta v Miklavž",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101480063",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690040023
+  },
+  "bbox": [15.6936311, 46.4893445, 15.6990333, 46.4906641],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6936311, 46.4893445],
+      [15.6936323, 46.4893447],
+      [15.6990333, 46.4906641]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162506789",
+    "SIFRA": 34,
+    "NAZIV": "Ob Beli",
+    "NAZIV_KRATKO": "Ob Beli",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190034
+  },
+  "bbox": [14.288642, 45.9647971, 14.2887235, 45.9657689],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2887235, 45.9647971],
+      [14.288642, 45.9657689]
+    ]
+  }
+}

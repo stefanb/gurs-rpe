@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161941409",
+    "SIFRA": 43,
+    "NAZIV": "Samova ulica",
+    "NAZIV_KRATKO": "Samova ulica",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470043
+  },
+  "bbox": [14.8624945, 45.6310023, 14.863516, 45.6313936],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.863516, 45.6313936],
+      [14.8627891, 45.6311712],
+      [14.8626931, 45.631123],
+      [14.8624945, 45.6310023]
+    ]
+  }
+}

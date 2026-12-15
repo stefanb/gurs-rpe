@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243243972",
+    "SIFRA": 1595,
+    "NAZIV": "Džamijska ulica",
+    "NAZIV_KRATKO": "Džamijska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111595
+  },
+  "bbox": [14.5019209, 46.0600764, 14.5041248, 46.0611307],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5041248, 46.0608337],
+      [14.5028425, 46.0611307],
+      [14.5022298, 46.0600764],
+      [14.5019209, 46.0600781]
+    ]
+  }
+}

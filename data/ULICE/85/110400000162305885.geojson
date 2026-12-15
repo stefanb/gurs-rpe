@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162305885",
+    "SIFRA": 42,
+    "NAZIV": "Štihova ulica",
+    "NAZIV_KRATKO": "Štihova ulica",
+    "EID_OBCINA": "110200000110272296",
+    "EID_NASELJE": "110300000101234882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 940210042
+  },
+  "bbox": [14.2164955, 45.7679213, 14.2177337, 45.768506],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.217618, 45.7679737],
+        [14.2164955, 45.768506]
+      ],
+      [
+        [14.2176188, 45.7679715],
+        [14.2177337, 45.7679213]
+      ]
+    ]
+  }
+}

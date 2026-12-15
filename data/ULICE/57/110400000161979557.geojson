@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161979557",
+    "SIFRA": 94,
+    "NAZIV": "Carja Dušana ulica",
+    "NAZIV_KRATKO": "Carja Dušana ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-11-15",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110094
+  },
+  "bbox": [14.5154039, 46.0651141, 14.5165999, 46.0659435],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5154039, 46.0651141],
+      [14.5156784, 46.0653007],
+      [14.5156893, 46.0653082],
+      [14.5160705, 46.0655703],
+      [14.5164626, 46.0658467],
+      [14.5165999, 46.0659435]
+    ]
+  }
+}

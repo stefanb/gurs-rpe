@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161989515",
+    "SIFRA": 978,
+    "NAZIV": "Ravbarjeva ulica",
+    "NAZIV_KRATKO": "Ravbarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110978
+  },
+  "bbox": [14.50611, 46.0655692, 14.5069983, 46.0672239],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5069983, 46.0655692],
+      [14.5069575, 46.0656933],
+      [14.5066483, 46.0662802],
+      [14.5064526, 46.0666517],
+      [14.5061705, 46.0671205],
+      [14.50611, 46.0672239]
+    ]
+  }
+}

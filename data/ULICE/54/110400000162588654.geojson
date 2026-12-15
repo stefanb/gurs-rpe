@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162588654",
+    "SIFRA": 416,
+    "NAZIV": "Puškinova ulica",
+    "NAZIV_KRATKO": "Puškinova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200416
+  },
+  "bbox": [15.6422619, 46.5510935, 15.642786, 46.552164],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.642786, 46.552164],
+      [15.6422619, 46.5510935]
+    ]
+  }
+}

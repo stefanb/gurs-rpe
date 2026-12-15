@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152105",
+    "SIFRA": 454,
+    "NAZIV": "Koleševa ulica",
+    "NAZIV_KRATKO": "Koleševa ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110454
+  },
+  "bbox": [14.5045148, 46.0338419, 14.5050554, 46.035306],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5045148, 46.035306],
+      [14.5045174, 46.0352992],
+      [14.5047118, 46.0347949],
+      [14.5048874, 46.0343035],
+      [14.5050554, 46.0338419]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162616455",
+    "SIFRA": 670,
+    "NAZIV": "Zrinjskega ulica",
+    "NAZIV_KRATKO": "Zrinjskega ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200670
+  },
+  "bbox": [15.6211134, 46.5544063, 15.6244907, 46.5558323],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6244907, 46.5544063],
+      [15.6211134, 46.5558323]
+    ]
+  }
+}

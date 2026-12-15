@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162541349",
+    "SIFRA": 27,
+    "NAZIV": "Vornikova ulica",
+    "NAZIV_KRATKO": "Vornikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180027
+  },
+  "bbox": [15.58234, 46.5590084, 15.5826011, 46.5606027],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5826011, 46.5590084],
+      [15.5825836, 46.5591964],
+      [15.5825605, 46.5593576],
+      [15.5825152, 46.5596081],
+      [15.58234, 46.5606027]
+    ]
+  }
+}

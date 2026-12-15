@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162120169",
+    "SIFRA": 59,
+    "NAZIV": "Bobenčkova ulica",
+    "NAZIV_KRATKO": "Bobenčkova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110059
+  },
+  "bbox": [14.4839921, 46.0445164, 14.4848303, 46.0456908],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4848303, 46.0445164],
+      [14.4845341, 46.0449277],
+      [14.4844453, 46.045048],
+      [14.4842306, 46.045339],
+      [14.4839921, 46.0456908]
+    ]
+  }
+}

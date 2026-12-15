@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243174474",
+    "SIFRA": 35,
+    "NAZIV": "Ulica Antona Murka",
+    "NAZIV_KRATKO": "Ulica Antona Murka",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480659",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600120035
+  },
+  "bbox": [15.6416596, 46.4957455, 15.6430207, 46.4969716],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6416596, 46.4967369],
+      [15.6420265, 46.496945],
+      [15.6420789, 46.4969716],
+      [15.6430207, 46.4957455]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162084266",
+    "SIFRA": 511,
+    "NAZIV": "Krmeljeva ulica",
+    "NAZIV_KRATKO": "Krmeljeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110511
+  },
+  "bbox": [14.4573818, 46.1025441, 14.4581955, 46.1032878],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4581955, 46.1032878],
+      [14.458008, 46.1031072],
+      [14.4576133, 46.102756],
+      [14.4573818, 46.1025441]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162016698",
+    "SIFRA": 521,
+    "NAZIV": "Kumanovska ulica",
+    "NAZIV_KRATKO": "Kumanovska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110521
+  },
+  "bbox": [14.5161355, 46.0460713, 14.5164665, 46.0468052],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5164665, 46.0468052],
+      [14.5162427, 46.0462929],
+      [14.5161355, 46.0460713]
+    ]
+  }
+}

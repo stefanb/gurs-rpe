@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162040649",
+    "SIFRA": 725,
+    "NAZIV": "Nusdorferjeva ulica",
+    "NAZIV_KRATKO": "Nusdorferjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110725
+  },
+  "bbox": [14.5454121, 46.0493729, 14.5469406, 46.0496622],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5454121, 46.0496622],
+      [14.5469382, 46.0496617],
+      [14.5469406, 46.0493729]
+    ]
+  }
+}

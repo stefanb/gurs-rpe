@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161973279",
+    "SIFRA": 16,
+    "NAZIV": "Ulica ob Črncu",
+    "NAZIV_KRATKO": "Ulica ob Črncu",
+    "EID_OBCINA": "110200000110271645",
+    "EID_NASELJE": "110300000101081010",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 860010016
+  },
+  "bbox": [16.2681208, 46.5825458, 16.2707476, 46.583865],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2707476, 46.5825458],
+      [16.2704853, 46.582691],
+      [16.2699979, 46.5829327],
+      [16.2694617, 46.5831846],
+      [16.2681208, 46.583865]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162600707",
+    "SIFRA": 527,
+    "NAZIV": "Trg Miloša Zidanška",
+    "NAZIV_KRATKO": "Trg Miloša Zidanška",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200527
+  },
+  "bbox": [15.6437818, 46.5491413, 15.6455236, 46.5496041],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6437818, 46.5496041],
+      [15.6442065, 46.549489],
+      [15.6443585, 46.5494197],
+      [15.6445247, 46.5493621],
+      [15.6455236, 46.5491413]
+    ]
+  }
+}

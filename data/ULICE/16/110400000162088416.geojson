@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088416",
+    "SIFRA": 909,
+    "NAZIV": "Pot na Zduše",
+    "NAZIV_KRATKO": "Pot na Zduše",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110909
+  },
+  "bbox": [14.4644804, 46.1022117, 14.4662442, 46.1030411],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4644804, 46.1030411],
+      [14.4649073, 46.1028475],
+      [14.4654514, 46.1026035],
+      [14.4662442, 46.1022117]
+    ]
+  }
+}

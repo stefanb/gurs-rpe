@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162306008",
+    "SIFRA": 8,
+    "NAZIV": "Industrijska cesta",
+    "NAZIV_KRATKO": "Industrijska cesta",
+    "EID_OBCINA": "110200000110272296",
+    "EID_NASELJE": "110300000101234882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 940210008
+  },
+  "bbox": [14.192447, 45.7671162, 14.1976128, 45.7679461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.1976128, 45.7671162],
+      [14.1967421, 45.767257],
+      [14.1957917, 45.7674073],
+      [14.192447, 45.7679461]
+    ]
+  }
+}

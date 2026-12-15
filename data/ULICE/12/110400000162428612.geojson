@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162428612",
+    "SIFRA": 29,
+    "NAZIV": "Ulica Pohorskega bataljona",
+    "NAZIV_KRATKO": "Ulica Pohorskega bataljona",
+    "EID_OBCINA": "110200000110276875",
+    "EID_NASELJE": "110300000101349862",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1440200029
+  },
+  "bbox": [15.3843105, 46.3724237, 15.3875817, 46.3727284],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.3875817, 46.3727284],
+      [15.3871576, 46.3726347],
+      [15.3868373, 46.3725649],
+      [15.3863698, 46.3724736],
+      [15.3859987, 46.3724395],
+      [15.3854358, 46.3724237],
+      [15.3843105, 46.3724541]
+    ]
+  }
+}

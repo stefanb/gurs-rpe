@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161836799",
+    "SIFRA": 8,
+    "NAZIV": "Rožičeva ulica",
+    "NAZIV_KRATKO": "Rožičeva ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100917305",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230350008
+  },
+  "bbox": [14.5968445, 46.1546318, 14.5993018, 46.1550117],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5968445, 46.1546318],
+      [14.598636, 46.154916],
+      [14.5993018, 46.1550117]
+    ]
+  }
+}

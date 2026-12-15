@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161980134",
+    "SIFRA": 187,
+    "NAZIV": "Dečkova ulica",
+    "NAZIV_KRATKO": "Dečkova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110187
+  },
+  "bbox": [14.5205943, 46.0706512, 14.5222782, 46.0722801],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5205943, 46.0706512],
+      [14.5208901, 46.0709198],
+      [14.5216088, 46.0716277],
+      [14.5220417, 46.0720787],
+      [14.5222782, 46.0722801]
+    ]
+  }
+}

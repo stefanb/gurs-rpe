@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161769404",
+    "SIFRA": 219,
+    "NAZIV": "Ulica Anice Černejeve",
+    "NAZIV_KRATKO": "Ulica Anice Černejeve",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030219
+  },
+  "bbox": [15.2457735, 46.2322386, 15.2461917, 46.2327522],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2461917, 46.2327522],
+      [15.2461518, 46.2327168],
+      [15.2460152, 46.2325368],
+      [15.2459567, 46.232475],
+      [15.2457735, 46.2322386]
+    ]
+  }
+}

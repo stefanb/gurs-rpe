@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243471334",
+    "SIFRA": 728,
+    "NAZIV": "Ulica Ivana Jožefa Tomažiča",
+    "NAZIV_KRATKO": "Ulica Ivana Jožefa Tomažiča",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200728
+  },
+  "bbox": [15.6105687, 46.5541423, 15.6107048, 46.5553841],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6107048, 46.5541423],
+      [15.6105947, 46.5544073],
+      [15.6105687, 46.5546357],
+      [15.6105703, 46.5548633],
+      [15.6105721, 46.5551237],
+      [15.610574, 46.5553841]
+    ]
+  }
+}

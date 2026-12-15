@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162093507",
+    "SIFRA": 1308,
+    "NAZIV": "Ulica pregnancev",
+    "NAZIV_KRATKO": "Ulica pregnancev",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111308
+  },
+  "bbox": [14.4689582, 46.0947989, 14.4706572, 46.0956681],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4689582, 46.0947989],
+      [14.4695074, 46.0950664],
+      [14.4702271, 46.0954394],
+      [14.4706572, 46.0956681]
+    ]
+  }
+}

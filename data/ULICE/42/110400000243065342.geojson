@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243065342",
+    "SIFRA": 1591,
+    "NAZIV": "Gradiškova ulica",
+    "NAZIV_KRATKO": "Gradiškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111591
+  },
+  "bbox": [14.52279, 46.0512971, 14.5232204, 46.0528521],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.52279, 46.0528521],
+      [14.5227901, 46.0528516],
+      [14.5232204, 46.0512971]
+    ]
+  }
+}

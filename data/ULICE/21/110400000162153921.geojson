@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162153921",
+    "SIFRA": 1400,
+    "NAZIV": "Vrhniška ulica",
+    "NAZIV_KRATKO": "Vrhniška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111400
+  },
+  "bbox": [14.5031259, 46.0260041, 14.503393, 46.027181],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5031259, 46.027181],
+      [14.5031274, 46.0271744],
+      [14.503393, 46.0260041]
+    ]
+  }
+}

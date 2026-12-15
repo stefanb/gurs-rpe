@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000142809287",
+    "SIFRA": 8,
+    "NAZIV": "Pestotnikova ulica",
+    "NAZIV_KRATKO": "Pestotnikova ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101029019",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520190008
+  },
+  "bbox": [14.3485996, 46.2690473, 14.3508459, 46.2691723],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3508459, 46.2691723],
+      [14.3496419, 46.2691031],
+      [14.3490667, 46.2690812],
+      [14.3485996, 46.2690473]
+    ]
+  }
+}

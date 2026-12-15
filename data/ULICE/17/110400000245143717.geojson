@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143717",
+    "SIFRA": 8,
+    "NAZIV": "Vodna cesta",
+    "NAZIV_KRATKO": "Vodna cesta",
+    "EID_OBCINA": "110200000110272296",
+    "EID_NASELJE": "110300000101235004",
+    "DATUM_SYS": "2025-09-26",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 940230008
+  },
+  "bbox": [14.1885393, 45.7236052, 14.1900641, 45.7241938],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.1900641, 45.7241938],
+      [14.1885393, 45.7236052]
+    ]
+  }
+}

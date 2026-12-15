@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162575164",
+    "SIFRA": 298,
+    "NAZIV": "Močnikova ulica",
+    "NAZIV_KRATKO": "Močnikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200298
+  },
+  "bbox": [15.6513283, 46.5655381, 15.6515676, 46.5667479],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6515676, 46.5655381],
+      [15.6513952, 46.5656608],
+      [15.6513283, 46.5657607],
+      [15.6513552, 46.5663681],
+      [15.6513715, 46.5667479]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162238599",
+    "SIFRA": 17,
+    "NAZIV": "Ulica bratov Nemec",
+    "NAZIV_KRATKO": "Ulica bratov Nemec",
+    "EID_OBCINA": "110200000214279262",
+    "EID_NASELJE": "110300000101181661",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1830010017
+  },
+  "bbox": [13.6358302, 45.9323783, 13.6372588, 45.9330436],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6372588, 45.9323783],
+      [13.6358302, 45.9330436]
+    ]
+  }
+}

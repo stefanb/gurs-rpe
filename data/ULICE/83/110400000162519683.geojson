@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162519683",
+    "SIFRA": 40,
+    "NAZIV": "Šlandrov trg",
+    "NAZIV_KRATKO": "Šlandrov trg",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380040
+  },
+  "bbox": [15.1650119, 46.2514184, 15.1697155, 46.2519677],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1697155, 46.2514184],
+      [15.1675885, 46.2516627],
+      [15.166359, 46.2518117],
+      [15.1650119, 46.2519677]
+    ]
+  }
+}

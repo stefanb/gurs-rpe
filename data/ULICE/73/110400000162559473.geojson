@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162559473",
+    "SIFRA": 157,
+    "NAZIV": "Janševa ulica",
+    "NAZIV_KRATKO": "Janševa ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200157
+  },
+  "bbox": [15.6592537, 46.5365123, 15.6606983, 46.5380929],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6592537, 46.5365123],
+      [15.6594711, 46.5367503],
+      [15.6597141, 46.537016],
+      [15.6601127, 46.5374522],
+      [15.6606983, 46.5380929]
+    ]
+  }
+}

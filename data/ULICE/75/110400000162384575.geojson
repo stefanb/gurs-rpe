@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162384575",
+    "SIFRA": 37,
+    "NAZIV": "Repentaborska cesta",
+    "NAZIV_KRATKO": "Repentaborska cesta",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480037
+  },
+  "bbox": [13.8737192, 45.7093169, 13.8744793, 45.7107872],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8738081, 45.7093169],
+      [13.8737286, 45.7095677],
+      [13.8737192, 45.7095983],
+      [13.8737274, 45.709626],
+      [13.8744793, 45.7107872]
+    ]
+  }
+}

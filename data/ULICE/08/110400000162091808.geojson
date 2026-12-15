@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162091808",
+    "SIFRA": 1194,
+    "NAZIV": "Tometova ulica",
+    "NAZIV_KRATKO": "Tometova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111194
+  },
+  "bbox": [14.4530032, 46.1008969, 14.4539809, 46.1015701],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4539809, 46.1014213],
+      [14.4534535, 46.1015701],
+      [14.4530032, 46.1008969]
+    ]
+  }
+}

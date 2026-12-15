@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162504909",
+    "SIFRA": 67,
+    "NAZIV": "Usnjarska cesta",
+    "NAZIV_KRATKO": "Usnjarska cesta",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190067
+  },
+  "bbox": [14.296746, 45.9598472, 14.2978903, 45.9613636],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2978903, 45.9613636],
+      [14.2976012, 45.9609928],
+      [14.2972618, 45.960543],
+      [14.296746, 45.9598472]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162177789",
+    "SIFRA": 42,
+    "NAZIV": "Poštni vrt",
+    "NAZIV_KRATKO": "Poštni vrt",
+    "EID_OBCINA": "110200000110270597",
+    "EID_NASELJE": "110300000101141798",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 640090042
+  },
+  "bbox": [14.2243299, 45.9156066, 14.2276916, 45.9175001],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.2276916, 45.9175001],
+        [14.2265022, 45.9168369]
+      ],
+      [
+        [14.2265022, 45.9168369],
+        [14.2243299, 45.9156066]
+      ]
+    ]
+  }
+}

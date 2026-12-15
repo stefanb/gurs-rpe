@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162293933",
+    "SIFRA": 9,
+    "NAZIV": "Cesta rabskih žrtev",
+    "NAZIV_KRATKO": "Cesta rabskih žrtev",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Strada Vittime di Arbe",
+    "SESTAVLJENA_SIFRA": 900060009
+  },
+  "bbox": [13.571989, 45.5188366, 13.5720016, 45.5188457],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.571989, 45.5188366],
+      [13.5720016, 45.5188457]
+    ]
+  }
+}

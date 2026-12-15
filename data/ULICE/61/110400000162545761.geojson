@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162545761",
+    "SIFRA": 35,
+    "NAZIV": "Bolgarska ulica",
+    "NAZIV_KRATKO": "Bolgarska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200035
+  },
+  "bbox": [15.6573174, 46.5374641, 15.6585864, 46.5386676],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6573174, 46.5374641],
+      [15.6577384, 46.5378751],
+      [15.6585864, 46.5386676]
+    ]
+  }
+}

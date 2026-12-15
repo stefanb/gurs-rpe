@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161819605",
+    "SIFRA": 13,
+    "NAZIV": "Glavarjeva ulica",
+    "NAZIV_KRATKO": "Glavarjeva ulica",
+    "EID_OBCINA": "110200000110270910",
+    "EID_NASELJE": "110300000100911951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 720030013
+  },
+  "bbox": [14.5748673, 46.1672834, 14.5766095, 46.1676385],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5748673, 46.1672834],
+      [14.575253, 46.1676037],
+      [14.5753291, 46.1676381],
+      [14.5754221, 46.1676385],
+      [14.5766095, 46.1674265]
+    ]
+  }
+}

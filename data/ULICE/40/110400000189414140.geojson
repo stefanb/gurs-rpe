@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189414140",
+    "SIFRA": 689,
+    "NAZIV": "Minařikova ulica",
+    "NAZIV_KRATKO": "Minařikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200689
+  },
+  "bbox": [15.664493, 46.5316331, 15.6660518, 46.5329685],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.664493, 46.5316331],
+      [15.6660518, 46.5329685]
+    ]
+  }
+}

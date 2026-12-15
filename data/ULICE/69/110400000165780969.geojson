@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165780969",
+    "SIFRA": 38,
+    "NAZIV": "Kratka pot",
+    "NAZIV_KRATKO": "Kratka pot",
+    "EID_OBCINA": "110200000110276875",
+    "EID_NASELJE": "110300000101349862",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1440200038
+  },
+  "bbox": [15.3941023, 46.3659774, 15.394575, 46.366523],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.394575, 46.366523],
+      [15.3944261, 46.3663401],
+      [15.3942598, 46.3661512],
+      [15.3941023, 46.3659774]
+    ]
+  }
+}

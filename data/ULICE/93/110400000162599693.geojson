@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162599693",
+    "SIFRA": 516,
+    "NAZIV": "Tkalski prehod",
+    "NAZIV_KRATKO": "Tkalski prehod",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200516
+  },
+  "bbox": [15.6463986, 46.5579167, 15.6476392, 46.5585079],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6463986, 46.5585079],
+      [15.6467266, 46.5584714],
+      [15.6471602, 46.5584315],
+      [15.647158, 46.5579646],
+      [15.6476392, 46.5579167]
+    ]
+  }
+}

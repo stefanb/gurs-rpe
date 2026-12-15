@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162072170",
+    "SIFRA": 1105,
+    "NAZIV": "Sternenova ulica",
+    "NAZIV_KRATKO": "Sternenova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111105
+  },
+  "bbox": [14.4854499, 46.0709997, 14.4873054, 46.071728],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4854499, 46.071728],
+      [14.4854516, 46.0717273],
+      [14.4861796, 46.0714416],
+      [14.4873054, 46.0709997]
+    ]
+  }
+}

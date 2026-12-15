@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000131952858",
+    "SIFRA": 140,
+    "NAZIV": "Ulica Lojzeta Hrovata",
+    "NAZIV_KRATKO": "Ulica Lojzeta Hrovata",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140140
+  },
+  "bbox": [14.3651665, 46.237457, 14.3674358, 46.2395808],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3651665, 46.237457],
+      [14.3655267, 46.2378812],
+      [14.3662754, 46.2387298],
+      [14.3672505, 46.2394173],
+      [14.3674358, 46.2395808]
+    ]
+  }
+}

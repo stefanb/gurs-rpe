@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162335445",
+    "SIFRA": 16,
+    "NAZIV": "Tržna ulica",
+    "NAZIV_KRATKO": "Tržna ulica",
+    "EID_OBCINA": "110200000110272619",
+    "EID_NASELJE": "110300000101263477",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1010040016
+  },
+  "bbox": [15.22241, 46.6129549, 15.2226995, 46.6142322],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2226995, 46.6142322],
+      [15.22241, 46.6129549]
+    ]
+  }
+}

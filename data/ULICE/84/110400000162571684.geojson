@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162571684",
+    "SIFRA": 266,
+    "NAZIV": "Majcigerjeva ulica",
+    "NAZIV_KRATKO": "Majcigerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200266
+  },
+  "bbox": [15.6192572, 46.5410549, 15.6240727, 46.544719],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6240727, 46.5444178],
+      [15.6227419, 46.544719],
+      [15.621842, 46.5437359],
+      [15.6215525, 46.5434303],
+      [15.6204417, 46.5422534],
+      [15.6192572, 46.5410549]
+    ]
+  }
+}

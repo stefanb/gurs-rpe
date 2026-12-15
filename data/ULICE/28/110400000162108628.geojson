@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162108628",
+    "SIFRA": 48,
+    "NAZIV": "Turkova ulica",
+    "NAZIV_KRATKO": "Turkova ulica",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090048
+  },
+  "bbox": [14.4063882, 46.1440075, 14.4079922, 46.1444365],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4079469, 46.1444365],
+      [14.4079922, 46.1441431],
+      [14.4073942, 46.144096],
+      [14.4063882, 46.1440075]
+    ]
+  }
+}

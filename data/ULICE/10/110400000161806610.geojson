@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161806610",
+    "SIFRA": 15,
+    "NAZIV": "Staretova ulica",
+    "NAZIV_KRATKO": "Staretova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906365",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230070015
+  },
+  "bbox": [14.6274757, 46.1498774, 14.6299458, 46.1505633],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.6274757, 46.1501506],
+        [14.629157, 46.150437],
+        [14.6299458, 46.1505633]
+      ],
+      [
+        [14.629157, 46.150437],
+        [14.629395, 46.1500185],
+        [14.6285755, 46.1498774]
+      ]
+    ]
+  }
+}

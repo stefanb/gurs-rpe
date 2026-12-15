@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162252749",
+    "SIFRA": 20,
+    "NAZIV": "Detelova ulica",
+    "NAZIV_KRATKO": "Detelova ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320020
+  },
+  "bbox": [15.1706425, 45.8036919, 15.1708731, 45.8041777],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1706425, 45.8041777],
+      [15.1706693, 45.8040619],
+      [15.1707133, 45.803934],
+      [15.1707699, 45.8038389],
+      [15.1708731, 45.8036919]
+    ]
+  }
+}

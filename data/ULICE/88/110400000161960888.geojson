@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161960888",
+    "SIFRA": 145,
+    "NAZIV": "Ulica Istrskega odreda",
+    "NAZIV_KRATKO": "Ulica Istrskega odreda",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via del Distaccamento Istriano",
+    "SESTAVLJENA_SIFRA": 500410145
+  },
+  "bbox": [13.7268402, 45.5305786, 13.7290947, 45.5351822],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7290947, 45.5351822],
+      [13.7288889, 45.5348011],
+      [13.7283602, 45.5337417],
+      [13.7279931, 45.5328949],
+      [13.7276172, 45.5321463],
+      [13.7268402, 45.5305786]
+    ]
+  }
+}

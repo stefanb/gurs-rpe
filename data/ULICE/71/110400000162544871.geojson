@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544871",
+    "SIFRA": 26,
+    "NAZIV": "Besednjakova ulica",
+    "NAZIV_KRATKO": "Besednjakova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200026
+  },
+  "bbox": [15.6263241, 46.5488535, 15.6283754, 46.549479],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6283754, 46.549479],
+      [15.6283215, 46.5494585],
+      [15.6282872, 46.5494328],
+      [15.6282596, 46.5493976],
+      [15.6278823, 46.5488535],
+      [15.6263241, 46.549376]
+    ]
+  }
+}

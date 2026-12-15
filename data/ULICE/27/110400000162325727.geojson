@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162325727",
+    "SIFRA": 150,
+    "NAZIV": "Ulica Anice Kaučevič",
+    "NAZIV_KRATKO": "Ulica Anice Kaučevič",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160150
+  },
+  "bbox": [15.8793431, 46.4302152, 15.8806422, 46.4307626],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8793431, 46.4302534],
+      [15.8795982, 46.4306619],
+      [15.8803714, 46.4307626],
+      [15.8806131, 46.4303485],
+      [15.8806422, 46.4302152]
+    ]
+  }
+}

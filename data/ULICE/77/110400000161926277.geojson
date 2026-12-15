@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161926277",
+    "SIFRA": 98,
+    "NAZIV": "Ulica Vilka Rožiča",
+    "NAZIV_KRATKO": "Ulica Vilka Rožiča",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230098
+  },
+  "bbox": [14.5966954, 46.2123077, 14.6004002, 46.2131351],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6004002, 46.2123077],
+      [14.6002319, 46.2123715],
+      [14.599728, 46.2124967],
+      [14.5984458, 46.2127709],
+      [14.5975655, 46.2129548],
+      [14.5966954, 46.2131351]
+    ]
+  }
+}

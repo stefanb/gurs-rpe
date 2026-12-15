@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161900041",
+    "SIFRA": 78,
+    "NAZIV": "Ulica Franeta Marušiča",
+    "NAZIV_KRATKO": "Ulica Franeta Marušiča",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Frane Marušič",
+    "SESTAVLJENA_SIFRA": 400040078
+  },
+  "bbox": [13.6602333, 45.5320919, 13.6613063, 45.5324385],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6602333, 45.5320919],
+      [13.6608272, 45.5322304],
+      [13.6613063, 45.5324385]
+    ]
+  }
+}

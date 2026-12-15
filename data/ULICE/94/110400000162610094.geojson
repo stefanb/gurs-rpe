@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162610094",
+    "SIFRA": 611,
+    "NAZIV": "Ulica 17. julija",
+    "NAZIV_KRATKO": "Ulica 17. julija",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200611
+  },
+  "bbox": [15.6811164, 46.5255954, 15.6816005, 46.5280229],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6816005, 46.5280229],
+      [15.6815171, 46.5275975],
+      [15.6811818, 46.5258869],
+      [15.6811164, 46.5255954]
+    ]
+  }
+}

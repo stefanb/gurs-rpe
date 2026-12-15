@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000180401310",
+    "SIFRA": 12,
+    "NAZIV": "Pod jelšami",
+    "NAZIV_KRATKO": "Pod jelšami",
+    "EID_OBCINA": "110200000214278025",
+    "EID_NASELJE": "110300000180398772",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1640150012
+  },
+  "bbox": [14.5187372, 46.1830698, 14.5262764, 46.1871408],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5187372, 46.1871408],
+      [14.521947, 46.1853908],
+      [14.5219779, 46.185374],
+      [14.5262764, 46.1830698]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162473915",
+    "SIFRA": 5,
+    "NAZIV": "Purgarjeva ulica",
+    "NAZIV_KRATKO": "Purgarjeva ulica",
+    "EID_OBCINA": "110200000110275984",
+    "EID_NASELJE": "110300000101444697",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1310230005
+  },
+  "bbox": [14.2961761, 46.3474663, 14.2983015, 46.3475389],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2983015, 46.3475081],
+      [14.2980668, 46.3474816],
+      [14.2976058, 46.3474663],
+      [14.2971895, 46.3474888],
+      [14.2966466, 46.3475105],
+      [14.2961761, 46.3475389]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000127641465",
+    "SIFRA": 93,
+    "NAZIV": "Rotarjeva ulica",
+    "NAZIV_KRATKO": "Rotarjeva ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140093
+  },
+  "bbox": [14.3590099, 46.2446916, 14.3601528, 46.2448253],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3590099, 46.2448253],
+      [14.3592386, 46.2447901],
+      [14.3595728, 46.2447432],
+      [14.3601528, 46.2446916]
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162169505",
+    "SIFRA": 39,
+    "NAZIV": "Ulica dr. Franca Kovačiča",
+    "NAZIV_KRATKO": "Ulica dr. Franca Kovačiča",
+    "EID_OBCINA": "110200000110278574",
+    "EID_NASELJE": "110300000101135808",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 630340039
+  },
+  "bbox": [16.1978915, 46.5191581, 16.1999089, 46.5199653],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [16.1978915, 46.5193461],
+        [16.1983633, 46.5192824],
+        [16.1988563, 46.5192075],
+        [16.1993604, 46.5191581],
+        [16.1999089, 46.5194386]
+      ],
+      [
+        [16.1996111, 46.519288],
+        [16.1989548, 46.5199653]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000181403737",
+    "SIFRA": 39,
+    "NAZIV": "Obrtna cona Ugar",
+    "NAZIV_KRATKO": "Obrtna cona Ugar",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640039
+  },
+  "bbox": [14.7270893, 45.7347763, 14.729379, 45.7358791],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.729379, 45.7358791],
+      [14.7270893, 45.7347763]
+    ]
+  }
+}

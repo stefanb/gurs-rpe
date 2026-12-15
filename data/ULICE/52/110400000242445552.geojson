@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242445552",
+    "SIFRA": 17,
+    "NAZIV": "Ob sadovnjaku",
+    "NAZIV_KRATKO": "Ob sadovnjaku",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101474843",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980020017
+  },
+  "bbox": [15.637877, 46.4519928, 15.6389556, 46.4533955],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6389556, 46.4533955],
+      [15.6388657, 46.453279],
+      [15.6387263, 46.4530753],
+      [15.6379281, 46.4520474],
+      [15.637877, 46.4519928]
+    ]
+  }
+}

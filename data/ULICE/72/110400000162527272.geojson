@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162527272",
+    "SIFRA": 4,
+    "NAZIV": "Kašperjeva ulica",
+    "NAZIV_KRATKO": "Kašperjeva ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101474330",
+    "DATUM_SYS": "2024-09-11",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690010004
+  },
+  "bbox": [15.6977214, 46.4813287, 15.7003638, 46.4817704],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.7003638, 46.4813287],
+      [15.6995217, 46.4814626],
+      [15.6985347, 46.4816394],
+      [15.6977214, 46.4817704]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162497690",
+    "SIFRA": 12,
+    "NAZIV": "Cesta v Lipovce",
+    "NAZIV_KRATKO": "Cesta v Lipovce",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020012
+  },
+  "bbox": [14.3530234, 46.0080344, 14.3534445, 46.0111234],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.3534445, 46.0080344],
+        [14.3534228, 46.0093099]
+      ],
+      [
+        [14.3530234, 46.0103908],
+        [14.3531737, 46.0111234]
+      ]
+    ]
+  }
+}

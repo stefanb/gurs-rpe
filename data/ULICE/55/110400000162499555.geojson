@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162499555",
+    "SIFRA": 8,
+    "NAZIV": "Pot na Tičnico",
+    "NAZIV_KRATKO": "Pot na Tičnico",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451809",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080030008
+  },
+  "bbox": [14.3901361, 46.0190363, 14.3917448, 46.0193711],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3917448, 46.0191342],
+      [14.3912683, 46.0191356],
+      [14.3908064, 46.0191063],
+      [14.3902617, 46.0190363],
+      [14.3901361, 46.0193711]
+    ]
+  }
+}

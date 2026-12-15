@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161740769",
+    "SIFRA": 5,
+    "NAZIV": "Bohoričeva ulica",
+    "NAZIV_KRATKO": "Bohoričeva ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2023-08-29",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120005
+  },
+  "bbox": [15.609725, 45.9050987, 15.6124777, 45.906602],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6124777, 45.906602],
+      [15.6108036, 45.905715],
+      [15.6107981, 45.9057122],
+      [15.609725, 45.9051762],
+      [15.6097684, 45.9050987]
+    ]
+  }
+}

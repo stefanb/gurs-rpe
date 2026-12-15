@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000198876933",
+    "SIFRA": 43,
+    "NAZIV": "Trg tigrovcev",
+    "NAZIV_KRATKO": "Trg tigrovcev",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600043
+  },
+  "bbox": [13.726998, 46.1816019, 13.7280521, 46.1825827],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7280521, 46.1817236],
+      [13.7273195, 46.1816019],
+      [13.7270861, 46.1822133],
+      [13.726998, 46.1824646],
+      [13.7277765, 46.1825827]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162387917",
+    "SIFRA": 54,
+    "NAZIV": "Ulica I. tankovske brigade",
+    "NAZIV_KRATKO": "Ulica I. tankovske brigade",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480054
+  },
+  "bbox": [13.8642806, 45.7063092, 13.8646093, 45.707033],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8642806, 45.707033],
+      [13.8646093, 45.7063092]
+    ]
+  }
+}

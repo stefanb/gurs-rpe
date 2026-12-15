@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162584232",
+    "SIFRA": 377,
+    "NAZIV": "Podrgrajsova ulica",
+    "NAZIV_KRATKO": "Podrgrajsova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200377
+  },
+  "bbox": [15.6164578, 46.5554756, 15.616684, 46.5564186],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.616684, 46.5564186],
+      [15.6164677, 46.5557299],
+      [15.6164578, 46.5556713],
+      [15.6164755, 46.5556126],
+      [15.6165455, 46.5554756]
+    ]
+  }
+}

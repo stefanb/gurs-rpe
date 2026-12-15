@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245144269",
+    "SIFRA": 1610,
+    "NAZIV": "Ulica drevakov",
+    "NAZIV_KRATKO": "Ulica drevakov",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2026-12-02",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111610
+  },
+  "bbox": [14.5287709, 46.0240627, 14.530072, 46.0253649],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.530072, 46.0253649],
+      [14.5287709, 46.0240627]
+    ]
+  }
+}

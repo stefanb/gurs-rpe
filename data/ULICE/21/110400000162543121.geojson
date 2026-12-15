@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162543121",
+    "SIFRA": 12,
+    "NAZIV": "Baševa ulica",
+    "NAZIV_KRATKO": "Baševa ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200012
+  },
+  "bbox": [15.6306613, 46.5400634, 15.632059, 46.5407406],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6306613, 46.5407406],
+      [15.6314871, 46.5403405],
+      [15.632059, 46.5400634]
+    ]
+  }
+}

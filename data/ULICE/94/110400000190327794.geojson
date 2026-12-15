@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000190327794",
+    "SIFRA": 105,
+    "NAZIV": "Rimska ulica",
+    "NAZIV_KRATKO": "Rimska ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870105
+  },
+  "bbox": [15.5753331, 46.3850425, 15.577875, 46.3866819],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.577875, 46.3866819],
+      [15.5764014, 46.3857697],
+      [15.5757614, 46.3853555],
+      [15.5753984, 46.3851032],
+      [15.5753331, 46.3850425]
+    ]
+  }
+}

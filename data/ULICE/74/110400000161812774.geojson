@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161812774",
+    "SIFRA": 44,
+    "NAZIV": "Plečnikova ulica",
+    "NAZIV_KRATKO": "Plečnikova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100044
+  },
+  "bbox": [14.5999265, 46.1431412, 14.6006928, 46.144228],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5999265, 46.144228],
+      [14.6001189, 46.1434777],
+      [14.6002252, 46.1431412],
+      [14.6006928, 46.1431697]
+    ]
+  }
+}

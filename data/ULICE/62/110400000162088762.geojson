@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088762",
+    "SIFRA": 930,
+    "NAZIV": "Praznikova ulica",
+    "NAZIV_KRATKO": "Praznikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110930
+  },
+  "bbox": [14.4617575, 46.1094201, 14.46309, 46.1094587],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4617575, 46.1094587],
+      [14.4626102, 46.10944],
+      [14.4626149, 46.1094399],
+      [14.46309, 46.1094201]
+    ]
+  }
+}

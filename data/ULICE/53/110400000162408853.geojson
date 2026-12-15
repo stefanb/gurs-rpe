@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162408853",
+    "SIFRA": 26,
+    "NAZIV": "Gombačeva ulica",
+    "NAZIV_KRATKO": "Gombačeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870026
+  },
+  "bbox": [15.570131, 46.3965402, 15.5714745, 46.3966055],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.570131, 46.3966055],
+      [15.5704573, 46.3965963],
+      [15.5707342, 46.396576],
+      [15.5709974, 46.3965653],
+      [15.5714745, 46.3965402]
+    ]
+  }
+}

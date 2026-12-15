@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162223641",
+    "SIFRA": 8,
+    "NAZIV": "Pionirska ulica",
+    "NAZIV_KRATKO": "Pionirska ulica",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101175002",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440100008
+  },
+  "bbox": [13.6332645, 46.0856369, 13.6344404, 46.0865409],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.633268, 46.0856369],
+      [13.6332645, 46.0857798],
+      [13.6333405, 46.0860339],
+      [13.633476, 46.0863686],
+      [13.6335392, 46.0865409],
+      [13.6344404, 46.0863906]
+    ]
+  }
+}

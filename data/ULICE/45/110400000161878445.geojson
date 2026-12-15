@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161878445",
+    "SIFRA": 22,
+    "NAZIV": "Vojkova ulica",
+    "NAZIV_KRATKO": "Vojkova ulica",
+    "EID_OBCINA": "110200000110266561",
+    "EID_NASELJE": "110300000100962608",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 140030022
+  },
+  "bbox": [13.9884043, 46.1269451, 13.9905614, 46.1279265],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9905614, 46.1279265],
+      [13.990188, 46.1277025],
+      [13.9884043, 46.1269451]
+    ]
+  }
+}

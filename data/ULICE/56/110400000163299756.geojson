@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000163299756",
+    "SIFRA": 13,
+    "NAZIV": "Vetrovo",
+    "NAZIV_KRATKO": "Vetrovo",
+    "EID_OBCINA": "110200000110275984",
+    "EID_NASELJE": "110300000101443533",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1310130013
+  },
+  "bbox": [14.2836533, 46.3412439, 14.2851216, 46.3415726],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2836533, 46.3415726],
+      [14.2841515, 46.3414453],
+      [14.2851216, 46.3412439]
+    ]
+  }
+}

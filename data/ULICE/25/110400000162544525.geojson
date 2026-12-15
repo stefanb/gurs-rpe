@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544525",
+    "SIFRA": 24,
+    "NAZIV": "Berglesova ulica",
+    "NAZIV_KRATKO": "Berglesova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200024
+  },
+  "bbox": [15.6327027, 46.5387385, 15.6353769, 46.5396624],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6327027, 46.5396624],
+      [15.6341872, 46.5391085],
+      [15.6342322, 46.5390917],
+      [15.6353769, 46.5387385]
+    ]
+  }
+}

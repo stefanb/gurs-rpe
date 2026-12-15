@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162211125",
+    "SIFRA": 80,
+    "NAZIV": "Ulica Štefana Kuzmiča",
+    "NAZIV_KRATKO": "Ulica Štefana Kuzmiča",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2025-01-08",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060080
+  },
+  "bbox": [16.1555495, 46.6559985, 16.1555646, 46.6608822],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1555495, 46.6608822],
+      [16.1555495, 46.6591229],
+      [16.155557, 46.6589428],
+      [16.1555646, 46.6579601],
+      [16.1555601, 46.6567048],
+      [16.1555621, 46.6559985]
+    ]
+  }
+}

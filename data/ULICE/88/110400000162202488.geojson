@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162202488",
+    "SIFRA": 3,
+    "NAZIV": "Linhartova ulica",
+    "NAZIV_KRATKO": "Linhartova ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101160822",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800030003
+  },
+  "bbox": [16.1377926, 46.6398102, 16.1387318, 46.6400647],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1387318, 46.6398102],
+      [16.1383099, 46.6399276],
+      [16.1377926, 46.6400647]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242142738",
+    "SIFRA": 1562,
+    "NAZIV": "Božičeva ulica",
+    "NAZIV_KRATKO": "Božičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111562
+  },
+  "bbox": [14.5195086, 46.0752835, 14.5247394, 46.0757823],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5195086, 46.0757823],
+      [14.5247394, 46.0752835]
+    ]
+  }
+}

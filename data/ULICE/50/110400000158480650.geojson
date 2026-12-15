@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000158480650",
+    "SIFRA": 17,
+    "NAZIV": "Ploščad prijateljstva",
+    "NAZIV_KRATKO": "Ploščad prijateljstva",
+    "EID_OBCINA": "110200000110278145",
+    "EID_NASELJE": "110300000101061509",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 570290017
+  },
+  "bbox": [15.2355766, 46.1534784, 15.2358788, 46.1535591],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2355766, 46.1534784],
+      [15.2358788, 46.1535591]
+    ]
+  }
+}

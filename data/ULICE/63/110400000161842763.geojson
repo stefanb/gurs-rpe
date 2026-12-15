@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161842763",
+    "SIFRA": 16,
+    "NAZIV": "Litijska ulica",
+    "NAZIV_KRATKO": "Litijska ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100919939",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230430016
+  },
+  "bbox": [14.6073767, 46.1462167, 14.6079372, 46.1476263],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6073767, 46.1476263],
+      [14.6074635, 46.1475919],
+      [14.6076331, 46.1471207],
+      [14.6079372, 46.1462167]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162034915",
+    "SIFRA": 672,
+    "NAZIV": "Na klančku",
+    "NAZIV_KRATKO": "Na klančku",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110672
+  },
+  "bbox": [14.5291499, 46.0575991, 14.5301652, 46.0584325],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5291499, 46.0575991],
+      [14.5301652, 46.0584325]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162587417",
+    "SIFRA": 406,
+    "NAZIV": "Primorska ulica",
+    "NAZIV_KRATKO": "Primorska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200406
+  },
+  "bbox": [15.647369, 46.5442934, 15.6489065, 46.5446797],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6489065, 46.5442934],
+      [15.648787, 46.5443204],
+      [15.6486888, 46.5443293],
+      [15.6483493, 46.544323],
+      [15.647369, 46.5446797]
+    ]
+  }
+}

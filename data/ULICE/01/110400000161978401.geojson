@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161978401",
+    "SIFRA": 15,
+    "NAZIV": "Apihova ulica",
+    "NAZIV_KRATKO": "Apihova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110015
+  },
+  "bbox": [14.5031149, 46.0651992, 14.5055215, 46.0660216],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5055215, 46.0660216],
+      [14.5040429, 46.0656579],
+      [14.5040174, 46.0655444],
+      [14.5039891, 46.0654173],
+      [14.5031149, 46.0651992]
+    ]
+  }
+}

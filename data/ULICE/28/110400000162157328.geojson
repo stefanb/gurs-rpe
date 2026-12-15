@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162157328",
+    "SIFRA": 1235,
+    "NAZIV": "Ulica Bena Zupančiča",
+    "NAZIV_KRATKO": "Ulica Bena Zupančiča",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111235
+  },
+  "bbox": [14.514514, 46.0336754, 14.5174277, 46.035153],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5174277, 46.0336754],
+      [14.5174212, 46.0336787],
+      [14.5165479, 46.0341198],
+      [14.5158456, 46.0344921],
+      [14.5150546, 46.0349033],
+      [14.514514, 46.035153]
+    ]
+  }
+}

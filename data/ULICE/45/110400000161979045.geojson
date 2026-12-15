@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161979045",
+    "SIFRA": 74,
+    "NAZIV": "Bratinova ulica",
+    "NAZIV_KRATKO": "Bratinova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110074
+  },
+  "bbox": [14.5090759, 46.0700585, 14.5094619, 46.0716836],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5090759, 46.0700585],
+      [14.5092389, 46.0707229],
+      [14.5093692, 46.071168],
+      [14.5094619, 46.0716836]
+    ]
+  }
+}

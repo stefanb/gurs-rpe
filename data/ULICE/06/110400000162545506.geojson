@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162545506",
+    "SIFRA": 33,
+    "NAZIV": "Bohovska ulica",
+    "NAZIV_KRATKO": "Bohovska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200033
+  },
+  "bbox": [15.6694069, 46.5282558, 15.6715401, 46.5292948],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6715401, 46.5292948],
+      [15.6711813, 46.5291166],
+      [15.6706433, 46.5288447],
+      [15.6699424, 46.5285189],
+      [15.6694069, 46.5282558]
+    ]
+  }
+}

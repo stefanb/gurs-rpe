@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161988038",
+    "SIFRA": 779,
+    "NAZIV": "Pegamova ulica",
+    "NAZIV_KRATKO": "Pegamova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110779
+  },
+  "bbox": [14.507949, 46.0732992, 14.5082533, 46.0745919],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.507949, 46.0732992],
+      [14.507968, 46.0733817],
+      [14.5079873, 46.0734436],
+      [14.508234, 46.0745438],
+      [14.5082533, 46.0745919]
+    ]
+  }
+}

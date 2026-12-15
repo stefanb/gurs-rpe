@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088846",
+    "SIFRA": 944,
+    "NAZIV": "Pretnarjeva ulica",
+    "NAZIV_KRATKO": "Pretnarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-09-27",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110944
+  },
+  "bbox": [14.4655902, 46.1031076, 14.4671301, 46.1038716],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4655902, 46.1038716],
+      [14.4661241, 46.103637],
+      [14.4665166, 46.1034576],
+      [14.4668747, 46.1032829],
+      [14.4671301, 46.1031076]
+    ]
+  }
+}

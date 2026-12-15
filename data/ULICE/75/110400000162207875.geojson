@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162207875",
+    "SIFRA": 32,
+    "NAZIV": "Mojstrska ulica",
+    "NAZIV_KRATKO": "Mojstrska ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060032
+  },
+  "bbox": [16.1603979, 46.6583825, 16.1613959, 46.6609178],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1603979, 46.6609178],
+      [16.1604883, 46.6604504],
+      [16.1606015, 46.6601108],
+      [16.1609657, 46.659081],
+      [16.1613654, 46.6584329],
+      [16.1613959, 46.6583825]
+    ]
+  }
+}

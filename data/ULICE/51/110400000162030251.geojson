@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162030251",
+    "SIFRA": 803,
+    "NAZIV": "Plečnikov trg",
+    "NAZIV_KRATKO": "Plečnikov trg",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110803
+  },
+  "bbox": [14.5016264, 46.0503486, 14.5024003, 46.0507593],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5024003, 46.0503486],
+      [14.5016264, 46.0505028],
+      [14.5017277, 46.0507593],
+      [14.5023037, 46.0506108]
+    ]
+  }
+}

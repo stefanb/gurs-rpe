@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162358900",
+    "SIFRA": 5,
+    "NAZIV": "Gosposvetska ulica",
+    "NAZIV_KRATKO": "Gosposvetska ulica",
+    "EID_OBCINA": "110200000110271058",
+    "EID_NASELJE": "110300000101277857",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 740030005
+  },
+  "bbox": [14.8460704, 46.5230283, 14.8480136, 46.5239188],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8480136, 46.5230283],
+      [14.8478148, 46.523165],
+      [14.8475497, 46.5232864],
+      [14.8468359, 46.523595],
+      [14.8460704, 46.5239188]
+    ]
+  }
+}

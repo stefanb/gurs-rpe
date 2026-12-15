@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162322468",
+    "SIFRA": 59,
+    "NAZIV": "Kvedrova ulica",
+    "NAZIV_KRATKO": "Kvedrova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160059
+  },
+  "bbox": [15.876483, 46.4229582, 15.8782222, 46.4243557],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8782222, 46.4243557],
+      [15.8776928, 46.4239087],
+      [15.8771038, 46.4234522],
+      [15.876483, 46.4229582]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162141249",
+    "SIFRA": 1188,
+    "NAZIV": "Tolminska ulica",
+    "NAZIV_KRATKO": "Tolminska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111188
+  },
+  "bbox": [14.4724206, 46.0441902, 14.4735127, 46.0443702],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4735127, 46.0441902],
+      [14.4735073, 46.044191],
+      [14.4724256, 46.0443693],
+      [14.4724206, 46.0443702]
+    ]
+  }
+}

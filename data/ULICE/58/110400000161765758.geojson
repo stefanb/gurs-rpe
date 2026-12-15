@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161765758",
+    "SIFRA": 178,
+    "NAZIV": "Savinjsko nabrežje",
+    "NAZIV_KRATKO": "Savinjsko nabrežje",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030178
+  },
+  "bbox": [15.2648977, 46.2254858, 15.2666086, 46.2261342],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2648977, 46.2261342],
+      [15.2652211, 46.2260105],
+      [15.2656627, 46.2258415],
+      [15.2660377, 46.2257015],
+      [15.2664293, 46.2255413],
+      [15.2666086, 46.2254858]
+    ]
+  }
+}

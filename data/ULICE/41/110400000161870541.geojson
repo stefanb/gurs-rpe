@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161870541",
+    "SIFRA": 3,
+    "NAZIV": "Cesta talcev",
+    "NAZIV_KRATKO": "Cesta talcev",
+    "EID_OBCINA": "110200000110269151",
+    "EID_NASELJE": "110300000100957947",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 391280003
+  },
+  "bbox": [14.7357634, 45.9533575, 14.7385128, 45.9567624],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7357634, 45.9533575],
+      [14.7364411, 45.9540715],
+      [14.7366878, 45.9544524],
+      [14.7369676, 45.9551222],
+      [14.7385128, 45.9567624]
+    ]
+  }
+}

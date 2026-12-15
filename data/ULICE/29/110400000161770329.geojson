@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161770329",
+    "SIFRA": 231,
+    "NAZIV": "Ulica Hermine Seničarjeve",
+    "NAZIV_KRATKO": "Ulica Hermine Seničarjeve",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030231
+  },
+  "bbox": [15.2736905, 46.251849, 15.2746185, 46.25187],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2746185, 46.251849],
+      [15.2744438, 46.2518492],
+      [15.2741784, 46.2518499],
+      [15.2739754, 46.2518584],
+      [15.2736905, 46.25187]
+    ]
+  }
+}

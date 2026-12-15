@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162222676",
+    "SIFRA": 14,
+    "NAZIV": "Srednje",
+    "NAZIV_KRATKO": "Srednje",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090014
+  },
+  "bbox": [13.6651429, 46.1448785, 13.6651581, 46.1448895],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6651429, 46.1448785],
+      [13.6651581, 46.1448895]
+    ]
+  }
+}

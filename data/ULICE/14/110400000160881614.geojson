@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000160881614",
+    "SIFRA": 25,
+    "NAZIV": "Ulica Milana Kosa",
+    "NAZIV_KRATKO": "Ulica Milana Kosa",
+    "EID_OBCINA": "110200000110280554",
+    "EID_NASELJE": "110300000101064511",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 990150025
+  },
+  "bbox": [15.1614308, 46.0662282, 15.1632656, 46.066299],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1632656, 46.0662282],
+      [15.1629428, 46.0662354],
+      [15.1625487, 46.0662514],
+      [15.1620177, 46.0662721],
+      [15.1614308, 46.066299]
+    ]
+  }
+}

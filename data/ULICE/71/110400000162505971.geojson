@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162505971",
+    "SIFRA": 20,
+    "NAZIV": "Kuclerjeva ulica",
+    "NAZIV_KRATKO": "Kuclerjeva ulica",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190020
+  },
+  "bbox": [14.3045739, 45.9736365, 14.3064685, 45.974478],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3045739, 45.974478],
+      [14.3049452, 45.9743204],
+      [14.3056389, 45.974004],
+      [14.3064685, 45.9736365]
+    ]
+  }
+}

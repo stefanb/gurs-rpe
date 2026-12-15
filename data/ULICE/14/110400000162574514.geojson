@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162574514",
+    "SIFRA": 292,
+    "NAZIV": "Milenkova ulica",
+    "NAZIV_KRATKO": "Milenkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200292
+  },
+  "bbox": [15.6628898, 46.5301749, 15.664493, 46.5316331],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6628898, 46.5301749],
+      [15.664493, 46.5316331]
+    ]
+  }
+}

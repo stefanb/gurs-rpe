@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161900553",
+    "SIFRA": 84,
+    "NAZIV": "Ulica Mirke Kleve",
+    "NAZIV_KRATKO": "Ulica Mirke Kleve",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Mirka Kleva",
+    "SESTAVLJENA_SIFRA": 400040084
+  },
+  "bbox": [13.6630094, 45.5330937, 13.6637363, 45.5334407],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6637363, 45.5334407],
+      [13.6630094, 45.5330937]
+    ]
+  }
+}

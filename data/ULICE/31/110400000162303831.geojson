@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162303831",
+    "SIFRA": 50,
+    "NAZIV": "Ulica IX. korpusa",
+    "NAZIV_KRATKO": "Ulica IX. korpusa",
+    "EID_OBCINA": "110200000110272296",
+    "EID_NASELJE": "110300000101234882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 940210050
+  },
+  "bbox": [14.2153357, 45.7683474, 14.2168487, 45.7695913],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2153357, 45.7683474],
+      [14.2161998, 45.7690087],
+      [14.2166321, 45.7693255],
+      [14.216741, 45.7694171],
+      [14.2167837, 45.7694587],
+      [14.2168487, 45.7695913]
+    ]
+  }
+}

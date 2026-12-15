@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162555992",
+    "SIFRA": 125,
+    "NAZIV": "Grizoldova ulica",
+    "NAZIV_KRATKO": "Grizoldova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2025-01-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200125
+  },
+  "bbox": [15.5966588, 46.5365779, 15.60337, 46.5368028],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.60337, 46.5368028],
+      [15.5998518, 46.5366842],
+      [15.5966588, 46.5365779]
+    ]
+  }
+}

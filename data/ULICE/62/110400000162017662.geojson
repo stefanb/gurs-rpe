@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162017662",
+    "SIFRA": 637,
+    "NAZIV": "Miklošičev park",
+    "NAZIV_KRATKO": "Miklošičev park",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110637
+  },
+  "bbox": [14.5065359, 46.0542621, 14.5065459, 46.0542657],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5065359, 46.0542621],
+      [14.5065459, 46.0542657]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000140830574",
+    "SIFRA": 1,
+    "NAZIV": "Benedičičeva pot",
+    "NAZIV_KRATKO": "Benedičičeva pot",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101029019",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520190001
+  },
+  "bbox": [14.3483512, 46.2724654, 14.3501922, 46.2725063],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3501922, 46.2724654],
+      [14.3494749, 46.2724981],
+      [14.348767, 46.2725063],
+      [14.3483512, 46.2724978]
+    ]
+  }
+}

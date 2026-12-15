@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162497005",
+    "SIFRA": 7,
+    "NAZIV": "Cesta na polje",
+    "NAZIV_KRATKO": "Cesta na polje",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020007
+  },
+  "bbox": [14.3532159, 46.0065683, 14.353543, 46.0079722],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.353543, 46.0065683],
+      [14.3532428, 46.0068507],
+      [14.3532159, 46.0079722]
+    ]
+  }
+}

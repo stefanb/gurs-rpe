@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162540887",
+    "SIFRA": 22,
+    "NAZIV": "Ulica Jožeta Korošca",
+    "NAZIV_KRATKO": "Ulica Jožeta Korošca",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101476467",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700180022
+  },
+  "bbox": [15.5839071, 46.5589265, 15.5839622, 46.5607458],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5839071, 46.5589265],
+      [15.5839505, 46.5596237],
+      [15.5839622, 46.5598576],
+      [15.5839202, 46.5607458]
+    ]
+  }
+}

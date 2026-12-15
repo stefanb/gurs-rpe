@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162663291",
+    "SIFRA": 54,
+    "NAZIV": "Šolska ulica",
+    "NAZIV_KRATKO": "Šolska ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160054
+  },
+  "bbox": [15.5089138, 46.5434849, 15.5099746, 46.5451667],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5099746, 46.5434849],
+      [15.5099131, 46.5436071],
+      [15.5094713, 46.5442846],
+      [15.5089138, 46.5451667]
+    ]
+  }
+}

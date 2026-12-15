@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162068061",
+    "SIFRA": 592,
+    "NAZIV": "Malgajeva ulica",
+    "NAZIV_KRATKO": "Malgajeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110592
+  },
+  "bbox": [14.4974037, 46.0605904, 14.4996975, 46.0617192],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4974037, 46.0605904],
+      [14.4984883, 46.061111],
+      [14.4996975, 46.0617192]
+    ]
+  }
+}

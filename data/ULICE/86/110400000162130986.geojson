@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162130986",
+    "SIFRA": 593,
+    "NAZIV": "Mali štradon",
+    "NAZIV_KRATKO": "Mali štradon",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110593
+  },
+  "bbox": [14.5042371, 46.0359315, 14.5043899, 46.0360015],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5042371, 46.0360015],
+      [14.5043899, 46.0359315]
+    ]
+  }
+}

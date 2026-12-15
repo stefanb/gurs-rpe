@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143725",
+    "SIFRA": 9,
+    "NAZIV": "Cesta prihodnosti",
+    "NAZIV_KRATKO": "Cesta prihodnosti",
+    "EID_OBCINA": "110200000110272296",
+    "EID_NASELJE": "110300000101235004",
+    "DATUM_SYS": "2025-09-26",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 940230009
+  },
+  "bbox": [14.1885447, 45.7237642, 14.1889513, 45.7246011],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.1889513, 45.7237642],
+      [14.1885447, 45.7246011]
+    ]
+  }
+}

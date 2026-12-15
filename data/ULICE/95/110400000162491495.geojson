@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162491495",
+    "SIFRA": 87,
+    "NAZIV": "Štrbenkova cesta",
+    "NAZIV_KRATKO": "Štrbenkova cesta",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240087
+  },
+  "bbox": [15.1054598, 46.3607593, 15.1074425, 46.3612858],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1074425, 46.360797],
+      [15.1071715, 46.3607637],
+      [15.1070146, 46.3607593],
+      [15.1069035, 46.3607729],
+      [15.1054598, 46.3612858]
+    ]
+  }
+}

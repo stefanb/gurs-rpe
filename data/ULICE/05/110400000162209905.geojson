@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162209905",
+    "SIFRA": 65,
+    "NAZIV": "Ulica Daneta Šumenjaka",
+    "NAZIV_KRATKO": "Ulica Daneta Šumenjaka",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060065
+  },
+  "bbox": [16.1625917, 46.6531675, 16.1639031, 46.6548974],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1639031, 46.6548974],
+      [16.1625917, 46.6531675]
+    ]
+  }
+}

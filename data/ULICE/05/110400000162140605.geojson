@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162140605",
+    "SIFRA": 1160,
+    "NAZIV": "Štradon čez Prošco",
+    "NAZIV_KRATKO": "Štradon čez Prošco",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111160
+  },
+  "bbox": [14.5159168, 46.0164841, 14.5197316, 46.0186141],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5197316, 46.0186141],
+      [14.5159168, 46.0164841]
+    ]
+  }
+}

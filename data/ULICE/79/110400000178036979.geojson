@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178036979",
+    "SIFRA": 7,
+    "NAZIV": "Potočna ulica",
+    "NAZIV_KRATKO": "Potočna ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100908817",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230150007
+  },
+  "bbox": [14.6123051, 46.183033, 14.613403, 46.1835907],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.613403, 46.183033],
+      [14.6123051, 46.1835907]
+    ]
+  }
+}

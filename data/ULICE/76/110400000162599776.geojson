@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162599776",
+    "SIFRA": 517,
+    "NAZIV": "Tolstojeva ulica",
+    "NAZIV_KRATKO": "Tolstojeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200517
+  },
+  "bbox": [15.6695752, 46.5472305, 15.6699388, 46.5478155],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6695752, 46.5472305],
+      [15.6698158, 46.547566],
+      [15.6698828, 46.5476699],
+      [15.6699151, 46.5477447],
+      [15.6699388, 46.5478155]
+    ]
+  }
+}

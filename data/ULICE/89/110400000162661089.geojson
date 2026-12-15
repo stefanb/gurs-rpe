@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162661089",
+    "SIFRA": 32,
+    "NAZIV": "Lesjakova ulica",
+    "NAZIV_KRATKO": "Lesjakova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160032
+  },
+  "bbox": [15.5083608, 46.5382663, 15.508731, 46.5397206],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.508731, 46.5382663],
+      [15.5083608, 46.5397206]
+    ]
+  }
+}

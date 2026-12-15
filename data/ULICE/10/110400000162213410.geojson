@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162213410",
+    "SIFRA": 42,
+    "NAZIV": "Polje",
+    "NAZIV_KRATKO": "Polje",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060042
+  },
+  "bbox": [16.1578971, 46.652623, 16.1599649, 46.6533462],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1578971, 46.6533462],
+      [16.1585227, 46.6531259],
+      [16.1591179, 46.652921],
+      [16.1599649, 46.652623]
+    ]
+  }
+}

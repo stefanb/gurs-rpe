@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162610334",
+    "SIFRA": 614,
+    "NAZIV": "V borovju",
+    "NAZIV_KRATKO": "V borovju",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200614
+  },
+  "bbox": [15.6608484, 46.5279447, 15.6620196, 46.5292148],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6608484, 46.5292148],
+      [15.6613058, 46.5287459],
+      [15.6620196, 46.5279447]
+    ]
+  }
+}

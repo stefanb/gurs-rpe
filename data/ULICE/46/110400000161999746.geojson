@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161999746",
+    "SIFRA": 1443,
+    "NAZIV": "Za partizanskim domom",
+    "NAZIV_KRATKO": "Za partizanskim domom",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111443
+  },
+  "bbox": [14.5345549, 46.1052806, 14.5361422, 46.1054906],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5345549, 46.1052806],
+      [14.5351991, 46.1053642],
+      [14.5357006, 46.1054286],
+      [14.5361422, 46.1054906]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109568033",
+    "SIFRA": 22,
+    "NAZIV": "Ulica Lajcsija Pandurja",
+    "NAZIV_KRATKO": "Ulica Lajcsija Pandurja",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080558",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Pandur Lajcsi utca",
+    "SESTAVLJENA_SIFRA": 590170022
+  },
+  "bbox": [16.4497425, 46.5651501, 16.4512602, 46.5669533],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4512602, 46.5652114],
+      [16.4508112, 46.5651501],
+      [16.4506517, 46.5654296],
+      [16.4504721, 46.5658319],
+      [16.4503451, 46.5660809],
+      [16.4501434, 46.5663332],
+      [16.4499477, 46.5666363],
+      [16.4497425, 46.5669533]
+    ]
+  }
+}

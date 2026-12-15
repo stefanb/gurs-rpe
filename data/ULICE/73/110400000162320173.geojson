@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162320173",
+    "SIFRA": 161,
+    "NAZIV": "Ulica Šercerjeve brigade",
+    "NAZIV_KRATKO": "Ulica Šercerjeve brigade",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160161
+  },
+  "bbox": [15.8511842, 46.3952988, 15.8561811, 46.3979629],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8561811, 46.3952988],
+      [15.8556917, 46.3955636],
+      [15.8539599, 46.3965431],
+      [15.8527672, 46.397209],
+      [15.8520336, 46.3975698],
+      [15.851356, 46.3979062],
+      [15.8511842, 46.3979629]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178464007",
+    "SIFRA": 1,
+    "NAZIV": "Aljaževa ulica",
+    "NAZIV_KRATKO": "Aljaževa ulica",
+    "EID_OBCINA": "110200000110278731",
+    "EID_NASELJE": "110300000100914385",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 680350001
+  },
+  "bbox": [14.6681919, 46.1603004, 14.6685449, 46.1609413],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6681919, 46.1609413],
+      [14.6685449, 46.1603004]
+    ]
+  }
+}

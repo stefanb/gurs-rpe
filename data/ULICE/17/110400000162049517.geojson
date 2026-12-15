@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162049517",
+    "SIFRA": 718,
+    "NAZIV": "Novo Polje, cesta XV",
+    "NAZIV_KRATKO": "Novo Polje, cesta XV",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110718
+  },
+  "bbox": [14.5793811, 46.0638001, 14.5829423, 46.0641163],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5829423, 46.0641163],
+      [14.5829237, 46.0641142],
+      [14.5818855, 46.0640022],
+      [14.5818842, 46.0640021],
+      [14.5807524, 46.0639055],
+      [14.5793811, 46.0638001]
+    ]
+  }
+}

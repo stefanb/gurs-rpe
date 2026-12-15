@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162090156",
+    "SIFRA": 1042,
+    "NAZIV": "Savinškova ulica",
+    "NAZIV_KRATKO": "Savinškova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111042
+  },
+  "bbox": [14.4631753, 46.1148578, 14.464326, 46.1149526],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4631753, 46.1149526],
+      [14.4636067, 46.1149501],
+      [14.4638494, 46.1148578],
+      [14.464326, 46.1148647]
+    ]
+  }
+}

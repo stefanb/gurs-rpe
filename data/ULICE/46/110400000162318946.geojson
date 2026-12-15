@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162318946",
+    "SIFRA": 145,
+    "NAZIV": "Trajanova ulica",
+    "NAZIV_KRATKO": "Trajanova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160145
+  },
+  "bbox": [15.8522598, 46.4157294, 15.8530459, 46.4178074],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8530459, 46.4157294],
+      [15.8527865, 46.4164363],
+      [15.8525687, 46.4170014],
+      [15.8522598, 46.4178074]
+    ]
+  }
+}

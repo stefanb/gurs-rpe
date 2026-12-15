@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162008919",
+    "SIFRA": 70,
+    "NAZIV": "Borštnikov trg",
+    "NAZIV_KRATKO": "Borštnikov trg",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110070
+  },
+  "bbox": [14.498587, 46.0477134, 14.4991179, 46.0480247],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.498587, 46.0477832],
+      [14.4990868, 46.0480247],
+      [14.4991179, 46.0477134]
+    ]
+  }
+}

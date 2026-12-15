@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162581303",
+    "SIFRA": 353,
+    "NAZIV": "Pečetova ulica",
+    "NAZIV_KRATKO": "Pečetova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200353
+  },
+  "bbox": [15.6792083, 46.5437005, 15.679284, 46.5450329],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6792083, 46.5437005],
+      [15.6792227, 46.5438715],
+      [15.6792533, 46.5442471],
+      [15.679272, 46.5445949],
+      [15.679284, 46.5450329]
+    ]
+  }
+}

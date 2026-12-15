@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162207289",
+    "SIFRA": 79,
+    "NAZIV": "Ulica Štefana Kuharja",
+    "NAZIV_KRATKO": "Ulica Štefana Kuharja",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060079
+  },
+  "bbox": [16.1621168, 46.6565071, 16.1627667, 46.6575937],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1621168, 46.6565071],
+      [16.1627667, 46.6575937]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162153095",
+    "SIFRA": 1115,
+    "NAZIV": "Strmeckijeva ulica",
+    "NAZIV_KRATKO": "Strmeckijeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111115
+  },
+  "bbox": [14.5030819, 46.0285033, 14.5069036, 46.0290545],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5030819, 46.0285033],
+      [14.5047097, 46.0287355],
+      [14.5047292, 46.0287383],
+      [14.5059685, 46.0289169],
+      [14.5069036, 46.0290545]
+    ]
+  }
+}

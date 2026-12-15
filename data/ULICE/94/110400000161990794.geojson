@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161990794",
+    "SIFRA": 1094,
+    "NAZIV": "Stadionska ulica",
+    "NAZIV_KRATKO": "Stadionska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111094
+  },
+  "bbox": [14.5044519, 46.0688209, 14.5051985, 46.0688496],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5051985, 46.0688209],
+      [14.5050279, 46.0688244],
+      [14.5044519, 46.0688496]
+    ]
+  }
+}

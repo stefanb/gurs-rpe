@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165161715",
+    "SIFRA": 75,
+    "NAZIV": "Ulica Ruže Petelinove",
+    "NAZIV_KRATKO": "Ulica Ruže Petelinove",
+    "EID_OBCINA": "110200000110273773",
+    "EID_NASELJE": "110300000101318552",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1110480075
+  },
+  "bbox": [13.8751966, 45.7012568, 13.8763113, 45.701409],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.8751966, 45.701409],
+      [13.8751981, 45.7014088],
+      [13.8763113, 45.7012568]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192407891",
+    "SIFRA": 4,
+    "NAZIV": "Ozka ulica",
+    "NAZIV_KRATKO": "Ozka ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101078818",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": "Szűk utca",
+    "SESTAVLJENA_SIFRA": 590060004
+  },
+  "bbox": [16.4410015, 46.5856615, 16.4432684, 46.587677],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4410015, 46.5856615],
+      [16.4414435, 46.5862188],
+      [16.4419739, 46.5867669],
+      [16.4425049, 46.5871902],
+      [16.4432684, 46.587677]
+    ]
+  }
+}

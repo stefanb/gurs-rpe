@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000154526845",
+    "SIFRA": 36,
+    "NAZIV": "Valvasorjev trg",
+    "NAZIV_KRATKO": "Valvasorjev trg",
+    "EID_OBCINA": "110200000110278145",
+    "EID_NASELJE": "110300000101061509",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 570290036
+  },
+  "bbox": [15.2351336, 46.1541339, 15.2355925, 46.1549613],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2355925, 46.1541339],
+      [15.2353446, 46.1545085],
+      [15.2351336, 46.1549613]
+    ]
+  }
+}

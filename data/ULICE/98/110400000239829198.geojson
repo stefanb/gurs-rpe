@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239829198",
+    "SIFRA": 1522,
+    "NAZIV": "Jensenova ulica",
+    "NAZIV_KRATKO": "Jensenova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111522
+  },
+  "bbox": [14.4634408, 46.1080092, 14.463456, 46.1088291],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4634408, 46.1088291],
+      [14.4634408, 46.108828],
+      [14.463456, 46.1080092]
+    ]
+  }
+}

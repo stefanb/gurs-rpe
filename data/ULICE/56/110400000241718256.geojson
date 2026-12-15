@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241718256",
+    "SIFRA": 1543,
+    "NAZIV": "Tomišeljska ulica",
+    "NAZIV_KRATKO": "Tomišeljska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2024-10-24",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111543
+  },
+  "bbox": [14.5101628, 46.0020236, 14.5153921, 46.004305],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5101628, 46.0020236],
+      [14.5122141, 46.0024509],
+      [14.5134598, 46.0026981],
+      [14.514363, 46.0028867],
+      [14.5138738, 46.0039826],
+      [14.5153921, 46.004305]
+    ]
+  }
+}

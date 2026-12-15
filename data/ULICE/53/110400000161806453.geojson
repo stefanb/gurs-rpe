@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161806453",
+    "SIFRA": 23,
+    "NAZIV": "Vodnikova ulica",
+    "NAZIV_KRATKO": "Vodnikova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906365",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230070023
+  },
+  "bbox": [14.6294794, 46.1531285, 14.6307291, 46.1543904],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6300652, 46.1531285],
+      [14.6295848, 46.15396],
+      [14.6294794, 46.1541908],
+      [14.6301638, 46.1543904],
+      [14.63043, 46.1539243],
+      [14.6307291, 46.1533263]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162096278",
+    "SIFRA": 1255,
+    "NAZIV": "Ulica Franca Mlakarja",
+    "NAZIV_KRATKO": "Ulica Franca Mlakarja",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111255
+  },
+  "bbox": [14.4655051, 46.0729332, 14.4672061, 46.0735456],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4672061, 46.0729332],
+      [14.4672035, 46.0729341],
+      [14.4667115, 46.0731056],
+      [14.4655051, 46.0735456]
+    ]
+  }
+}

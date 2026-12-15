@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162621703",
+    "SIFRA": 34,
+    "NAZIV": "Suhodolčanova ulica",
+    "NAZIV_KRATKO": "Suhodolčanova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030034
+  },
+  "bbox": [15.6981224, 46.5109637, 15.7011637, 46.5114948],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6981224, 46.5109637],
+      [15.6988842, 46.5110906],
+      [15.6994374, 46.5111839],
+      [15.7000271, 46.5112886],
+      [15.7006224, 46.5113971],
+      [15.7011637, 46.5114948]
+    ]
+  }
+}

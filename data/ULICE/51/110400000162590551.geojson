@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162590551",
+    "SIFRA": 433,
+    "NAZIV": "Regentova ulica",
+    "NAZIV_KRATKO": "Regentova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200433
+  },
+  "bbox": [15.6442587, 46.5408388, 15.645906, 46.5442765],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6442587, 46.5408388],
+      [15.6444506, 46.5412395],
+      [15.6449136, 46.5422055],
+      [15.645906, 46.5442765]
+    ]
+  }
+}

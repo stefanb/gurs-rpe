@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162082211",
+    "SIFRA": 273,
+    "NAZIV": "Goljarjeva pot",
+    "NAZIV_KRATKO": "Goljarjeva pot",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110273
+  },
+  "bbox": [14.45233, 46.1011605, 14.4528323, 46.1023361],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4528323, 46.1023361],
+      [14.4526639, 46.102037],
+      [14.4524819, 46.1016733],
+      [14.4523697, 46.101469],
+      [14.45233, 46.1011605]
+    ]
+  }
+}

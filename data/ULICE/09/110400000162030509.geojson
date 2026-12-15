@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162030509",
+    "SIFRA": 834,
+    "NAZIV": "Podhod Ajdovščina",
+    "NAZIV_KRATKO": "Podhod Ajdovščina",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110834
+  },
+  "bbox": [14.5041523, 46.0541464, 14.5047786, 46.0542611],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5041523, 46.0542611],
+      [14.504431, 46.0542101],
+      [14.5047786, 46.0541464]
+    ]
+  }
+}

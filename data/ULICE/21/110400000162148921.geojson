@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162148921",
+    "SIFRA": 812,
+    "NAZIV": "Pod brezami",
+    "NAZIV_KRATKO": "Pod brezami",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110812
+  },
+  "bbox": [14.4939442, 46.0333819, 14.4944489, 46.0347816],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4944489, 46.0333819],
+      [14.4944471, 46.0333869],
+      [14.4942, 46.0340768],
+      [14.4939442, 46.0347816]
+    ]
+  }
+}

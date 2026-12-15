@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161982189",
+    "SIFRA": 308,
+    "NAZIV": "Grintovška ulica",
+    "NAZIV_KRATKO": "Grintovška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110308
+  },
+  "bbox": [14.5104953, 46.0798808, 14.510816, 46.0829366],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5104953, 46.0798808],
+      [14.5105519, 46.0802265],
+      [14.5107073, 46.0817475],
+      [14.5107376, 46.082104],
+      [14.5107433, 46.0821692],
+      [14.510816, 46.0829366]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161739837",
+    "SIFRA": 82,
+    "NAZIV": "Ulica Ilije Gregoriča",
+    "NAZIV_KRATKO": "Ulica Ilije Gregoriča",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120082
+  },
+  "bbox": [15.5946521, 45.902407, 15.5949603, 45.9036662],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5946521, 45.9036662],
+      [15.5949105, 45.9027072],
+      [15.5949179, 45.9025803],
+      [15.5949603, 45.902407]
+    ]
+  }
+}

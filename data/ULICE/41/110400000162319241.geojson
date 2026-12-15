@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162319241",
+    "SIFRA": 77,
+    "NAZIV": "Minoritski trg",
+    "NAZIV_KRATKO": "Minoritski trg",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160077
+  },
+  "bbox": [15.8714097, 46.4176452, 15.8716892, 46.4185745],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.8716237, 46.4178504],
+        [15.871497, 46.4181994],
+        [15.8714266, 46.4183392],
+        [15.8714097, 46.4185745]
+      ],
+      [
+        [15.8716892, 46.4176452],
+        [15.8716237, 46.4178504]
+      ]
+    ]
+  }
+}

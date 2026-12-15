@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162616885",
+    "SIFRA": 674,
+    "NAZIV": "Žabotova ulica",
+    "NAZIV_KRATKO": "Žabotova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200674
+  },
+  "bbox": [15.6233788, 46.557463, 15.6244154, 46.5595619],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6244154, 46.5595619],
+      [15.6240405, 46.5588326],
+      [15.6237226, 46.5582142],
+      [15.6233788, 46.557463]
+    ]
+  }
+}

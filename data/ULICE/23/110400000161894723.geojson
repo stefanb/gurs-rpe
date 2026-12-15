@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161894723",
+    "SIFRA": 44,
+    "NAZIV": "Pekarniška ulica",
+    "NAZIV_KRATKO": "Pekarniška ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo del Forno",
+    "SESTAVLJENA_SIFRA": 400040044
+  },
+  "bbox": [13.6592395, 45.5372907, 13.6594409, 45.5375074],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6592395, 45.5372907],
+      [13.6593328, 45.5374007],
+      [13.6594409, 45.5375074]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162482155",
+    "SIFRA": 42,
+    "NAZIV": "Jurčičeva cesta",
+    "NAZIV_KRATKO": "Jurčičeva cesta",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240042
+  },
+  "bbox": [15.1119484, 46.3626648, 15.1122672, 46.3645326],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1119484, 46.3626648],
+      [15.1120314, 46.3630962],
+      [15.1122672, 46.3645326]
+    ]
+  }
+}

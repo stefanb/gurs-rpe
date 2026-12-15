@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162553781",
+    "SIFRA": 105,
+    "NAZIV": "Gledališka ulica",
+    "NAZIV_KRATKO": "Gledališka ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200105
+  },
+  "bbox": [15.6443549, 46.5595153, 15.6444094, 46.5611208],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6444094, 46.5595153],
+      [15.6443865, 46.5601892],
+      [15.6443549, 46.5611208]
+    ]
+  }
+}

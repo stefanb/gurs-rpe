@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162031739",
+    "SIFRA": 34,
+    "NAZIV": "Bazoviška ulica",
+    "NAZIV_KRATKO": "Bazoviška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110034
+  },
+  "bbox": [14.5324773, 46.0593007, 14.5338448, 46.0595708],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5338448, 46.0595708],
+      [14.5329944, 46.059407],
+      [14.5324773, 46.0593007]
+    ]
+  }
+}

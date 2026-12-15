@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162394020",
+    "SIFRA": 53,
+    "NAZIV": "Vorančev trg",
+    "NAZIV_KRATKO": "Vorančev trg",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120053
+  },
+  "bbox": [15.0784222, 46.5074382, 15.0796915, 46.5087027],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0784222, 46.5074382],
+      [15.0787183, 46.5076565],
+      [15.0788267, 46.5080072],
+      [15.0796103, 46.5084919],
+      [15.0796915, 46.5087027]
+    ]
+  }
+}

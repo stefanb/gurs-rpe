@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162563822",
+    "SIFRA": 198,
+    "NAZIV": "Komenskega ulica",
+    "NAZIV_KRATKO": "Komenskega ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200198
+  },
+  "bbox": [15.633955, 46.5513392, 15.6378812, 46.5522123],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6378812, 46.5513392],
+      [15.6370929, 46.55152],
+      [15.6363056, 46.5516947],
+      [15.6347392, 46.5520392],
+      [15.633955, 46.5522123]
+    ]
+  }
+}

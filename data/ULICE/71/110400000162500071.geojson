@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162500071",
+    "SIFRA": 1,
+    "NAZIV": "Brigadirska cesta",
+    "NAZIV_KRATKO": "Brigadirska cesta",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453334",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400180001
+  },
+  "bbox": [14.3027185, 45.9626379, 14.3028544, 45.9646734],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3027185, 45.9646734],
+      [14.3027625, 45.9644715],
+      [14.3027571, 45.9643414],
+      [14.3028002, 45.9636629],
+      [14.3028544, 45.9626379]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161897585",
+    "SIFRA": 71,
+    "NAZIV": "Tržaška ulica",
+    "NAZIV_KRATKO": "Tržaška ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vicolo Trieste",
+    "SESTAVLJENA_SIFRA": 400040071
+  },
+  "bbox": [13.6588473, 45.5387467, 13.6592502, 45.5391367],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6588473, 45.5387467],
+      [13.6589998, 45.5387887],
+      [13.6590448, 45.5388072],
+      [13.6591653, 45.5389993],
+      [13.6592502, 45.5391367]
+    ]
+  }
+}

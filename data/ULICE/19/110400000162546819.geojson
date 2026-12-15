@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162546819",
+    "SIFRA": 45,
+    "NAZIV": "Celjska ulica",
+    "NAZIV_KRATKO": "Celjska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200045
+  },
+  "bbox": [15.6444654, 46.545035, 15.6455979, 46.5468302],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6455979, 46.5468302],
+      [15.6449064, 46.545729],
+      [15.6444654, 46.545035]
+    ]
+  }
+}

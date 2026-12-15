@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192366501",
+    "SIFRA": 24,
+    "NAZIV": "Trg Györgya Zale",
+    "NAZIV_KRATKO": "Trg Györgya Zale",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080558",
+    "DATUM_SYS": "2024-10-21",
+    "NAZIV_DJ": "Zala György tér",
+    "SESTAVLJENA_SIFRA": 590170024
+  },
+  "bbox": [16.4506958, 46.564638, 16.4514865, 46.5649434],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4514865, 46.5649434],
+      [16.4514349, 46.5649238],
+      [16.4513427, 46.5648888],
+      [16.4511208, 46.5648171],
+      [16.4509815, 46.5647749],
+      [16.4506958, 46.564638]
+    ]
+  }
+}

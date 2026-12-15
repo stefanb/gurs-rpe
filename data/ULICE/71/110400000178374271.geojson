@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178374271",
+    "SIFRA": 6,
+    "NAZIV": "Preserska cesta",
+    "NAZIV_KRATKO": "Preserska cesta",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100921679",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230460006
+  },
+  "bbox": [14.5981836, 46.1617695, 14.5990706, 46.1647918],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5981836, 46.1617695],
+      [14.598443, 46.1626534],
+      [14.5990706, 46.1647918]
+    ]
+  }
+}

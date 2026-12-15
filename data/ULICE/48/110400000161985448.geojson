@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161985448",
+    "SIFRA": 555,
+    "NAZIV": "Likozarjeva ulica",
+    "NAZIV_KRATKO": "Likozarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110555
+  },
+  "bbox": [14.5038832, 46.0597327, 14.5059884, 46.060127],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5059884, 46.0597327],
+      [14.5052301, 46.0598784],
+      [14.504365, 46.0600298],
+      [14.5038832, 46.060127]
+    ]
+  }
+}

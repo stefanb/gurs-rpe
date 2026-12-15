@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162094737",
+    "SIFRA": 1455,
+    "NAZIV": "Zaletelova ulica",
+    "NAZIV_KRATKO": "Zaletelova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111455
+  },
+  "bbox": [14.4544227, 46.101989, 14.4549786, 46.1028219],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4544227, 46.101989],
+      [14.454542, 46.1021884],
+      [14.4546472, 46.1023878],
+      [14.4547453, 46.1025722],
+      [14.4548229, 46.102672],
+      [14.4549786, 46.1028219]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161975134",
+    "SIFRA": 43,
+    "NAZIV": "Ulica Luke Svetca",
+    "NAZIV_KRATKO": "Ulica Luke Svetca",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650043
+  },
+  "bbox": [14.8366295, 46.0570217, 14.837202, 46.0579632],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8366295, 46.0579632],
+      [14.8369102, 46.0575075],
+      [14.8371285, 46.0571677],
+      [14.837202, 46.0570217]
+    ]
+  }
+}

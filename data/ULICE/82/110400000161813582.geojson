@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161813582",
+    "SIFRA": 76,
+    "NAZIV": "Varškova ulica",
+    "NAZIV_KRATKO": "Varškova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100076
+  },
+  "bbox": [14.5890177, 46.1405777, 14.5900022, 46.1409321],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5900022, 46.1409321],
+      [14.5896883, 46.1409175],
+      [14.5895462, 46.14089],
+      [14.5890177, 46.1405777]
+    ]
+  }
+}

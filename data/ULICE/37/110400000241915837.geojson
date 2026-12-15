@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241915837",
+    "SIFRA": 1548,
+    "NAZIV": "Francoska ulica",
+    "NAZIV_KRATKO": "Francoska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111548
+  },
+  "bbox": [14.5423144, 46.0631414, 14.5454371, 46.0683672],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5423144, 46.0683672],
+      [14.5423147, 46.0683669],
+      [14.5428984, 46.0673901],
+      [14.5442634, 46.0651056],
+      [14.5454371, 46.0631414]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161807931",
+    "SIFRA": 23,
+    "NAZIV": "Kasalova ulica",
+    "NAZIV_KRATKO": "Kasalova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100023
+  },
+  "bbox": [14.5960102, 46.1309014, 14.5961927, 46.1322332],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5960102, 46.1322332],
+      [14.596011, 46.1322268],
+      [14.5961927, 46.1309014]
+    ]
+  }
+}

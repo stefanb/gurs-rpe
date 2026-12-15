@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161986503",
+    "SIFRA": 617,
+    "NAZIV": "Med hmeljniki",
+    "NAZIV_KRATKO": "Med hmeljniki",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110617
+  },
+  "bbox": [14.5268874, 46.0669637, 14.5295744, 46.0685365],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5268874, 46.0669637],
+      [14.5279544, 46.0675694],
+      [14.5291101, 46.0682513],
+      [14.5294064, 46.0684391],
+      [14.5295744, 46.0685365]
+    ]
+  }
+}

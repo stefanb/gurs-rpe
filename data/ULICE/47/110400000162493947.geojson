@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162493947",
+    "SIFRA": 19,
+    "NAZIV": "Ulica bratov Mivšek",
+    "NAZIV_KRATKO": "Ulica bratov Mivšek",
+    "EID_OBCINA": "110200000110265670",
+    "EID_NASELJE": "110300000101450587",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 50010019
+  },
+  "bbox": [14.3627703, 45.9195317, 14.365007, 45.92251],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.365007, 45.9195317],
+      [14.364613, 45.9201189],
+      [14.3633941, 45.9217763],
+      [14.3628895, 45.9224633],
+      [14.3627703, 45.92251]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162359627",
+    "SIFRA": 12,
+    "NAZIV": "Moderndorferjeva pot",
+    "NAZIV_KRATKO": "Moderndorferjeva pot",
+    "EID_OBCINA": "110200000110271058",
+    "EID_NASELJE": "110300000101277857",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 740030012
+  },
+  "bbox": [14.8522216, 46.519111, 14.8534777, 46.5192506],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8534777, 46.5192506],
+      [14.8532056, 46.5192226],
+      [14.8529177, 46.5191892],
+      [14.8525496, 46.5191445],
+      [14.8522216, 46.519111]
+    ]
+  }
+}

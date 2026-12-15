@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162089141",
+    "SIFRA": 950,
+    "NAZIV": "Pri velikem kamnu",
+    "NAZIV_KRATKO": "Pri velikem kamnu",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110950
+  },
+  "bbox": [14.4753427, 46.0924011, 14.4766412, 46.0933409],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4753427, 46.0924011],
+      [14.4766412, 46.0933409]
+    ]
+  }
+}

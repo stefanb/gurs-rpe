@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162617859",
+    "SIFRA": 683,
+    "NAZIV": "Žolgarjeva ulica",
+    "NAZIV_KRATKO": "Žolgarjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200683
+  },
+  "bbox": [15.6390806, 46.5495173, 15.6437425, 46.5505979],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6390806, 46.5505979],
+      [15.6408568, 46.5501822],
+      [15.6421346, 46.549883],
+      [15.6437425, 46.5495173]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162484870",
+    "SIFRA": 66,
+    "NAZIV": "Rudarska cesta",
+    "NAZIV_KRATKO": "Rudarska cesta",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240066
+  },
+  "bbox": [15.1130394, 46.3579135, 15.1140609, 46.3596836],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1140609, 46.3579135],
+      [15.1130394, 46.3596836]
+    ]
+  }
+}

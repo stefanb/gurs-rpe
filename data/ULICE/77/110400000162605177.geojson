@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162605177",
+    "SIFRA": 566,
+    "NAZIV": "Ulica Ivana Zupančiča",
+    "NAZIV_KRATKO": "Ulica Ivana Zupančiča",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200566
+  },
+  "bbox": [15.6554668, 46.545156, 15.6557924, 46.5462428],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6554668, 46.545156],
+      [15.6557924, 46.5462428]
+    ]
+  }
+}

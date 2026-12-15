@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161865624",
+    "SIFRA": 3,
+    "NAZIV": "Kajuhova ulica",
+    "NAZIV_KRATKO": "Kajuhova ulica",
+    "EID_OBCINA": "110200000110269151",
+    "EID_NASELJE": "110300000100942675",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 390320003
+  },
+  "bbox": [14.812775, 45.9405214, 14.8134516, 45.9414591],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [14.8128413, 45.9414591],
+        [14.8131325, 45.9410311],
+        [14.813188, 45.9409638],
+        [14.812775, 45.9406454]
+      ],
+      [
+        [14.813188, 45.9409638],
+        [14.8134516, 45.9405214]
+      ]
+    ]
+  }
+}

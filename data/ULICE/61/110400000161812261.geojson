@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161812261",
+    "SIFRA": 37,
+    "NAZIV": "Mestni trg",
+    "NAZIV_KRATKO": "Mestni trg",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100037
+  },
+  "bbox": [14.5960508, 46.1392183, 14.5973114, 46.1395874],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5960508, 46.1395874],
+      [14.5960759, 46.1392183],
+      [14.5973114, 46.1392343]
+    ]
+  }
+}

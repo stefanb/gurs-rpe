@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162230778",
+    "SIFRA": 19,
+    "NAZIV": "Ščedne",
+    "NAZIV_KRATKO": "Ščedne",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101184418",
+    "DATUM_SYS": "2024-09-13",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840390019
+  },
+  "bbox": [13.6501292, 45.9661777, 13.6501835, 45.966346],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6501505, 45.9661777],
+      [13.6501835, 45.9662443],
+      [13.6501292, 45.966346]
+    ]
+  }
+}

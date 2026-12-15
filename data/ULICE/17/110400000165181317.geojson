@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165181317",
+    "SIFRA": 178,
+    "NAZIV": "Ulica Danila Zelena",
+    "NAZIV_KRATKO": "Ulica Danila Zelena",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Danilo Zelen",
+    "SESTAVLJENA_SIFRA": 500410178
+  },
+  "bbox": [13.7034515, 45.5403047, 13.7048787, 45.5410097],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7034515, 45.5410097],
+      [13.7036565, 45.540862],
+      [13.7038187, 45.5407679],
+      [13.7040644, 45.540654],
+      [13.7045318, 45.5404425],
+      [13.7048787, 45.5403047]
+    ]
+  }
+}

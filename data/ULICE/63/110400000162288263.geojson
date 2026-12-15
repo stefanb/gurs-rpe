@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162288263",
+    "SIFRA": 26,
+    "NAZIV": "Kogojeva ulica",
+    "NAZIV_KRATKO": "Kogojeva ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Marij Kogoj",
+    "SESTAVLJENA_SIFRA": 900060026
+  },
+  "bbox": [13.5674734, 45.5291173, 13.5674824, 45.5292296],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5674734, 45.5291173],
+      [13.5674824, 45.5292296]
+    ]
+  }
+}

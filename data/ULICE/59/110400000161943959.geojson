@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161943959",
+    "SIFRA": 28,
+    "NAZIV": "Mestni log IV",
+    "NAZIV_KRATKO": "Mestni log IV",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470028
+  },
+  "bbox": [14.868531, 45.6346473, 14.8688804, 45.6357932],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8688804, 45.6357932],
+      [14.8687903, 45.6348721],
+      [14.868715, 45.6347757],
+      [14.868531, 45.6346473]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161981298",
+    "SIFRA": 241,
+    "NAZIV": "Forsterjeva ulica",
+    "NAZIV_KRATKO": "Forsterjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110241
+  },
+  "bbox": [14.5164834, 46.0699935, 14.5170231, 46.0708489],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5164834, 46.0699935],
+      [14.5164937, 46.0700658],
+      [14.5167725, 46.0704621],
+      [14.5170231, 46.0708489]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000180400262",
+    "SIFRA": 7,
+    "NAZIV": "Pod macesni",
+    "NAZIV_KRATKO": "Pod macesni",
+    "EID_OBCINA": "110200000214278025",
+    "EID_NASELJE": "110300000180398772",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1640150007
+  },
+  "bbox": [14.5307955, 46.1846472, 14.5328381, 46.1864847],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5307955, 46.1846472],
+      [14.5316169, 46.185366],
+      [14.5316221, 46.1853708],
+      [14.5328381, 46.1864847]
+    ]
+  }
+}

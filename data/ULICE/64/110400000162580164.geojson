@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162580164",
+    "SIFRA": 342,
+    "NAZIV": "Orožnova ulica",
+    "NAZIV_KRATKO": "Orožnova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200342
+  },
+  "bbox": [15.6416803, 46.5588721, 15.6433506, 46.5590666],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6433506, 46.5588721],
+      [15.6425861, 46.5589447],
+      [15.6423086, 46.5589821],
+      [15.6416803, 46.5590666]
+    ]
+  }
+}

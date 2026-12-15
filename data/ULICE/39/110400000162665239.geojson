@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162665239",
+    "SIFRA": 36,
+    "NAZIV": "Minarikova ulica",
+    "NAZIV_KRATKO": "Minarikova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160036
+  },
+  "bbox": [15.4968162, 46.5369407, 15.4983735, 46.5373225],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4983735, 46.5373225],
+      [15.4968162, 46.5369407]
+    ]
+  }
+}

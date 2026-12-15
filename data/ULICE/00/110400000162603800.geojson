@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162603800",
+    "SIFRA": 554,
+    "NAZIV": "Ulica heroja Jevtiča",
+    "NAZIV_KRATKO": "Ulica heroja Jevtiča",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200554
+  },
+  "bbox": [15.6621927, 46.5587343, 15.6622416, 46.5606],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6622416, 46.5606],
+      [15.6621927, 46.5587343]
+    ]
+  }
+}

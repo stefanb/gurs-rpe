@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162586955",
+    "SIFRA": 401,
+    "NAZIV": "Pri cerkvi",
+    "NAZIV_KRATKO": "Pri cerkvi",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200401
+  },
+  "bbox": [15.6294625, 46.5571524, 15.6299027, 46.5578031],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6294625, 46.5571524],
+      [15.6296224, 46.557243],
+      [15.6299027, 46.5578031]
+    ]
+  }
+}

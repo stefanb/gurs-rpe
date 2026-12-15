@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162606068",
+    "SIFRA": 575,
+    "NAZIV": "Ulica kovinarjev",
+    "NAZIV_KRATKO": "Ulica kovinarjev",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200575
+  },
+  "bbox": [15.6583382, 46.5324326, 15.659879, 46.53377],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.659879, 46.53377],
+      [15.6583382, 46.5324326]
+    ]
+  }
+}

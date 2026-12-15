@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161871861",
+    "SIFRA": 14,
+    "NAZIV": "Sodnijska ulica",
+    "NAZIV_KRATKO": "Sodnijska ulica",
+    "EID_OBCINA": "110200000110269151",
+    "EID_NASELJE": "110300000100957947",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 391280014
+  },
+  "bbox": [14.7381604, 45.9538676, 14.7383141, 45.9552497],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7383141, 45.9538676],
+      [14.7381604, 45.9552497]
+    ]
+  }
+}

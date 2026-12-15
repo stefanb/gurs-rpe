@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143410",
+    "SIFRA": 59,
+    "NAZIV": "Ulica Jožeta Potočnika",
+    "NAZIV_KRATKO": "Ulica Jožeta Potočnika",
+    "EID_OBCINA": "110200000110273856",
+    "EID_NASELJE": "110300000101325250",
+    "DATUM_SYS": "2025-02-17",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1120120059
+  },
+  "bbox": [15.0739159, 46.5007414, 15.0752004, 46.5015425],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.0739159, 46.5008717],
+      [15.0744698, 46.5008251],
+      [15.0751993, 46.5007414],
+      [15.0752004, 46.5015425]
+    ]
+  }
+}

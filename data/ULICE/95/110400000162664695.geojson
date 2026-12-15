@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162664695",
+    "SIFRA": 69,
+    "NAZIV": "Vargova ulica",
+    "NAZIV_KRATKO": "Vargova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160069
+  },
+  "bbox": [15.5157313, 46.5405547, 15.5160867, 46.541428],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5160867, 46.5405547],
+      [15.5157313, 46.541428]
+    ]
+  }
+}

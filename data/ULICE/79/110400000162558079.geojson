@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162558079",
+    "SIFRA": 145,
+    "NAZIV": "Industrijska ulica",
+    "NAZIV_KRATKO": "Industrijska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200145
+  },
+  "bbox": [15.6589726, 46.5564886, 15.6590355, 46.5605979],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6589823, 46.5605979],
+      [15.6590125, 46.5604721],
+      [15.6590228, 46.5603655],
+      [15.6590355, 46.5601811],
+      [15.6590096, 46.5587421],
+      [15.6589726, 46.5564886]
+    ]
+  }
+}

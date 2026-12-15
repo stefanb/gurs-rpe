@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162009131",
+    "SIFRA": 84,
+    "NAZIV": "Brejčeva ulica",
+    "NAZIV_KRATKO": "Brejčeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110084
+  },
+  "bbox": [14.5187017, 46.0473378, 14.5196458, 46.0474998],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5187017, 46.0474998],
+      [14.5190594, 46.0474459],
+      [14.5192781, 46.0473985],
+      [14.5195365, 46.0473512],
+      [14.5196458, 46.0473378]
+    ]
+  }
+}

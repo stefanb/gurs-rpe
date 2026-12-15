@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162587847",
+    "SIFRA": 410,
+    "NAZIV": "Pristaniška ulica",
+    "NAZIV_KRATKO": "Pristaniška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200410
+  },
+  "bbox": [15.6407316, 46.5567485, 15.6410553, 46.5577337],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6410553, 46.5577337],
+      [15.6410358, 46.5575778],
+      [15.6409993, 46.5574143],
+      [15.6409424, 46.557237],
+      [15.6408445, 46.556998],
+      [15.6407316, 46.5567485]
+    ]
+  }
+}

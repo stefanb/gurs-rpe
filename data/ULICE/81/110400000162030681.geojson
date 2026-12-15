@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162030681",
+    "SIFRA": 155,
+    "NAZIV": "Ciglerjeva ulica",
+    "NAZIV_KRATKO": "Ciglerjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110155
+  },
+  "bbox": [14.526135, 46.0539166, 14.5266738, 46.0547707],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.526135, 46.0547707],
+      [14.5266738, 46.0539166]
+    ]
+  }
+}

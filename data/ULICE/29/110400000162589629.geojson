@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162589629",
+    "SIFRA": 426,
+    "NAZIV": "Rasbergerjeva ulica",
+    "NAZIV_KRATKO": "Rasbergerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200426
+  },
+  "bbox": [15.683646, 46.5258363, 15.6838112, 46.5268641],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6838112, 46.5268641],
+      [15.683646, 46.5258363]
+    ]
+  }
+}

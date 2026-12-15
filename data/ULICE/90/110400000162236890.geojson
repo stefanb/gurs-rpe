@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162236890",
+    "SIFRA": 6,
+    "NAZIV": "Goriška ulica",
+    "NAZIV_KRATKO": "Goriška ulica",
+    "EID_OBCINA": "110200000214279262",
+    "EID_NASELJE": "110300000101181661",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1830010006
+  },
+  "bbox": [13.6343893, 45.9313432, 13.6374476, 45.9328892],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6374476, 45.9313432],
+      [13.6370819, 45.9316425],
+      [13.6368637, 45.9317757],
+      [13.6363717, 45.932002],
+      [13.6343893, 45.9328892]
+    ]
+  }
+}

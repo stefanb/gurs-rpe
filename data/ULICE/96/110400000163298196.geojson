@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000163298196",
+    "SIFRA": 41,
+    "NAZIV": "Prevale",
+    "NAZIV_KRATKO": "Prevale",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010041
+  },
+  "bbox": [14.5470592, 46.1208833, 14.5486636, 46.1231045],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5470592, 46.1208833],
+      [14.5480619, 46.1222643],
+      [14.5486636, 46.1231045]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162380409",
+    "SIFRA": 3,
+    "NAZIV": "Dolinska ulica",
+    "NAZIV_KRATKO": "Dolinska ulica",
+    "EID_OBCINA": "110200000110277097",
+    "EID_NASELJE": "110300000101311466",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 350140003
+  },
+  "bbox": [13.9331466, 45.6036023, 13.93425, 45.6048078],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [13.933214, 45.6048078],
+        [13.9334807, 45.6036159],
+        [13.93425, 45.6036547]
+      ],
+      [
+        [13.9334807, 45.6036133],
+        [13.9331466, 45.6036023]
+      ]
+    ]
+  }
+}

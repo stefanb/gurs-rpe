@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000115192968",
+    "SIFRA": 17,
+    "NAZIV": "Prade - cesta XI",
+    "NAZIV_KRATKO": "Prade - cesta XI",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101024051",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Prade - Strada XI",
+    "SESTAVLJENA_SIFRA": 500700017
+  },
+  "bbox": [13.774967, 45.5387519, 13.7752058, 45.5401025],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.774967, 45.5387519],
+      [13.7749673, 45.538754],
+      [13.7750278, 45.539249],
+      [13.7750638, 45.5394411],
+      [13.7752058, 45.5401025]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162560992",
+    "SIFRA": 171,
+    "NAZIV": "Kagerjeva ulica",
+    "NAZIV_KRATKO": "Kagerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200171
+  },
+  "bbox": [15.6717871, 46.5424989, 15.6721706, 46.5437203],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6721706, 46.5437203],
+      [15.6720033, 46.5431857],
+      [15.6717871, 46.5424989]
+    ]
+  }
+}

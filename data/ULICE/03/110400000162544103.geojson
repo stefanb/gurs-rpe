@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544103",
+    "SIFRA": 20,
+    "NAZIV": "Benkova ulica",
+    "NAZIV_KRATKO": "Benkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200020
+  },
+  "bbox": [15.6739453, 46.5520414, 15.6756662, 46.5525626],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6739453, 46.5525626],
+      [15.6756662, 46.5520414]
+    ]
+  }
+}

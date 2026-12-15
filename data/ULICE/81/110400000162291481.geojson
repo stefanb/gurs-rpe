@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162291481",
+    "SIFRA": 55,
+    "NAZIV": "Teslova ulica",
+    "NAZIV_KRATKO": "Teslova ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Nikola Tesla",
+    "SESTAVLJENA_SIFRA": 900060055
+  },
+  "bbox": [13.5669526, 45.5280045, 13.5676363, 45.5283344],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5669526, 45.5280045],
+      [13.5669545, 45.5280056],
+      [13.5672557, 45.5281789],
+      [13.5672568, 45.5281796],
+      [13.5676347, 45.5283338],
+      [13.5676363, 45.5283344]
+    ]
+  }
+}

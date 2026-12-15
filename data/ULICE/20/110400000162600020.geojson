@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162600020",
+    "SIFRA": 520,
+    "NAZIV": "Travnerjeva ulica",
+    "NAZIV_KRATKO": "Travnerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200520
+  },
+  "bbox": [15.6108528, 46.5392318, 15.6123736, 46.5393346],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6108528, 46.5393346],
+      [15.6112554, 46.5393215],
+      [15.6119981, 46.5392764],
+      [15.6123736, 46.5392318]
+    ]
+  }
+}

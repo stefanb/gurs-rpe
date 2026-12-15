@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161932754",
+    "SIFRA": 12,
+    "NAZIV": "Ulica Antona Kotarja Martina",
+    "NAZIV_KRATKO": "Ulica Antona Kotarja Martina",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100985211",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430430012
+  },
+  "bbox": [14.6109295, 46.2344329, 14.6129614, 46.2348319],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6129614, 46.2344329],
+      [14.6109295, 46.2348319]
+    ]
+  }
+}

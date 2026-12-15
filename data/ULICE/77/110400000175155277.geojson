@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000175155277",
+    "SIFRA": 18,
+    "NAZIV": "Dvorjanska ulica",
+    "NAZIV_KRATKO": "Dvorjanska ulica",
+    "EID_OBCINA": "110200000110266306",
+    "EID_NASELJE": "110300000101025538",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 120050018
+  },
+  "bbox": [14.4850633, 46.2576472, 14.4876196, 46.2583097],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4876196, 46.2576472],
+      [14.4862352, 46.2580089],
+      [14.4850633, 46.2583097]
+    ]
+  }
+}

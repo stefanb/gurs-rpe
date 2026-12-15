@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000184372798",
+    "SIFRA": 1515,
+    "NAZIV": "Černigojeva ulica",
+    "NAZIV_KRATKO": "Černigojeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111515
+  },
+  "bbox": [14.4732523, 46.0656037, 14.4740446, 46.0679086],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4740446, 46.0679086],
+      [14.4733553, 46.0662745],
+      [14.4734467, 46.0660468],
+      [14.4732523, 46.0656037]
+    ]
+  }
+}

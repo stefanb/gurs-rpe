@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162084779",
+    "SIFRA": 577,
+    "NAZIV": "Mačkov kot",
+    "NAZIV_KRATKO": "Mačkov kot",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110577
+  },
+  "bbox": [14.4579428, 46.1106248, 14.4590959, 46.1106554],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4590959, 46.1106248],
+      [14.458419, 46.1106305],
+      [14.4579428, 46.1106554]
+    ]
+  }
+}

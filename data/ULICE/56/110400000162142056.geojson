@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162142056",
+    "SIFRA": 1313,
+    "NAZIV": "Ulica Rudolfa Janežiča",
+    "NAZIV_KRATKO": "Ulica Rudolfa Janežiča",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111313
+  },
+  "bbox": [14.4560605, 46.047704, 14.4566119, 46.0483731],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4560605, 46.047704],
+      [14.4560652, 46.0477097],
+      [14.4563123, 46.0480121],
+      [14.4566096, 46.0483704],
+      [14.4566119, 46.0483731]
+    ]
+  }
+}

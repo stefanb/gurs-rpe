@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162550258",
+    "SIFRA": 74,
+    "NAZIV": "Dornikova ulica",
+    "NAZIV_KRATKO": "Dornikova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200074
+  },
+  "bbox": [15.599269, 46.5353104, 15.5996224, 46.5357604],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5996224, 46.5357604],
+      [15.599269, 46.5357507],
+      [15.5992923, 46.5353104]
+    ]
+  }
+}

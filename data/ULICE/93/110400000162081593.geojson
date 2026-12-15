@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162081593",
+    "SIFRA": 160,
+    "NAZIV": "Cizejeva ulica",
+    "NAZIV_KRATKO": "Cizejeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110160
+  },
+  "bbox": [14.468878, 46.1141954, 14.470999, 46.1142122],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.468878, 46.1142095],
+      [14.4696602, 46.1141965],
+      [14.4697258, 46.1141954],
+      [14.470999, 46.1142122]
+    ]
+  }
+}

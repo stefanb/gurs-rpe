@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194668847",
+    "SIFRA": 6,
+    "NAZIV": "Nova ulica",
+    "NAZIV_KRATKO": "Nova ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000194667790",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800120006
+  },
+  "bbox": [16.1390915, 46.6534942, 16.1394274, 46.6549527],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1390915, 46.6534942],
+      [16.1392424, 46.6541021],
+      [16.139359, 46.65464],
+      [16.1394274, 46.6549527]
+    ]
+  }
+}

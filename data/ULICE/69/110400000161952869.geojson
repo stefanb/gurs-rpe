@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161952869",
+    "SIFRA": 42,
+    "NAZIV": "Gregorčičeva ulica",
+    "NAZIV_KRATKO": "Gregorčičeva ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2024-11-26",
+    "NAZIV_DJ": "Via Simon Gregorčič",
+    "SESTAVLJENA_SIFRA": 500410042
+  },
+  "bbox": [13.7314389, 45.5460035, 13.73168, 45.5465668],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7314389, 45.5465668],
+      [13.731516, 45.5463482],
+      [13.7316214, 45.5461021],
+      [13.73168, 45.5460035]
+    ]
+  }
+}

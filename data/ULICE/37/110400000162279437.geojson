@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162279437",
+    "SIFRA": 8,
+    "NAZIV": "Gubčeva ulica",
+    "NAZIV_KRATKO": "Gubčeva ulica",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410008
+  },
+  "bbox": [16.1426271, 46.4079457, 16.1441025, 46.4081087],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1441025, 46.4079457],
+      [16.1438283, 46.4079694],
+      [16.1426271, 46.4081087]
+    ]
+  }
+}

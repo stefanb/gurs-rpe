@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162141835",
+    "SIFRA": 1236,
+    "NAZIV": "Ulica borca Petra",
+    "NAZIV_KRATKO": "Ulica borca Petra",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111236
+  },
+  "bbox": [14.4503581, 46.0335091, 14.4519175, 46.0361688],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4519175, 46.0335091],
+      [14.4519154, 46.0335124],
+      [14.4515699, 46.0340488],
+      [14.4511786, 46.0346728],
+      [14.4508161, 46.035272],
+      [14.4503581, 46.0361688]
+    ]
+  }
+}

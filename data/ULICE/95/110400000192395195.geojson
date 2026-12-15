@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192395195",
+    "SIFRA": 7,
+    "NAZIV": "Slepa ulica",
+    "NAZIV_KRATKO": "Slepa ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080129",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Zsákutca",
+    "SESTAVLJENA_SIFRA": 590150007
+  },
+  "bbox": [16.3788011, 46.5534659, 16.3788934, 46.5541296],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3788934, 46.5534659],
+      [16.3788609, 46.5536873],
+      [16.3788011, 46.5538725],
+      [16.3788092, 46.5539616],
+      [16.378831, 46.5541296]
+    ]
+  }
+}

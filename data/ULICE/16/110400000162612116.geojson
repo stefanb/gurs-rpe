@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162612116",
+    "SIFRA": 631,
+    "NAZIV": "Vidičeva ulica",
+    "NAZIV_KRATKO": "Vidičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200631
+  },
+  "bbox": [15.6734559, 46.5311178, 15.6746979, 46.5325757],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6734559, 46.5325757],
+      [15.6738092, 46.5321311],
+      [15.6744593, 46.5313884],
+      [15.6746979, 46.5311178]
+    ]
+  }
+}

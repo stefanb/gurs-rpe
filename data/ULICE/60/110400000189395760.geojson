@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189395760",
+    "SIFRA": 76,
+    "NAZIV": "Na livadi",
+    "NAZIV_KRATKO": "Na livadi",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160076
+  },
+  "bbox": [15.4894531, 46.5362562, 15.490913, 46.5370632],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4894531, 46.5362562],
+      [15.4908919, 46.5370538],
+      [15.490913, 46.5370632]
+    ]
+  }
+}

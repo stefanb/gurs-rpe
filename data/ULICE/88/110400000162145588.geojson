@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162145588",
+    "SIFRA": 1416,
+    "NAZIV": "Vrhovci, cesta XVI",
+    "NAZIV_KRATKO": "Vrhovci, cesta XVI",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111416
+  },
+  "bbox": [14.455787, 46.045414, 14.4565711, 46.0461754],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4565711, 46.0461754],
+      [14.4562817, 46.0458882],
+      [14.4560204, 46.0456188],
+      [14.455787, 46.045414]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162544442",
+    "SIFRA": 23,
+    "NAZIV": "Bergantova ulica",
+    "NAZIV_KRATKO": "Bergantova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200023
+  },
+  "bbox": [15.6219661, 46.5497529, 15.6230801, 46.5501019],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6230801, 46.5497529],
+      [15.6219661, 46.5501019]
+    ]
+  }
+}

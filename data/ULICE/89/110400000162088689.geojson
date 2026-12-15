@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162088689",
+    "SIFRA": 929,
+    "NAZIV": "Prašnikarjeva ulica",
+    "NAZIV_KRATKO": "Prašnikarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110929
+  },
+  "bbox": [14.4600236, 46.1015628, 14.4606157, 46.1020714],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4606157, 46.1020714],
+      [14.4602897, 46.1017868],
+      [14.4600236, 46.1015628]
+    ]
+  }
+}

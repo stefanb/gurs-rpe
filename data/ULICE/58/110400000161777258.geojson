@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161777258",
+    "SIFRA": 225,
+    "NAZIV": "Ulica bratov Vedenikov",
+    "NAZIV_KRATKO": "Ulica bratov Vedenikov",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030225
+  },
+  "bbox": [15.245101, 46.2522489, 15.24549, 46.2527775],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.24549, 46.2527775],
+      [15.2454263, 46.2526782],
+      [15.2453357, 46.2525559],
+      [15.2452652, 46.2524497],
+      [15.2451446, 46.2522973],
+      [15.245101, 46.2522489]
+    ]
+  }
+}

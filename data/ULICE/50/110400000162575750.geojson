@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162575750",
+    "SIFRA": 303,
+    "NAZIV": "Muratova ulica",
+    "NAZIV_KRATKO": "Muratova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200303
+  },
+  "bbox": [15.6563675, 46.5449156, 15.6597318, 46.5452372],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6563675, 46.5452372],
+      [15.6576055, 46.5451317],
+      [15.6597318, 46.5449156]
+    ]
+  }
+}

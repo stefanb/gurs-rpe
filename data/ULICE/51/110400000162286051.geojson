@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162286051",
+    "SIFRA": 4,
+    "NAZIV": "Bidovčeva ulica",
+    "NAZIV_KRATKO": "Bidovčeva ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Ferdo Bidovec",
+    "SESTAVLJENA_SIFRA": 900060004
+  },
+  "bbox": [13.5686131, 45.5269647, 13.5692484, 45.5270712],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5686131, 45.5269647],
+      [13.5689279, 45.5270484],
+      [13.5689315, 45.5270493],
+      [13.5692484, 45.5270712]
+    ]
+  }
+}

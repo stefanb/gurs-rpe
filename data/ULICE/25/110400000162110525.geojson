@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162110525",
+    "SIFRA": 7,
+    "NAZIV": "Kopitarjev trg",
+    "NAZIV_KRATKO": "Kopitarjev trg",
+    "EID_OBCINA": "110200000110276446",
+    "EID_NASELJE": "110300000101110132",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1380140007
+  },
+  "bbox": [14.4909284, 46.1866312, 14.4920102, 46.1869562],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4920102, 46.1869562],
+      [14.4916028, 46.1868691],
+      [14.491325, 46.186778],
+      [14.4910574, 46.1866732],
+      [14.4909284, 46.1866312]
+    ]
+  }
+}

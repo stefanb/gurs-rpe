@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162580321",
+    "SIFRA": 344,
+    "NAZIV": "Osterčeva ulica",
+    "NAZIV_KRATKO": "Osterčeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200344
+  },
+  "bbox": [15.6734605, 46.5281496, 15.6750601, 46.5292815],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6734605, 46.5292815],
+      [15.6748965, 46.528255],
+      [15.6750601, 46.5281496]
+    ]
+  }
+}

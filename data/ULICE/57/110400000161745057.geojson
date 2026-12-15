@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161745057",
+    "SIFRA": 65,
+    "NAZIV": "Slomškova ulica",
+    "NAZIV_KRATKO": "Slomškova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120065
+  },
+  "bbox": [15.6033051, 45.9047139, 15.6053745, 45.9054531],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6053745, 45.9054531],
+      [15.6048909, 45.9052637],
+      [15.604521, 45.9051202],
+      [15.6040542, 45.9049772],
+      [15.6033051, 45.9047139]
+    ]
+  }
+}

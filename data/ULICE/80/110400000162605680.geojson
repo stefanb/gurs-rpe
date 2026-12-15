@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162605680",
+    "SIFRA": 571,
+    "NAZIV": "Ulica Jožice Flander",
+    "NAZIV_KRATKO": "Ulica Jožice Flander",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200571
+  },
+  "bbox": [15.6563698, 46.5355496, 15.657406, 46.5365094],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.657406, 46.5365094],
+      [15.6563698, 46.5355496]
+    ]
+  }
+}

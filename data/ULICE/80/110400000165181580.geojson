@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165181580",
+    "SIFRA": 179,
+    "NAZIV": "Ulica Ob parku",
+    "NAZIV_KRATKO": "Ulica Ob parku",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Del parco",
+    "SESTAVLJENA_SIFRA": 500410179
+  },
+  "bbox": [13.7057988, 45.5395359, 13.7066243, 45.5401294],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7057988, 45.5401294],
+      [13.7060624, 45.5400683],
+      [13.7063029, 45.540015],
+      [13.7066243, 45.5399144],
+      [13.7064519, 45.5395387],
+      [13.7064506, 45.5395359]
+    ]
+  }
+}

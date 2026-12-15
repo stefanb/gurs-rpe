@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162458528",
+    "SIFRA": 24,
+    "NAZIV": "Soška ulica",
+    "NAZIV_KRATKO": "Soška ulica",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600024
+  },
+  "bbox": [13.7326517, 46.187956, 13.7329351, 46.1888247],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7329351, 46.187956],
+      [13.7329165, 46.1887644],
+      [13.7326517, 46.1888247]
+    ]
+  }
+}

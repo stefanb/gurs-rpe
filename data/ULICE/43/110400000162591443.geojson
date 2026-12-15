@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162591443",
+    "SIFRA": 442,
+    "NAZIV": "Ronkova ulica",
+    "NAZIV_KRATKO": "Ronkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200442
+  },
+  "bbox": [15.678607, 46.5261819, 15.6792061, 46.5284866],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6792061, 46.5284866],
+      [15.678607, 46.5261819]
+    ]
+  }
+}

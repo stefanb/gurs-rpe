@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000160880996",
+    "SIFRA": 9,
+    "NAZIV": "Pod Knapovko",
+    "NAZIV_KRATKO": "Pod Knapovko",
+    "EID_OBCINA": "110200000110280554",
+    "EID_NASELJE": "110300000101064511",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 990150009
+  },
+  "bbox": [15.1761758, 46.0625167, 15.1763314, 46.0640898],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1763314, 46.0640898],
+      [15.1763205, 46.0637884],
+      [15.1762911, 46.0633892],
+      [15.1762276, 46.0628688],
+      [15.1761758, 46.0625167]
+    ]
+  }
+}

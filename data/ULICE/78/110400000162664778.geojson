@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162664778",
+    "SIFRA": 70,
+    "NAZIV": "Vertnikova ulica",
+    "NAZIV_KRATKO": "Vertnikova ulica",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160070
+  },
+  "bbox": [15.5161137, 46.5406318, 15.5165016, 46.541498],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5165016, 46.5406318],
+      [15.516419, 46.5407414],
+      [15.5163888, 46.5407879],
+      [15.5163661, 46.5408303],
+      [15.5163455, 46.540886],
+      [15.5161137, 46.541498]
+    ]
+  }
+}

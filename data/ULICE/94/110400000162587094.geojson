@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162587094",
+    "SIFRA": 402,
+    "NAZIV": "Pri parku",
+    "NAZIV_KRATKO": "Pri parku",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200402
+  },
+  "bbox": [15.6443001, 46.5639545, 15.6481717, 46.5639944],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6481717, 46.5639944],
+      [15.6464544, 46.5639778],
+      [15.6443001, 46.5639545]
+    ]
+  }
+}

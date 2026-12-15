@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162562931",
+    "SIFRA": 189,
+    "NAZIV": "Ključavničarska ulica",
+    "NAZIV_KRATKO": "Ključavničarska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200189
+  },
+  "bbox": [15.6479888, 46.5571187, 15.6480193, 46.5575216],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6480193, 46.5575216],
+      [15.6479888, 46.5571187]
+    ]
+  }
+}

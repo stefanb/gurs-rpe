@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162631843",
+    "SIFRA": 13,
+    "NAZIV": "Na ledini",
+    "NAZIV_KRATKO": "Na ledini",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101479131",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600080013
+  },
+  "bbox": [15.6519837, 46.4726348, 15.652834, 46.4736435],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6519837, 46.4736435],
+      [15.6523928, 46.4731353],
+      [15.652834, 46.4726348]
+    ]
+  }
+}

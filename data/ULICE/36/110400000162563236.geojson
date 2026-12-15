@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162563236",
+    "SIFRA": 192,
+    "NAZIV": "Knifičeva ulica",
+    "NAZIV_KRATKO": "Knifičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200192
+  },
+  "bbox": [15.6759422, 46.5266424, 15.6765565, 46.5284394],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6765565, 46.5284394],
+      [15.6765348, 46.5283315],
+      [15.6765189, 46.5282783],
+      [15.6764887, 46.5281821],
+      [15.6759422, 46.5266424]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162051257",
+    "SIFRA": 851,
+    "NAZIV": "Polje, cesta I",
+    "NAZIV_KRATKO": "Polje, cesta I",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110851
+  },
+  "bbox": [14.5757283, 46.0559171, 14.5770128, 46.055928],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5757283, 46.0559171],
+      [14.5770128, 46.055928]
+    ]
+  }
+}

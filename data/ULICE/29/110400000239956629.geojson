@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000239956629",
+    "SIFRA": 40,
+    "NAZIV": "Ulica Bojana Belne",
+    "NAZIV_KRATKO": "Ulica Bojana Belne",
+    "EID_OBCINA": "110200000110274409",
+    "EID_NASELJE": "110300000101488553",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1180150040
+  },
+  "bbox": [15.6468031, 46.6816326, 15.6477095, 46.6827578],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6468031, 46.6827578],
+      [15.6468702, 46.6826771],
+      [15.6469378, 46.6825902],
+      [15.6470615, 46.6824377],
+      [15.6471827, 46.6822934],
+      [15.6477095, 46.6816326]
+    ]
+  }
+}

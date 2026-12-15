@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162486065",
+    "SIFRA": 12,
+    "NAZIV": "Cesta III",
+    "NAZIV_KRATKO": "Cesta III",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240012
+  },
+  "bbox": [15.1243026, 46.3565473, 15.1275361, 46.3590165],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1275361, 46.3565473],
+      [15.1243026, 46.3590165]
+    ]
+  }
+}

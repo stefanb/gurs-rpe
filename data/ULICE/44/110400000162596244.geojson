@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162596244",
+    "SIFRA": 484,
+    "NAZIV": "Strma ulica",
+    "NAZIV_KRATKO": "Strma ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200484
+  },
+  "bbox": [15.6362961, 46.557645, 15.6368701, 46.5589972],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6368701, 46.5589972],
+      [15.6365319, 46.5581893],
+      [15.6362961, 46.557645]
+    ]
+  }
+}

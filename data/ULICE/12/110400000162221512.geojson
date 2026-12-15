@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162221512",
+    "SIFRA": 4,
+    "NAZIV": "Humarji",
+    "NAZIV_KRATKO": "Humarji",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090004
+  },
+  "bbox": [13.6378153, 46.1177089, 13.6379789, 46.1177175],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6378153, 46.1177089],
+      [13.6379789, 46.1177175]
+    ]
+  }
+}

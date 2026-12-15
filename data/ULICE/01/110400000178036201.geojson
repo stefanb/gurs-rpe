@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178036201",
+    "SIFRA": 4,
+    "NAZIV": "Na Loki",
+    "NAZIV_KRATKO": "Na Loki",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100908817",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230150004
+  },
+  "bbox": [14.6129616, 46.1810622, 14.6131414, 46.1817318],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6129616, 46.1817318],
+      [14.6129903, 46.1816652],
+      [14.6131414, 46.1810622]
+    ]
+  }
+}

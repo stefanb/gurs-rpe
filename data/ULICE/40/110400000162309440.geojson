@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162309440",
+    "SIFRA": 4,
+    "NAZIV": "Arnuševa ulica",
+    "NAZIV_KRATKO": "Arnuševa ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160004
+  },
+  "bbox": [15.8842015, 46.417167, 15.8854835, 46.4172385],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8854835, 46.417167],
+      [15.8842015, 46.4172385]
+    ]
+  }
+}

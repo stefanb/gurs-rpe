@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161834406",
+    "SIFRA": 15,
+    "NAZIV": "Jarčeva ulica",
+    "NAZIV_KRATKO": "Jarčeva ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100015
+  },
+  "bbox": [14.596594, 46.1473127, 14.5966069, 46.1473217],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.596594, 46.1473127],
+      [14.5966069, 46.1473217]
+    ]
+  }
+}

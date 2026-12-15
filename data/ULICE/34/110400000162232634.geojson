@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162232634",
+    "SIFRA": 35,
+    "NAZIV": "Trg Edvarda Kardelja",
+    "NAZIV_KRATKO": "Trg Edvarda Kardelja",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260035
+  },
+  "bbox": [13.6483772, 45.9562478, 13.6498591, 45.9571815],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6485093, 45.9571815],
+      [13.6498591, 45.9569643],
+      [13.6496512, 45.9562478],
+      [13.6483772, 45.9564375],
+      [13.6485093, 45.9571815]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243504365",
+    "SIFRA": 734,
+    "NAZIV": "Ulica Ruperta Pivca",
+    "NAZIV_KRATKO": "Ulica Ruperta Pivca",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200734
+  },
+  "bbox": [15.6860846, 46.5333465, 15.6875001, 46.5342427],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6875001, 46.5342427],
+      [15.6870264, 46.5333511],
+      [15.6870057, 46.5333465],
+      [15.6869817, 46.5333466],
+      [15.6860846, 46.5337311]
+    ]
+  }
+}

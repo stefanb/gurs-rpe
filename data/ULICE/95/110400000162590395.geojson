@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162590395",
+    "SIFRA": 431,
+    "NAZIV": "Reberškova ulica",
+    "NAZIV_KRATKO": "Reberškova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200431
+  },
+  "bbox": [15.6227007, 46.5491526, 15.6237852, 46.5508685],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6237852, 46.5508685],
+      [15.6233, 46.5501008],
+      [15.6230801, 46.5497529],
+      [15.6229101, 46.549484],
+      [15.6227007, 46.5491526]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241646911",
+    "SIFRA": 709,
+    "NAZIV": "Franckina ulica",
+    "NAZIV_KRATKO": "Franckina ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200709
+  },
+  "bbox": [15.6849225, 46.5168196, 15.6859835, 46.5182597],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6849225, 46.5182597],
+      [15.6859835, 46.5168196]
+    ]
+  }
+}

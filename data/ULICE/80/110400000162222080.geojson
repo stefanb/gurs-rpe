@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162222080",
+    "SIFRA": 9,
+    "NAZIV": "Močila",
+    "NAZIV_KRATKO": "Močila",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090009
+  },
+  "bbox": [13.6296743, 46.1223432, 13.6296985, 46.1223492],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6296743, 46.1223432],
+      [13.6296985, 46.1223492]
+    ]
+  }
+}

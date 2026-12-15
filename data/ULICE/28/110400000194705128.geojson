@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194705128",
+    "SIFRA": 96,
+    "NAZIV": "Ulica Jožefa Grleca",
+    "NAZIV_KRATKO": "Ulica Jožefa Grleca",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060096
+  },
+  "bbox": [16.1548762, 46.6518117, 16.1558339, 46.652503],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1558339, 46.6518117],
+      [16.1558328, 46.6518122],
+      [16.1548762, 46.6521542],
+      [16.1551132, 46.652503]
+    ]
+  }
+}

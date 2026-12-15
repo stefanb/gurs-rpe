@@ -1,0 +1,15 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162251188",
+    "SIFRA": 6,
+    "NAZIV": "Ravne",
+    "NAZIV_KRATKO": "Ravne",
+    "EID_OBCINA": "110200000214278538",
+    "EID_NASELJE": "110300000101204034",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1700200006
+  },
+  "geometry": null
+}

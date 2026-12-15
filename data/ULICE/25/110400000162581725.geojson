@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162581725",
+    "SIFRA": 356,
+    "NAZIV": "Perunova ulica",
+    "NAZIV_KRATKO": "Perunova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200356
+  },
+  "bbox": [15.6215525, 46.5428866, 15.6224326, 46.5434303],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6215525, 46.5434303],
+      [15.6224326, 46.5428866]
+    ]
+  }
+}

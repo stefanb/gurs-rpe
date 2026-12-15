@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201602680",
+    "SIFRA": 186,
+    "NAZIV": "Ograja",
+    "NAZIV_KRATKO": "Ograja",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320186
+  },
+  "bbox": [15.1480959, 45.7948922, 15.1486327, 45.7956371],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1486327, 45.7956371],
+      [15.148451, 45.795194],
+      [15.1480959, 45.7948922]
+    ]
+  }
+}

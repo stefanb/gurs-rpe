@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162010576",
+    "SIFRA": 212,
+    "NAZIV": "Dolničarjeva ulica",
+    "NAZIV_KRATKO": "Dolničarjeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110212
+  },
+  "bbox": [14.5078531, 46.0508742, 14.5090142, 46.0510378],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5090142, 46.0510378],
+      [14.5086456, 46.0509891],
+      [14.5078531, 46.0508742]
+    ]
+  }
+}

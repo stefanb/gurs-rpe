@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162152790",
+    "SIFRA": 940,
+    "NAZIV": "Preserska ulica",
+    "NAZIV_KRATKO": "Preserska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110940
+  },
+  "bbox": [14.5023556, 46.0258291, 14.5026591, 46.0270805],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5023556, 46.0270805],
+      [14.5023569, 46.0270749],
+      [14.5025409, 46.0262859],
+      [14.5026591, 46.0258291]
+    ]
+  }
+}

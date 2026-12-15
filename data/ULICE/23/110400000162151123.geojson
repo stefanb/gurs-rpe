@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162151123",
+    "SIFRA": 68,
+    "NAZIV": "Borovniška ulica",
+    "NAZIV_KRATKO": "Borovniška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110068
+  },
+  "bbox": [14.5026599, 46.0259598, 14.5029341, 46.0271219],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5026599, 46.0271219],
+      [14.5026616, 46.0271142],
+      [14.5027933, 46.0265508],
+      [14.5029341, 46.0259598]
+    ]
+  }
+}

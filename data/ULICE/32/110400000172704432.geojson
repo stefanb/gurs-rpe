@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000172704432",
+    "SIFRA": 23,
+    "NAZIV": "Drenova ulica",
+    "NAZIV_KRATKO": "Drenova ulica",
+    "EID_OBCINA": "110200000110277097",
+    "EID_NASELJE": "110300000101309569",
+    "DATUM_SYS": "2023-08-08",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 350100023
+  },
+  "bbox": [13.9406866, 45.6013131, 13.9420992, 45.6015017],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9406866, 45.6013131],
+      [13.9420992, 45.6015017]
+    ]
+  }
+}

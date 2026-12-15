@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162126794",
+    "SIFRA": 381,
+    "NAZIV": "Jesihov štradon",
+    "NAZIV_KRATKO": "Jesihov štradon",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110381
+  },
+  "bbox": [14.525448, 46.0275015, 14.5273429, 46.0292559],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.525448, 46.0275015],
+      [14.5262112, 46.0282032],
+      [14.5267426, 46.0287233],
+      [14.5271455, 46.0290924],
+      [14.5273429, 46.0292559]
+    ]
+  }
+}

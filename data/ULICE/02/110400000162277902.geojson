@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162277902",
+    "SIFRA": 24,
+    "NAZIV": "Ulica dr. Ozvalda",
+    "NAZIV_KRATKO": "Ulica dr. Ozvalda",
+    "EID_OBCINA": "110200000110271728",
+    "EID_NASELJE": "110300000101224909",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 870410024
+  },
+  "bbox": [16.1552994, 46.4054239, 16.1586396, 46.4062565],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1552994, 46.4062565],
+      [16.1555163, 46.4062067],
+      [16.1563942, 46.4059789],
+      [16.1574556, 46.4056978],
+      [16.1583873, 46.4054595],
+      [16.1586396, 46.4054239]
+    ]
+  }
+}

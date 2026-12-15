@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162520939",
+    "SIFRA": 14,
+    "NAZIV": "Efenkova ulica",
+    "NAZIV_KRATKO": "Efenkova ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380014
+  },
+  "bbox": [15.1669275, 46.2535234, 15.1678709, 46.253659],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1678709, 46.2535234],
+      [15.1669275, 46.253659]
+    ]
+  }
+}

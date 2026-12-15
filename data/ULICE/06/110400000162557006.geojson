@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162557006",
+    "SIFRA": 136,
+    "NAZIV": "Hlebova ulica",
+    "NAZIV_KRATKO": "Hlebova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200136
+  },
+  "bbox": [15.6395536, 46.5536303, 15.6404087, 46.5552401],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6404087, 46.5552401],
+      [15.6399247, 46.5542172],
+      [15.6398695, 46.554121],
+      [15.6397203, 46.5538826],
+      [15.6395536, 46.5536303]
+    ]
+  }
+}

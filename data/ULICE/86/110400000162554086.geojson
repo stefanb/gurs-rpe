@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162554086",
+    "SIFRA": 108,
+    "NAZIV": "Ulica Goceta Delčeva",
+    "NAZIV_KRATKO": "Ulica Goceta Delčeva",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200108
+  },
+  "bbox": [15.6690114, 46.5513732, 15.673197, 46.5525887],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6690114, 46.5525887],
+      [15.6697613, 46.5523734],
+      [15.6703613, 46.5522011],
+      [15.6704357, 46.5521824],
+      [15.6712401, 46.5519466],
+      [15.673197, 46.5513732]
+    ]
+  }
+}

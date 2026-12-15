@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162410917",
+    "SIFRA": 75,
+    "NAZIV": "Ulica Sagadinovih",
+    "NAZIV_KRATKO": "Ulica Sagadinovih",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870075
+  },
+  "bbox": [15.5692344, 46.3960863, 15.5699552, 46.3961238],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5699552, 46.3960863],
+      [15.5696806, 46.3961002],
+      [15.5694512, 46.3961114],
+      [15.5692344, 46.3961238]
+    ]
+  }
+}

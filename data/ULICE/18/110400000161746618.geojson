@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161746618",
+    "SIFRA": 88,
+    "NAZIV": "Vegova ulica",
+    "NAZIV_KRATKO": "Vegova ulica",
+    "EID_OBCINA": "110200000110266058",
+    "EID_NASELJE": "110300000100847841",
+    "DATUM_SYS": "2023-08-28",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 90120088
+  },
+  "bbox": [15.593027, 45.9156243, 15.5948215, 45.9156268],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.593027, 45.9156243],
+      [15.5948215, 45.9156268]
+    ]
+  }
+}

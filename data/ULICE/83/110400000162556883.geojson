@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162556883",
+    "SIFRA": 133,
+    "NAZIV": "Hektorovičeva ulica",
+    "NAZIV_KRATKO": "Hektorovičeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200133
+  },
+  "bbox": [15.6702599, 46.5498012, 15.67215, 46.5503542],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6702599, 46.5503542],
+      [15.6709782, 46.5501498],
+      [15.6714778, 46.550006],
+      [15.67215, 46.5498012]
+    ]
+  }
+}

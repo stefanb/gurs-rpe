@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161914265",
+    "SIFRA": 65,
+    "NAZIV": "Ulica Cankarjevega bataljona",
+    "NAZIV_KRATKO": "Ulica Cankarjevega bataljona",
+    "EID_OBCINA": "110200000110277253",
+    "EID_NASELJE": "110300000100978273",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 410070065
+  },
+  "bbox": [14.0659801, 46.4315811, 14.067597, 46.4323527],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.0660123, 46.4323527],
+      [14.0659801, 46.4322426],
+      [14.0660047, 46.432129],
+      [14.0660415, 46.4319724],
+      [14.0660557, 46.4318038],
+      [14.0667156, 46.4316994],
+      [14.06725, 46.4316331],
+      [14.067597, 46.4315811]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161929537",
+    "SIFRA": 13,
+    "NAZIV": "Frančiškanski trg",
+    "NAZIV_KRATKO": "Frančiškanski trg",
+    "EID_OBCINA": "110200000110277337",
+    "EID_NASELJE": "110300000100983190",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 430230013
+  },
+  "bbox": [14.6110786, 46.2258528, 14.6116687, 46.2264194],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6116687, 46.2258528],
+      [14.6110786, 46.225947],
+      [14.6112129, 46.2263362],
+      [14.6112417, 46.2264194]
+    ]
+  }
+}

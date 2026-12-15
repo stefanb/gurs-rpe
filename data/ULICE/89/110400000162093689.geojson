@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162093689",
+    "SIFRA": 1310,
+    "NAZIV": "Ulica Rezke Dragarjeve",
+    "NAZIV_KRATKO": "Ulica Rezke Dragarjeve",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111310
+  },
+  "bbox": [14.4581563, 46.1012699, 14.459519, 46.1026133],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4581563, 46.1012699],
+      [14.4583452, 46.1014153],
+      [14.4587138, 46.1017844],
+      [14.4589965, 46.1020567],
+      [14.4592707, 46.1023411],
+      [14.459519, 46.1026133]
+    ]
+  }
+}

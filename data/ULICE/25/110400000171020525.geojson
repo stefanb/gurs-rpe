@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000171020525",
+    "SIFRA": 77,
+    "NAZIV": "Ulica Ljudevita Kuščerja",
+    "NAZIV_KRATKO": "Ulica Ljudevita Kuščerja",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": "Via Ljudevit Kuščer",
+    "SESTAVLJENA_SIFRA": 900060077
+  },
+  "bbox": [13.5685891, 45.5262012, 13.5687703, 45.5262523],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5685891, 45.5262523],
+      [13.5687703, 45.5262012]
+    ]
+  }
+}

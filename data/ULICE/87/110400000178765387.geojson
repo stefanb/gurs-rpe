@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178765387",
+    "SIFRA": 26,
+    "NAZIV": "Trg svetega Martina",
+    "NAZIV_KRATKO": "Trg svetega Martina",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906365",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230070026
+  },
+  "bbox": [14.6278977, 46.1487536, 14.6298776, 46.1488839],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6278977, 46.1488839],
+      [14.6285818, 46.1488607],
+      [14.6298776, 46.1487536]
+    ]
+  }
+}

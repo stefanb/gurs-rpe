@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161766053",
+    "SIFRA": 182,
+    "NAZIV": "Simončičeva ulica",
+    "NAZIV_KRATKO": "Simončičeva ulica",
+    "EID_OBCINA": "110200000110266215",
+    "EID_NASELJE": "110300000100859424",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 110030182
+  },
+  "bbox": [15.2613586, 46.2490119, 15.263199, 46.2490566],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.2613586, 46.2490119],
+      [15.2623412, 46.2490566],
+      [15.2623459, 46.2490565],
+      [15.263199, 46.2490351]
+    ]
+  }
+}

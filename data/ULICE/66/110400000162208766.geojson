@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162208766",
+    "SIFRA": 57,
+    "NAZIV": "Talanyijeva ulica",
+    "NAZIV_KRATKO": "Talanyijeva ulica",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060057
+  },
+  "bbox": [16.1606648, 46.6538906, 16.1615694, 46.6555221],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1615694, 46.6555221],
+      [16.1606648, 46.6538906]
+    ]
+  }
+}

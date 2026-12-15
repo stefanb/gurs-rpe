@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161808079",
+    "SIFRA": 24,
+    "NAZIV": "Kersnikova ulica",
+    "NAZIV_KRATKO": "Kersnikova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100906951",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230100024
+  },
+  "bbox": [14.5900842, 46.1405519, 14.5921421, 46.1407815],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5900842, 46.1405519],
+      [14.5920377, 46.1407597],
+      [14.5921421, 46.1407815]
+    ]
+  }
+}

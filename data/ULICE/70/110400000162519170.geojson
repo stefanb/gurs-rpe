@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162519170",
+    "SIFRA": 30,
+    "NAZIV": "Pečnikova ulica",
+    "NAZIV_KRATKO": "Pečnikova ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380030
+  },
+  "bbox": [15.1647225, 46.2508964, 15.1671581, 46.2512469],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1647225, 46.2512469],
+      [15.1653678, 46.2511559],
+      [15.1664307, 46.251016],
+      [15.1671581, 46.2508964]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162031069",
+    "SIFRA": 662,
+    "NAZIV": "Muzejska ulica",
+    "NAZIV_KRATKO": "Muzejska ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110662
+  },
+  "bbox": [14.4996542, 46.0515191, 14.5000728, 46.0524045],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4996542, 46.0515191],
+      [14.4997424, 46.0516221],
+      [14.500044, 46.0523007],
+      [14.5000728, 46.0524045]
+    ]
+  }
+}

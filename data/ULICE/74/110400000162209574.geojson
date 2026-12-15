@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162209574",
+    "SIFRA": 63,
+    "NAZIV": "Trubarjev drevored",
+    "NAZIV_KRATKO": "Trubarjev drevored",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060063
+  },
+  "bbox": [16.1605632, 46.662339, 16.1636343, 46.6636972],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [16.1636343, 46.662339],
+        [16.1612382, 46.6624212]
+      ],
+      [
+        [16.1606323, 46.6636972],
+        [16.1605632, 46.6627773]
+      ]
+    ]
+  }
+}

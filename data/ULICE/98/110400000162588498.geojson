@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162588498",
+    "SIFRA": 414,
+    "NAZIV": "Puncerjeva ulica",
+    "NAZIV_KRATKO": "Puncerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200414
+  },
+  "bbox": [15.640108, 46.5480265, 15.6418497, 46.5484236],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.640108, 46.5484236],
+      [15.6418497, 46.5480265]
+    ]
+  }
+}

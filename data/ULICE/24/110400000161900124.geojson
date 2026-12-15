@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161900124",
+    "SIFRA": 43,
+    "NAZIV": "Partizanska ulica",
+    "NAZIV_KRATKO": "Partizanska ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via dei Partigiani",
+    "SESTAVLJENA_SIFRA": 400040043
+  },
+  "bbox": [13.6610276, 45.5329132, 13.6621884, 45.5335756],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6621884, 45.5335756],
+      [13.6610276, 45.5329132]
+    ]
+  }
+}

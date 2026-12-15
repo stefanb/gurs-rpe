@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162067170",
+    "SIFRA": 535,
+    "NAZIV": "Lakotence",
+    "NAZIV_KRATKO": "Lakotence",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110535
+  },
+  "bbox": [14.4743055, 46.0757864, 14.4759981, 46.0760712],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4743055, 46.0757864],
+      [14.4749273, 46.0758856],
+      [14.4759968, 46.0760709],
+      [14.4759981, 46.0760712]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162522042",
+    "SIFRA": 28,
+    "NAZIV": "Oničeva ulica",
+    "NAZIV_KRATKO": "Oničeva ulica",
+    "EID_OBCINA": "110200000214281243",
+    "EID_NASELJE": "110300000101473100",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1900380028
+  },
+  "bbox": [15.1637392, 46.253558, 15.1651247, 46.2537593],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1637392, 46.2537593],
+      [15.1643133, 46.2536877],
+      [15.1647452, 46.2536244],
+      [15.1651247, 46.253558]
+    ]
+  }
+}

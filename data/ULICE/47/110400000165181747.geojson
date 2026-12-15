@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165181747",
+    "SIFRA": 180,
+    "NAZIV": "Ulica Pod cerkvijo",
+    "NAZIV_KRATKO": "Ulica Pod cerkvijo",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Sottochiesa",
+    "SESTAVLJENA_SIFRA": 500410180
+  },
+  "bbox": [13.7045285, 45.5393816, 13.7055672, 45.5397419],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7055672, 45.5397419],
+      [13.7055666, 45.5397365],
+      [13.7055393, 45.5395349],
+      [13.7055088, 45.5394427],
+      [13.7054118, 45.5393956],
+      [13.7051834, 45.5393816],
+      [13.7045285, 45.539443]
+    ]
+  }
+}

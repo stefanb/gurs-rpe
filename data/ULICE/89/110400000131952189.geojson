@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000131952189",
+    "SIFRA": 25,
+    "NAZIV": "Gogalova ulica",
+    "NAZIV_KRATKO": "Gogalova ulica",
+    "EID_OBCINA": "110200000110277840",
+    "EID_NASELJE": "110300000101027740",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 520140025
+  },
+  "bbox": [14.3620688, 46.2371281, 14.3636067, 46.2382642],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3636067, 46.2382642],
+      [14.3620688, 46.2371281]
+    ]
+  }
+}

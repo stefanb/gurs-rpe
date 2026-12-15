@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165909915",
+    "SIFRA": 50,
+    "NAZIV": "Podjetniška ulica",
+    "NAZIV_KRATKO": "Podjetniška ulica",
+    "EID_OBCINA": "110200000110274078",
+    "EID_NASELJE": "110300000101346926",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1140360050
+  },
+  "bbox": [15.4249083, 46.3343822, 15.4270319, 46.3352217],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4249083, 46.3352217],
+      [15.4249175, 46.335218],
+      [15.4253872, 46.3350277],
+      [15.4260181, 46.3347744],
+      [15.426677, 46.334513],
+      [15.4270319, 46.3343822]
+    ]
+  }
+}

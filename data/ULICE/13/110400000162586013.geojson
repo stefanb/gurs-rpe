@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162586013",
+    "SIFRA": 393,
+    "NAZIV": "Predilniška ulica",
+    "NAZIV_KRATKO": "Predilniška ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200393
+  },
+  "bbox": [15.6650826, 46.5598784, 15.6652122, 46.5605787],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6652122, 46.5605787],
+      [15.6650826, 46.5598784]
+    ]
+  }
+}

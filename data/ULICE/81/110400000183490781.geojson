@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000183490781",
+    "SIFRA": 1505,
+    "NAZIV": "Ulica Ernesta Kramerja",
+    "NAZIV_KRATKO": "Ulica Ernesta Kramerja",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111505
+  },
+  "bbox": [14.496099, 46.0284342, 14.4968664, 46.0312892],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.496099, 46.0312892],
+      [14.4960998, 46.0312842],
+      [14.496159, 46.0309564],
+      [14.4963793, 46.0302465],
+      [14.4967183, 46.02904],
+      [14.4968664, 46.0284342]
+    ]
+  }
+}

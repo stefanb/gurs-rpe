@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162664265",
+    "SIFRA": 64,
+    "NAZIV": "Ulica Osvobodilne fronte",
+    "NAZIV_KRATKO": "Ulica Osvobodilne fronte",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160064
+  },
+  "bbox": [15.4976097, 46.5337457, 15.4982815, 46.5359576],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.4982815, 46.5337457],
+      [15.497987, 46.534466],
+      [15.4978827, 46.5348262],
+      [15.4977326, 46.5354358],
+      [15.4976097, 46.5359576]
+    ]
+  }
+}

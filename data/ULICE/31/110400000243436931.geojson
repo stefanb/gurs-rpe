@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243436931",
+    "SIFRA": 12,
+    "NAZIV": "Cesta Janeza Puha",
+    "NAZIV_KRATKO": "Cesta Janeza Puha",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101477861",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600050012
+  },
+  "bbox": [15.6777873, 46.4769099, 15.6804653, 46.4813715],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6804653, 46.4769099],
+      [15.6798767, 46.4779824],
+      [15.6790197, 46.4792927],
+      [15.6777873, 46.4813715]
+    ]
+  }
+}

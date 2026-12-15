@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161994606",
+    "SIFRA": 1477,
+    "NAZIV": "Zupanova ulica",
+    "NAZIV_KRATKO": "Zupanova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111477
+  },
+  "bbox": [14.5129424, 46.0809885, 14.5150878, 46.0810737],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5129424, 46.0810737],
+      [14.5130721, 46.0810616],
+      [14.5133586, 46.0810233],
+      [14.5135117, 46.0809885],
+      [14.5150878, 46.0810076]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000181447353",
+    "SIFRA": 72,
+    "NAZIV": "Ulica Daigora Yasukawe",
+    "NAZIV_KRATKO": "Ulica Daigora Yasukawe",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2023-09-01",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470072
+  },
+  "bbox": [14.8588195, 45.6589836, 14.8615777, 45.6593751],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8588195, 45.6593751],
+      [14.8615777, 45.6589836]
+    ]
+  }
+}

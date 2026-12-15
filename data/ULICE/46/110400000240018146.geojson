@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000240018146",
+    "SIFRA": 1525,
+    "NAZIV": "Badjurova ulica",
+    "NAZIV_KRATKO": "Badjurova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111525
+  },
+  "bbox": [14.5218254, 46.0291896, 14.5240534, 46.0311248],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5218254, 46.0291896],
+      [14.5218258, 46.0291899],
+      [14.5225277, 46.0297968],
+      [14.5230411, 46.0302229],
+      [14.5236436, 46.0307519],
+      [14.5240534, 46.0311248]
+    ]
+  }
+}

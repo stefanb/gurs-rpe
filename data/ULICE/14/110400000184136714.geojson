@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000184136714",
+    "SIFRA": 1510,
+    "NAZIV": "Vilharjev podhod",
+    "NAZIV_KRATKO": "Vilharjev podhod",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111510
+  },
+  "bbox": [14.5142652, 46.060232, 14.5163534, 46.0602617],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5142652, 46.060232],
+      [14.5163534, 46.0602617]
+    ]
+  }
+}

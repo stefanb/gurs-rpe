@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162085743",
+    "SIFRA": 665,
+    "NAZIV": "Na delih",
+    "NAZIV_KRATKO": "Na delih",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110665
+  },
+  "bbox": [14.4655239, 46.1116704, 14.4658573, 46.1124879],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4655239, 46.1124879],
+      [14.4656815, 46.1120948],
+      [14.4658573, 46.1116704]
+    ]
+  }
+}

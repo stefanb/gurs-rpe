@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162310299",
+    "SIFRA": 12,
+    "NAZIV": "Ciril-Metodov drevored",
+    "NAZIV_KRATKO": "Ciril-Metodov drevored",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160012
+  },
+  "bbox": [15.8748923, 46.4215628, 15.8774876, 46.4230287],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8748923, 46.4230287],
+      [15.8755345, 46.4226799],
+      [15.8759641, 46.4224367],
+      [15.8770585, 46.4218359],
+      [15.8774876, 46.4215628]
+    ]
+  }
+}

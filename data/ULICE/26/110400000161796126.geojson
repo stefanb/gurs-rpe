@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161796126",
+    "SIFRA": 3,
+    "NAZIV": "Cesta Jožeta Krajca",
+    "NAZIV_KRATKO": "Cesta Jožeta Krajca",
+    "EID_OBCINA": "110200000110266488",
+    "EID_NASELJE": "110300000100880388",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 130450003
+  },
+  "bbox": [14.327218, 45.8111156, 14.3301735, 45.8118744],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.327218, 45.8111156],
+      [14.3292454, 45.8115811],
+      [14.3298457, 45.8117429],
+      [14.3301735, 45.8118744]
+    ]
+  }
+}

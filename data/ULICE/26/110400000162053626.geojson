@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162053626",
+    "SIFRA": 862,
+    "NAZIV": "Polje, cesta XLII",
+    "NAZIV_KRATKO": "Polje, cesta XLII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110862
+  },
+  "bbox": [14.5823333, 46.0572811, 14.582336, 46.0576336],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5823333, 46.0576336],
+      [14.582336, 46.0572811]
+    ]
+  }
+}

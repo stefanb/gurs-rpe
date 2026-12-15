@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162550506",
+    "SIFRA": 77,
+    "NAZIV": "Dragonijeva ulica",
+    "NAZIV_KRATKO": "Dragonijeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200077
+  },
+  "bbox": [15.6293159, 46.5420035, 15.6303131, 46.5424397],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6303131, 46.5420035],
+      [15.6293159, 46.5424397]
+    ]
+  }
+}

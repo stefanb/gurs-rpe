@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161728129",
+    "SIFRA": 9,
+    "NAZIV": "Hrastovec",
+    "NAZIV_KRATKO": "Hrastovec",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010009
+  },
+  "bbox": [14.5488482, 46.1207239, 14.5502617, 46.1212013],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5502617, 46.1207239],
+      [14.5500247, 46.1208108],
+      [14.5491754, 46.1211065],
+      [14.5488482, 46.1212013]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162108891",
+    "SIFRA": 49,
+    "NAZIV": "Ulica Ivanke Ovijač",
+    "NAZIV_KRATKO": "Ulica Ivanke Ovijač",
+    "EID_OBCINA": "110200000110278905",
+    "EID_NASELJE": "110300000101106882",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 710090049
+  },
+  "bbox": [14.4025226, 46.1452113, 14.4034739, 46.1454256],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4034739, 46.1452113],
+      [14.403023, 46.1453082],
+      [14.4025226, 46.1454256]
+    ]
+  }
+}

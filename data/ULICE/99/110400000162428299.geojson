@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162428299",
+    "SIFRA": 24,
+    "NAZIV": "Štajerska ulica",
+    "NAZIV_KRATKO": "Štajerska ulica",
+    "EID_OBCINA": "110200000110276875",
+    "EID_NASELJE": "110300000101349862",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1440200024
+  },
+  "bbox": [15.3818973, 46.3752333, 15.3824185, 46.3758523],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.3824185, 46.3752333],
+      [15.3818973, 46.3758523]
+    ]
+  }
+}

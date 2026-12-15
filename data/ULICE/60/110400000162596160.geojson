@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162596160",
+    "SIFRA": 483,
+    "NAZIV": "Stritarjeva ulica",
+    "NAZIV_KRATKO": "Stritarjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200483
+  },
+  "bbox": [15.6202174, 46.5505957, 15.6224479, 46.5545593],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6224479, 46.5545593],
+      [15.6218859, 46.5533467],
+      [15.6211658, 46.5517932],
+      [15.6211293, 46.5517371],
+      [15.6210866, 46.5516717],
+      [15.6202174, 46.5505957]
+    ]
+  }
+}

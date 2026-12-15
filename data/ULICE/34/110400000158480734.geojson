@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000158480734",
+    "SIFRA": 41,
+    "NAZIV": "Trg svobode",
+    "NAZIV_KRATKO": "Trg svobode",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650041
+  },
+  "bbox": [14.8283028, 46.0562215, 14.8283839, 46.0565396],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8283839, 46.0565396],
+      [14.8283028, 46.0564915],
+      [14.8283098, 46.0562215]
+    ]
+  }
+}

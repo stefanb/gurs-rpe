@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162507597",
+    "SIFRA": 46,
+    "NAZIV": "Pot k studencu",
+    "NAZIV_KRATKO": "Pot k studencu",
+    "EID_OBCINA": "110200000110276529",
+    "EID_NASELJE": "110300000101453417",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1400190046
+  },
+  "bbox": [14.2869015, 45.964466, 14.2869295, 45.9657524],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.2869242, 45.964466],
+      [14.2869295, 45.9651976],
+      [14.2869015, 45.9657524]
+    ]
+  }
+}

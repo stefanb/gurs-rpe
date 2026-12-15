@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162619392",
+    "SIFRA": 12,
+    "NAZIV": "Goričnikova ulica",
+    "NAZIV_KRATKO": "Goričnikova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030012
+  },
+  "bbox": [15.6925483, 46.5089282, 15.6933119, 46.5091265],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6925483, 46.5089282],
+      [15.6933119, 46.5091265]
+    ]
+  }
+}

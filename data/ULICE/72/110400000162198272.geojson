@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162198272",
+    "SIFRA": 24,
+    "NAZIV": "Vezna ulica",
+    "NAZIV_KRATKO": "Vezna ulica",
+    "EID_OBCINA": "110200000110265241",
+    "EID_NASELJE": "110300000101155319",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 20010024
+  },
+  "bbox": [16.235379, 46.5995434, 16.2385396, 46.6003967],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2385396, 46.5995434],
+      [16.235379, 46.6003967]
+    ]
+  }
+}

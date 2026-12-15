@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192395781",
+    "SIFRA": 10,
+    "NAZIV": "Vodna ulica",
+    "NAZIV_KRATKO": "Vodna ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080129",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vízi utca",
+    "SESTAVLJENA_SIFRA": 590150010
+  },
+  "bbox": [16.3755674, 46.5529757, 16.3756945, 46.5537584],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.3755674, 46.5537584],
+      [16.375597, 46.5535825],
+      [16.3756945, 46.5533231],
+      [16.3756399, 46.5529757]
+    ]
+  }
+}

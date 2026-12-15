@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241716557",
+    "SIFRA": 1535,
+    "NAZIV": "Jelinčičeva ulica",
+    "NAZIV_KRATKO": "Jelinčičeva ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111535
+  },
+  "bbox": [14.5306856, 46.0637236, 14.5318705, 46.0653703],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5306856, 46.0653703],
+      [14.5311821, 46.0648782],
+      [14.5312448, 46.0648157],
+      [14.5318705, 46.0641915],
+      [14.5309043, 46.0637236]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162051844",
+    "SIFRA": 857,
+    "NAZIV": "Polje, cesta VIII",
+    "NAZIV_KRATKO": "Polje, cesta VIII",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110857
+  },
+  "bbox": [14.5752425, 46.057244, 14.5761606, 46.0572599],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5752425, 46.0572599],
+      [14.5761606, 46.057244]
+    ]
+  }
+}

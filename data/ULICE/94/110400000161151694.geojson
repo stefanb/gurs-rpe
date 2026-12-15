@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161151694",
+    "SIFRA": 14,
+    "NAZIV": "Revirska cesta",
+    "NAZIV_KRATKO": "Revirska cesta",
+    "EID_OBCINA": "110200000110278145",
+    "EID_NASELJE": "110300000101064941",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 570550014
+  },
+  "bbox": [15.1924639, 46.125047, 15.1927697, 46.1255232],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1924639, 46.1255232],
+      [15.1927697, 46.125047]
+    ]
+  }
+}

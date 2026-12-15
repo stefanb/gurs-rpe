@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162312238",
+    "SIFRA": 43,
+    "NAZIV": "Jezova ulica",
+    "NAZIV_KRATKO": "Jezova ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160043
+  },
+  "bbox": [15.8541406, 46.39934, 15.8551249, 46.3998624],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8551249, 46.39934],
+      [15.8541406, 46.3998624]
+    ]
+  }
+}

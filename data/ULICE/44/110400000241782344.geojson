@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000241782344",
+    "SIFRA": 62,
+    "NAZIV": "Ulica ob borovju",
+    "NAZIV_KRATKO": "Ulica ob borovju",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101477515",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690030062
+  },
+  "bbox": [15.6910179, 46.5126536, 15.692234, 46.513556],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6910179, 46.513556],
+      [15.6922336, 46.512654],
+      [15.692234, 46.5126536]
+    ]
+  }
+}

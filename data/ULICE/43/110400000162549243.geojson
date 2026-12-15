@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162549243",
+    "SIFRA": 67,
+    "NAZIV": "Damiševa ulica",
+    "NAZIV_KRATKO": "Damiševa ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200067
+  },
+  "bbox": [15.602202, 46.5624945, 15.6022943, 46.5635825],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6022943, 46.5624945],
+      [15.602202, 46.5635825]
+    ]
+  }
+}

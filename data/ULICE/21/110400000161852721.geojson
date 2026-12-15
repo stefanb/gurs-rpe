@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161852721",
+    "SIFRA": 48,
+    "NAZIV": "Ulica Moše Pijade",
+    "NAZIV_KRATKO": "Ulica Moše Pijade",
+    "EID_OBCINA": "110200000110268260",
+    "EID_NASELJE": "110300000100927528",
+    "DATUM_SYS": "2024-07-03",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 290060048
+  },
+  "bbox": [15.9919334, 46.6690552, 15.9919951, 46.6700382],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.9919951, 46.6700382],
+      [15.9919334, 46.6690714],
+      [15.9919614, 46.6690552]
+    ]
+  }
+}

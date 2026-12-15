@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162221942",
+    "SIFRA": 8,
+    "NAZIV": "Kuščarji",
+    "NAZIV_KRATKO": "Kuščarji",
+    "EID_OBCINA": "110200000110269409",
+    "EID_NASELJE": "110300000101174963",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 440090008
+  },
+  "bbox": [13.6746322, 46.1629864, 13.6746852, 46.162987],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6746322, 46.1629864],
+      [13.6746852, 46.162987]
+    ]
+  }
+}

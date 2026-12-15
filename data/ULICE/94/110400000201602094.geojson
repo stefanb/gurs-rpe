@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201602094",
+    "SIFRA": 183,
+    "NAZIV": "Na Dragah",
+    "NAZIV_KRATKO": "Na Dragah",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320183
+  },
+  "bbox": [15.1517355, 45.7964467, 15.1518472, 45.7978763],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1517355, 45.7978763],
+      [15.1518408, 45.7971037],
+      [15.1518472, 45.7968027],
+      [15.1518391, 45.7964467]
+    ]
+  }
+}

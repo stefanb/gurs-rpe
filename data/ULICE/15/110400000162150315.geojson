@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162150315",
+    "SIFRA": 826,
+    "NAZIV": "Pod lipami",
+    "NAZIV_KRATKO": "Pod lipami",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110826
+  },
+  "bbox": [14.4895168, 46.0326488, 14.4899037, 46.0339108],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4899037, 46.0326488],
+      [14.4897567, 46.0331536],
+      [14.4895968, 46.033654],
+      [14.4895168, 46.0339108]
+    ]
+  }
+}

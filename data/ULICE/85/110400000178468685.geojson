@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000178468685",
+    "SIFRA": 2,
+    "NAZIV": "Bohinjska ulica",
+    "NAZIV_KRATKO": "Bohinjska ulica",
+    "EID_OBCINA": "110200000110278731",
+    "EID_NASELJE": "110300000100918295",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 680470002
+  },
+  "bbox": [14.6722623, 46.1628619, 14.6739261, 46.1631527],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6722623, 46.1628619],
+      [14.6739261, 46.1631527]
+    ]
+  }
+}

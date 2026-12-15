@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161865111",
+    "SIFRA": 64,
+    "NAZIV": "Valvazorjev dvor",
+    "NAZIV_KRATKO": "Valvazorjev dvor",
+    "EID_OBCINA": "110200000110268690",
+    "EID_NASELJE": "110300000100942089",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 320170064
+  },
+  "bbox": [14.6583164, 45.9600001, 14.6586879, 45.9601781],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6583811, 45.9600126],
+      [14.6586756, 45.9600001],
+      [14.6586879, 45.9600759],
+      [14.6585336, 45.9601781],
+      [14.6583164, 45.9601285]
+    ]
+  }
+}

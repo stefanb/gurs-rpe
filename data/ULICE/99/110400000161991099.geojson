@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161991099",
+    "SIFRA": 1107,
+    "NAZIV": "Stolpniška ulica",
+    "NAZIV_KRATKO": "Stolpniška ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111107
+  },
+  "bbox": [14.5207518, 46.0655247, 14.5214608, 46.0674625],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5207825, 46.0655247],
+      [14.5207518, 46.0656351],
+      [14.521296, 46.0669988],
+      [14.5214608, 46.0674625]
+    ]
+  }
+}

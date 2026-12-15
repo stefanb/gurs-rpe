@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000165055529",
+    "SIFRA": 43,
+    "NAZIV": "Murska ulica",
+    "NAZIV_KRATKO": "Murska ulica",
+    "EID_OBCINA": "110200000110272536",
+    "EID_NASELJE": "110300000100933179",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1000140043
+  },
+  "bbox": [16.035974, 46.6468129, 16.0371334, 46.6479792],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.035974, 46.6468129],
+      [16.0362232, 46.6470789],
+      [16.0365608, 46.6474203],
+      [16.0369666, 46.6478235],
+      [16.0371334, 46.6479792]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162560133",
+    "SIFRA": 164,
+    "NAZIV": "Jesenkova ulica",
+    "NAZIV_KRATKO": "Jesenkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200164
+  },
+  "bbox": [15.6515676, 46.5655381, 15.6518112, 46.5667793],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6515676, 46.5655381],
+      [15.6516273, 46.565654],
+      [15.6517669, 46.5657488],
+      [15.6518112, 46.5667793]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161973865",
+    "SIFRA": 2,
+    "NAZIV": "Kotna ulica",
+    "NAZIV_KRATKO": "Kotna ulica",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101081101",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Sarok utca",
+    "SESTAVLJENA_SIFRA": 590200002
+  },
+  "bbox": [16.4474813, 46.5257388, 16.448918, 46.5266691],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4474813, 46.5266691],
+      [16.4474842, 46.5266666],
+      [16.4476281, 46.5265429],
+      [16.448918, 46.5257388]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000245143840",
+    "SIFRA": 206,
+    "NAZIV": "Valvasorjeva ulica",
+    "NAZIV_KRATKO": "Valvasorjeva ulica",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2025-11-25",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160206
+  },
+  "bbox": [15.8809121, 46.4340005, 15.8833576, 46.4359],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.8809121, 46.4359],
+      [15.8814639, 46.4353762],
+      [15.8824401, 46.4346255],
+      [15.8826778, 46.4345371],
+      [15.882941, 46.4343382],
+      [15.8833576, 46.4340005]
+    ]
+  }
+}

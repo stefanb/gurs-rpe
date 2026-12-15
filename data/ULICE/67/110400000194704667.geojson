@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000194704667",
+    "SIFRA": 94,
+    "NAZIV": "Trg kulture",
+    "NAZIV_KRATKO": "Trg kulture",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060094
+  },
+  "bbox": [16.1634931, 46.6600208, 16.1645697, 46.660079],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1634931, 46.660079],
+      [16.1645697, 46.6600208]
+    ]
+  }
+}

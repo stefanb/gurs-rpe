@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162205663",
+    "SIFRA": 66,
+    "NAZIV": "Ulica generala Maistra",
+    "NAZIV_KRATKO": "Ulica generala Maistra",
+    "EID_OBCINA": "110200000110271488",
+    "EID_NASELJE": "110300000101163685",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 800060066
+  },
+  "bbox": [16.1559664, 46.6536445, 16.1573582, 46.6555461],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.1573582, 46.6555461],
+      [16.1563933, 46.6542495],
+      [16.1559664, 46.6536445]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162380664",
+    "SIFRA": 5,
+    "NAZIV": "Jamska ulica",
+    "NAZIV_KRATKO": "Jamska ulica",
+    "EID_OBCINA": "110200000110277097",
+    "EID_NASELJE": "110300000101311466",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 350140005
+  },
+  "bbox": [13.9324294, 45.6035047, 13.9325554, 45.6045782],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.9324692, 45.6045782],
+      [13.9325554, 45.6037959],
+      [13.9324684, 45.6036317],
+      [13.9324294, 45.6035047]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000242443425",
+    "SIFRA": 8,
+    "NAZIV": "Eberlova ulica",
+    "NAZIV_KRATKO": "Eberlova ulica",
+    "EID_OBCINA": "110200000110272452",
+    "EID_NASELJE": "110300000101474843",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 980020008
+  },
+  "bbox": [15.6354156, 46.4530989, 15.6360922, 46.4539173],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6360922, 46.4539173],
+      [15.6360831, 46.4538905],
+      [15.6360111, 46.4537995],
+      [15.6354156, 46.4530989]
+    ]
+  }
+}

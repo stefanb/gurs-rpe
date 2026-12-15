@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161945061",
+    "SIFRA": 65,
+    "NAZIV": "Trg Svetega Jerneja",
+    "NAZIV_KRATKO": "Trg Svetega Jerneja",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470065
+  },
+  "bbox": [14.8599568, 45.6394463, 14.8616888, 45.6401093],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8599568, 45.6394463],
+      [14.8616888, 45.6401093]
+    ]
+  }
+}

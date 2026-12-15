@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162407533",
+    "SIFRA": 46,
+    "NAZIV": "Ratejeva ulica",
+    "NAZIV_KRATKO": "Ratejeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101336299",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130870046
+  },
+  "bbox": [15.5779276, 46.3908507, 15.5797405, 46.3918662],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.5779276, 46.3908507],
+      [15.5779316, 46.390853],
+      [15.5785822, 46.3912333],
+      [15.5788742, 46.3913939],
+      [15.5797405, 46.3918662]
+    ]
+  }
+}

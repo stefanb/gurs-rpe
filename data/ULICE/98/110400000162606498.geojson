@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162606498",
+    "SIFRA": 578,
+    "NAZIV": "Ulica Lizike Jančar",
+    "NAZIV_KRATKO": "Ulica Lizike Jančar",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200578
+  },
+  "bbox": [15.6299455, 46.5645692, 15.6307594, 46.5652096],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6307594, 46.5645692],
+      [15.6299455, 46.5652096]
+    ]
+  }
+}

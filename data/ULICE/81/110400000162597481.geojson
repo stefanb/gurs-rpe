@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162597481",
+    "SIFRA": 495,
+    "NAZIV": "Šimkova ulica",
+    "NAZIV_KRATKO": "Šimkova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200495
+  },
+  "bbox": [15.6815171, 46.5258428, 15.6819625, 46.5275975],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6815171, 46.5275975],
+      [15.6819625, 46.5275547],
+      [15.6816613, 46.5258428]
+    ]
+  }
+}

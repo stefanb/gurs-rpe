@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162664000",
+    "SIFRA": 62,
+    "NAZIV": "Ulica Minke Namestnik",
+    "NAZIV_KRATKO": "Ulica Minke Namestnik",
+    "EID_OBCINA": "110200000110273344",
+    "EID_NASELJE": "110300000101491938",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1080160062
+  },
+  "bbox": [15.496842, 46.5357469, 15.4976097, 46.5359576],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.496842, 46.5357469],
+      [15.4976097, 46.5359576]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162639747",
+    "SIFRA": 3,
+    "NAZIV": "Horvatova ulica",
+    "NAZIV_KRATKO": "Horvatova ulica",
+    "EID_OBCINA": "110200000214280278",
+    "EID_NASELJE": "110300000101480063",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1690040003
+  },
+  "bbox": [15.693242, 46.4865906, 15.6940307, 46.4869999],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.693242, 46.4865906],
+      [15.6936013, 46.4867832],
+      [15.6940307, 46.4869999]
+    ]
+  }
+}

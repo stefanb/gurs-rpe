@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162480704",
+    "SIFRA": 8,
+    "NAZIV": "Cesta bratov Mravljakov",
+    "NAZIV_KRATKO": "Cesta bratov Mravljakov",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240008
+  },
+  "bbox": [15.1174889, 46.3620979, 15.1212186, 46.3627878],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1174889, 46.3620979],
+      [15.1179068, 46.3622626],
+      [15.1183364, 46.3623324],
+      [15.1197865, 46.3625704],
+      [15.1212186, 46.3627878]
+    ]
+  }
+}

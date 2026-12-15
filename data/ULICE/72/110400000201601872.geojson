@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000201601872",
+    "SIFRA": 182,
+    "NAZIV": "Dobovškova ulica",
+    "NAZIV_KRATKO": "Dobovškova ulica",
+    "EID_OBCINA": "110200000110279622",
+    "EID_NASELJE": "110300000101204380",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 851320182
+  },
+  "bbox": [15.1889656, 45.8253621, 15.1902007, 45.8265053],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1902007, 45.8253621],
+      [15.1901994, 45.8253633],
+      [15.1889656, 45.8265053]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162643699",
+    "SIFRA": 12,
+    "NAZIV": "Pot k črpalki",
+    "NAZIV_KRATKO": "Pot k črpalki",
+    "EID_OBCINA": "110200000214277563",
+    "EID_NASELJE": "110300000101480147",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1600100012
+  },
+  "bbox": [15.6523423, 46.4823774, 15.6543789, 46.482421],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6523423, 46.4823774],
+      [15.6543789, 46.482421]
+    ]
+  }
+}

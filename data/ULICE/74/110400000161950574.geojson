@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161950574",
+    "SIFRA": 14,
+    "NAZIV": "Burlinova ulica",
+    "NAZIV_KRATKO": "Burlinova ulica",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Alberto Burlin",
+    "SESTAVLJENA_SIFRA": 500410014
+  },
+  "bbox": [13.7341758, 45.5486042, 13.7349022, 45.5487957],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7341758, 45.5486042],
+      [13.7342872, 45.5486239],
+      [13.7344263, 45.5486392],
+      [13.7345532, 45.5486544],
+      [13.7346362, 45.5486587],
+      [13.7349022, 45.5487957]
+    ]
+  }
+}

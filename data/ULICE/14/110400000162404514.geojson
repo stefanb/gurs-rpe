@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162404514",
+    "SIFRA": 17,
+    "NAZIV": "Tomšičeva ulica",
+    "NAZIV_KRATKO": "Tomšičeva ulica",
+    "EID_OBCINA": "110200000110273930",
+    "EID_NASELJE": "110300000101334831",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1130750017
+  },
+  "bbox": [15.6591506, 46.4000554, 15.6612462, 46.4015704],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6591506, 46.4015704],
+      [15.6612462, 46.4012538],
+      [15.6606898, 46.4000554]
+    ]
+  }
+}

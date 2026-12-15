@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162229333",
+    "SIFRA": 21,
+    "NAZIV": "Marušičeva ulica",
+    "NAZIV_KRATKO": "Marušičeva ulica",
+    "EID_OBCINA": "110200000110271561",
+    "EID_NASELJE": "110300000101178014",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 840260021
+  },
+  "bbox": [13.6387434, 45.9548622, 13.6403436, 45.9553135],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6403436, 45.9553135],
+      [13.639607, 45.9550969],
+      [13.6387434, 45.9548622]
+    ]
+  }
+}

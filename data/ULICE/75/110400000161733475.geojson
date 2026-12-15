@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161733475",
+    "SIFRA": 9,
+    "NAZIV": "Gregorčičeva ulica",
+    "NAZIV_KRATKO": "Gregorčičeva ulica",
+    "EID_OBCINA": "110200000110276362",
+    "EID_NASELJE": "110300000100844822",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1360180009
+  },
+  "bbox": [13.9581292, 45.8367559, 13.9594021, 45.8382599],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [13.9592972, 45.8382599],
+        [13.958502, 45.837041],
+        [13.9581292, 45.8371645]
+      ],
+      [
+        [13.958502, 45.837041],
+        [13.9594021, 45.8367559]
+      ]
+    ]
+  }
+}

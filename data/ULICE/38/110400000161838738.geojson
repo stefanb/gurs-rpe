@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161838738",
+    "SIFRA": 38,
+    "NAZIV": "Zorkova ulica",
+    "NAZIV_KRATKO": "Zorkova ulica",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010038
+  },
+  "bbox": [14.5534226, 46.1295211, 14.5541113, 46.1307373],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5534226, 46.1307373],
+      [14.5537094, 46.1304704],
+      [14.5541092, 46.129586],
+      [14.5541113, 46.1295814],
+      [14.5538179, 46.1295211]
+    ]
+  }
+}

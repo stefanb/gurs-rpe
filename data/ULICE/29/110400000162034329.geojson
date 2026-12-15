@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162034329",
+    "SIFRA": 624,
+    "NAZIV": "Menardova ulica",
+    "NAZIV_KRATKO": "Menardova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110624
+  },
+  "bbox": [14.5356743, 46.0496141, 14.5374191, 46.0517771],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5356743, 46.0517771],
+      [14.5358849, 46.0515153],
+      [14.536336, 46.0509643],
+      [14.5367371, 46.0504752],
+      [14.5372785, 46.049814],
+      [14.5374191, 46.0496141]
+    ]
+  }
+}

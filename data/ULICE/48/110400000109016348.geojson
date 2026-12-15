@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109016348",
+    "SIFRA": 35,
+    "NAZIV": "Rudarska ulica",
+    "NAZIV_KRATKO": "Rudarska ulica",
+    "EID_OBCINA": "110200000110270241",
+    "EID_NASELJE": "110300000101089690",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 600650035
+  },
+  "bbox": [14.8308399, 46.0557864, 14.8309419, 46.0564813],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8308399, 46.0564813],
+      [14.8309419, 46.0562319],
+      [14.8309316, 46.0557864]
+    ]
+  }
+}

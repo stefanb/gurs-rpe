@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000192532953",
+    "SIFRA": 23,
+    "NAZIV": "Trg Lojzeta Kozarja",
+    "NAZIV_KRATKO": "Trg Lojzeta Kozarja",
+    "EID_OBCINA": "110200000110271645",
+    "EID_NASELJE": "110300000101081010",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 860010023
+  },
+  "bbox": [16.2741667, 46.5883285, 16.2746021, 46.5888473],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.2741667, 46.5883285],
+      [16.2741682, 46.5883297],
+      [16.2746021, 46.5887281],
+      [16.2744784, 46.5887968],
+      [16.2743876, 46.5888473]
+    ]
+  }
+}

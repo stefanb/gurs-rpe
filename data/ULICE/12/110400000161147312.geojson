@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161147312",
+    "SIFRA": 6,
+    "NAZIV": "Naselje 22. maja",
+    "NAZIV_KRATKO": "Naselje 22. maja",
+    "EID_OBCINA": "110200000110278145",
+    "EID_NASELJE": "110300000101064941",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 570550006
+  },
+  "bbox": [15.1921244, 46.1265208, 15.193173, 46.126846],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1921244, 46.126846],
+      [15.193173, 46.1265208]
+    ]
+  }
+}

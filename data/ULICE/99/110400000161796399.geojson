@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161796399",
+    "SIFRA": 4,
+    "NAZIV": "Cesta pod Tičnico",
+    "NAZIV_KRATKO": "Cesta pod Tičnico",
+    "EID_OBCINA": "110200000110266488",
+    "EID_NASELJE": "110300000100880388",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 130450004
+  },
+  "bbox": [14.3259361, 45.8122052, 14.3289775, 45.8128232],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3259361, 45.8122052],
+      [14.3266383, 45.8123778],
+      [14.327191, 45.8124442],
+      [14.3278787, 45.8125711],
+      [14.3288321, 45.8127872],
+      [14.3289775, 45.8128232]
+    ]
+  }
+}

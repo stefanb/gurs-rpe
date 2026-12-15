@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162617263",
+    "SIFRA": 678,
+    "NAZIV": "Židovska ulica",
+    "NAZIV_KRATKO": "Židovska ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200678
+  },
+  "bbox": [15.6472248, 46.5571065, 15.6485312, 46.5571362],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6472248, 46.5571362],
+      [15.6479888, 46.5571187],
+      [15.6485312, 46.5571065]
+    ]
+  }
+}

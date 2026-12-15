@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162563665",
+    "SIFRA": 196,
+    "NAZIV": "Kolaričeva ulica",
+    "NAZIV_KRATKO": "Kolaričeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200196
+  },
+  "bbox": [15.6123398, 46.5554166, 15.6125174, 46.5569228],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6125174, 46.5569228],
+      [15.6123995, 46.5559221],
+      [15.6123398, 46.5554166]
+    ]
+  }
+}

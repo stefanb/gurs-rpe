@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162550415",
+    "SIFRA": 76,
+    "NAZIV": "Drabosnjakova ulica",
+    "NAZIV_KRATKO": "Drabosnjakova ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200076
+  },
+  "bbox": [15.6174851, 46.5520688, 15.6183401, 46.5523654],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6183401, 46.5520688],
+      [15.6174851, 46.5523654]
+    ]
+  }
+}

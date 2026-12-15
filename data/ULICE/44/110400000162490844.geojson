@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162490844",
+    "SIFRA": 44,
+    "NAZIV": "Kardeljev trg",
+    "NAZIV_KRATKO": "Kardeljev trg",
+    "EID_OBCINA": "110200000110276107",
+    "EID_NASELJE": "110300000101449654",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1330240044
+  },
+  "bbox": [15.1204591, 46.3606073, 15.1211822, 46.3619025],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.1211822, 46.3606073],
+      [15.1204591, 46.3619025]
+    ]
+  }
+}

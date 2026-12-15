@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162457801",
+    "SIFRA": 36,
+    "NAZIV": "Ulica Tolminskega punta",
+    "NAZIV_KRATKO": "Ulica Tolminskega punta",
+    "EID_OBCINA": "110200000110275638",
+    "EID_NASELJE": "110300000101414781",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1280600036
+  },
+  "bbox": [13.7293472, 46.186011, 13.7301355, 46.1872144],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7298326, 46.186011],
+      [13.7299899, 46.1861219],
+      [13.7301009, 46.1862366],
+      [13.7301333, 46.1863701],
+      [13.7301287, 46.1869378],
+      [13.7301355, 46.1872034],
+      [13.7293472, 46.1872144]
+    ]
+  }
+}

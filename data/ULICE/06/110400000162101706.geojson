@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162101706",
+    "SIFRA": 1295,
+    "NAZIV": "Ulica Mirka Tomšiča",
+    "NAZIV_KRATKO": "Ulica Mirka Tomšiča",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111295
+  },
+  "bbox": [14.4642493, 46.1187264, 14.4661752, 46.1193006],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4642493, 46.1193006],
+      [14.46458, 46.1192062],
+      [14.4650322, 46.1190685],
+      [14.4656007, 46.1189017],
+      [14.4661752, 46.1187264]
+    ]
+  }
+}

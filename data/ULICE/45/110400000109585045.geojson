@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000109585045",
+    "SIFRA": 21,
+    "NAZIV": "Ulica Vladimira Nazorja",
+    "NAZIV_KRATKO": "Ulica Vladimira Nazorja",
+    "EID_OBCINA": "110200000110278228",
+    "EID_NASELJE": "110300000101080558",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Vladimir Nazor utca",
+    "SESTAVLJENA_SIFRA": 590170021
+  },
+  "bbox": [16.4458143, 46.5723297, 16.4464169, 46.5749469],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [16.4464169, 46.5723297],
+      [16.4460376, 46.5734125],
+      [16.4459581, 46.5738356],
+      [16.4458143, 46.5749469]
+    ]
+  }
+}

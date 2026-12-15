@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161939924",
+    "SIFRA": 14,
+    "NAZIV": "Dimnikarska pot",
+    "NAZIV_KRATKO": "Dimnikarska pot",
+    "EID_OBCINA": "110200000110269664",
+    "EID_NASELJE": "110300000100999436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 480470014
+  },
+  "bbox": [14.8621075, 45.6383891, 14.8626323, 45.6399062],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.8621075, 45.6383891],
+      [14.8622301, 45.6387792],
+      [14.8624693, 45.6391694],
+      [14.8625307, 45.6393187],
+      [14.8625577, 45.6395354],
+      [14.8626323, 45.6399062]
+    ]
+  }
+}

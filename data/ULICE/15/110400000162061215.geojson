@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162061215",
+    "SIFRA": 6,
+    "NAZIV": "Aleševa ulica",
+    "NAZIV_KRATKO": "Aleševa ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110006
+  },
+  "bbox": [14.459778, 46.1110777, 14.459806, 46.1117231],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.459806, 46.1110777],
+      [14.459778, 46.1114221],
+      [14.4597813, 46.1117231]
+    ]
+  }
+}

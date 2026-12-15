@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000243315630",
+    "SIFRA": 1597,
+    "NAZIV": "Ulica Vida Khisla",
+    "NAZIV_KRATKO": "Ulica Vida Khisla",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111597
+  },
+  "bbox": [14.5698099, 46.0592735, 14.5698228, 46.0592826],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5698099, 46.0592735],
+      [14.5698228, 46.0592826]
+    ]
+  }
+}

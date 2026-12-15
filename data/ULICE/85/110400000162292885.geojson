@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162292885",
+    "SIFRA": 68,
+    "NAZIV": "Vilharjeva ulica",
+    "NAZIV_KRATKO": "Vilharjeva ulica",
+    "EID_OBCINA": "110200000110279978",
+    "EID_NASELJE": "110300000101230039",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Miroslav Vilhar",
+    "SESTAVLJENA_SIFRA": 900060068
+  },
+  "bbox": [13.56482, 45.5299307, 13.5651096, 45.5300662],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.5651096, 45.5299307],
+      [13.5651082, 45.5299313],
+      [13.56482, 45.5300662]
+    ]
+  }
+}

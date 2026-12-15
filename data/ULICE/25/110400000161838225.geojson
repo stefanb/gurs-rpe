@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161838225",
+    "SIFRA": 23,
+    "NAZIV": "Pernetova ulica",
+    "NAZIV_KRATKO": "Pernetova ulica",
+    "EID_OBCINA": "110200000214279692",
+    "EID_NASELJE": "110300000100919004",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1860010023
+  },
+  "bbox": [14.5560733, 46.1282833, 14.5571468, 46.1300978],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5571468, 46.1282833],
+      [14.5560733, 46.1300978]
+    ]
+  }
+}

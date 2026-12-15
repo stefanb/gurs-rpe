@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161904977",
+    "SIFRA": 32,
+    "NAZIV": "Zadružna ulica",
+    "NAZIV_KRATKO": "Zadružna ulica",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976731",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via della Cooperativa",
+    "SESTAVLJENA_SIFRA": 400050032
+  },
+  "bbox": [13.6510035, 45.5269917, 13.6520391, 45.5276522],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6510035, 45.5276522],
+      [13.6511654, 45.52755],
+      [13.6514144, 45.5273847],
+      [13.6516977, 45.5272078],
+      [13.6520391, 45.5269917]
+    ]
+  }
+}

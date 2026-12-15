@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162498664",
+    "SIFRA": 22,
+    "NAZIV": "Vrstna cesta",
+    "NAZIV_KRATKO": "Vrstna cesta",
+    "EID_OBCINA": "110200000240634704",
+    "EID_NASELJE": "110300000101451718",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 2080020022
+  },
+  "bbox": [14.3491066, 46.005894, 14.3498568, 46.0063687],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.3491066, 46.005894],
+      [14.3498568, 46.0063687]
+    ]
+  }
+}

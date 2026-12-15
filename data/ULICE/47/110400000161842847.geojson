@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161842847",
+    "SIFRA": 17,
+    "NAZIV": "Maistrova ulica",
+    "NAZIV_KRATKO": "Maistrova ulica",
+    "EID_OBCINA": "110200000110267619",
+    "EID_NASELJE": "110300000100919939",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 230430017
+  },
+  "bbox": [14.6024985, 46.1550617, 14.6053242, 46.1552076],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.6053242, 46.1551997],
+      [14.605172, 46.1552076],
+      [14.6024985, 46.1550617]
+    ]
+  }
+}

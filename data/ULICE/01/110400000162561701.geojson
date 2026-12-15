@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162561701",
+    "SIFRA": 178,
+    "NAZIV": "Karnerjeva ulica",
+    "NAZIV_KRATKO": "Karnerjeva ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200178
+  },
+  "bbox": [15.6826803, 46.5257631, 15.6847081, 46.525917],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6826803, 46.525917],
+      [15.683646, 46.5258363],
+      [15.6841156, 46.5257982],
+      [15.6844245, 46.5257804],
+      [15.6847081, 46.5257631]
+    ]
+  }
+}

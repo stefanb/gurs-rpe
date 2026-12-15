@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162084001",
+    "SIFRA": 487,
+    "NAZIV": "Kozinova ulica",
+    "NAZIV_KRATKO": "Kozinova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110487
+  },
+  "bbox": [14.4623472, 46.086089, 14.4635223, 46.0861312],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4635223, 46.0861312],
+      [14.4631594, 46.0861167],
+      [14.4627745, 46.0861002],
+      [14.4623472, 46.086089]
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162320090",
+    "SIFRA": 159,
+    "NAZIV": "Ulica prvega maja",
+    "NAZIV_KRATKO": "Ulica prvega maja",
+    "EID_OBCINA": "110200000110280398",
+    "EID_NASELJE": "110300000101251894",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 960160159
+  },
+  "bbox": [15.8552898, 46.4011114, 15.8572199, 46.4022682],
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [
+        [15.8552898, 46.4022682],
+        [15.8559882, 46.401855],
+        [15.8555787, 46.4015396]
+      ],
+      [
+        [15.8559882, 46.401855],
+        [15.8572199, 46.4011114]
+      ]
+    ]
+  }
+}

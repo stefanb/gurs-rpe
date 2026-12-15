@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162051331",
+    "SIFRA": 852,
+    "NAZIV": "Polje, cesta II",
+    "NAZIV_KRATKO": "Polje, cesta II",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110852
+  },
+  "bbox": [14.5744025, 46.0568185, 14.5744289, 46.0572405],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5744025, 46.0568185],
+      [14.5744134, 46.0568988],
+      [14.5744289, 46.0570874],
+      [14.5744192, 46.0572405]
+    ]
+  }
+}

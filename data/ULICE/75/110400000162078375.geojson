@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162078375",
+    "SIFRA": 529,
+    "NAZIV": "Kuštrinova ulica",
+    "NAZIV_KRATKO": "Kuštrinova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110529
+  },
+  "bbox": [14.4562673, 46.0793466, 14.4580802, 46.0797345],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4562673, 46.0793466],
+      [14.4566041, 46.0794283],
+      [14.4569296, 46.0794853],
+      [14.4571994, 46.0795475],
+      [14.4577311, 46.0796442],
+      [14.4580802, 46.0797345]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162566338",
+    "SIFRA": 221,
+    "NAZIV": "Kralja Matjaža ulica",
+    "NAZIV_KRATKO": "Kralja Matjaža ulica",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200221
+  },
+  "bbox": [15.6290618, 46.5628311, 15.6297724, 46.5642557],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6290618, 46.5628311],
+      [15.6297724, 46.5642557]
+    ]
+  }
+}

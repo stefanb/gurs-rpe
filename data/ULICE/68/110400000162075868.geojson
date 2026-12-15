@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162075868",
+    "SIFRA": 1159,
+    "NAZIV": "Štirnova ulica",
+    "NAZIV_KRATKO": "Štirnova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111159
+  },
+  "bbox": [14.4630498, 46.0693005, 14.4639786, 46.0704738],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4637424, 46.0704738],
+      [14.4630498, 46.0696635],
+      [14.4639786, 46.0693005]
+    ]
+  }
+}

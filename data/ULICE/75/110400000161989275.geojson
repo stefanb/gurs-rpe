@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161989275",
+    "SIFRA": 941,
+    "NAZIV": "Presetnikova ulica",
+    "NAZIV_KRATKO": "Presetnikova ulica",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610110941
+  },
+  "bbox": [14.5100151, 46.0799763, 14.5102244, 46.0821333],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.5100151, 46.0799763],
+      [14.5101055, 46.0809788],
+      [14.5102065, 46.0819121],
+      [14.5102244, 46.0821333]
+    ]
+  }
+}

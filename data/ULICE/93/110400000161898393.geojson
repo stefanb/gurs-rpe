@@ -1,0 +1,28 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161898393",
+    "SIFRA": 86,
+    "NAZIV": "Ulica ob starem zidovju",
+    "NAZIV_KRATKO": "Ulica ob starem zidovju",
+    "EID_OBCINA": "110200000110269235",
+    "EID_NASELJE": "110300000100976657",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Via Antiche Mura",
+    "SESTAVLJENA_SIFRA": 400040086
+  },
+  "bbox": [13.6601034, 45.5374083, 13.661364, 45.5381183],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.6601034, 45.5374083],
+      [13.6602932, 45.537421],
+      [13.6604235, 45.5374392],
+      [13.660586, 45.5374745],
+      [13.6606302, 45.5374918],
+      [13.6608487, 45.5376696],
+      [13.6612038, 45.5379828],
+      [13.661364, 45.5381183]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162369006",
+    "SIFRA": 30,
+    "NAZIV": "Trubarjeva ulica",
+    "NAZIV_KRATKO": "Trubarjeva ulica",
+    "EID_OBCINA": "110200000110272965",
+    "EID_NASELJE": "110300000101287658",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 1040640030
+  },
+  "bbox": [14.7295476, 45.7372629, 14.7321258, 45.7390483],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.7295476, 45.7372629],
+      [14.729862, 45.7374495],
+      [14.7301884, 45.7377167],
+      [14.7308336, 45.7381664],
+      [14.7315076, 45.7385985],
+      [14.7321258, 45.7390483]
+    ]
+  }
+}

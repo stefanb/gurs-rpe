@@ -1,0 +1,25 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000189035986",
+    "SIFRA": 685,
+    "NAZIV": "Trg izgnancev",
+    "NAZIV_KRATKO": "Trg izgnancev",
+    "EID_OBCINA": "110200000110278814",
+    "EID_NASELJE": "110300000101477192",
+    "DATUM_SYS": "2023-01-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 700200685
+  },
+  "bbox": [15.6628312, 46.5590292, 15.6640005, 46.5602688],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [15.6640005, 46.5602574],
+      [15.6628638, 46.5602688],
+      [15.6628312, 46.559042],
+      [15.6633644, 46.5590292],
+      [15.6633968, 46.5602463]
+    ]
+  }
+}

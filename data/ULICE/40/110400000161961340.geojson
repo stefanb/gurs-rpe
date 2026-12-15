@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000161961340",
+    "SIFRA": 153,
+    "NAZIV": "Ulica Stare pošte",
+    "NAZIV_KRATKO": "Ulica Stare pošte",
+    "EID_OBCINA": "110200000110277766",
+    "EID_NASELJE": "110300000101017436",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": "Calle della Posta Vecchia",
+    "SESTAVLJENA_SIFRA": 500410153
+  },
+  "bbox": [13.7313218, 45.546984, 13.7318828, 45.5470582],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [13.7313218, 45.546984],
+      [13.7313228, 45.5469842],
+      [13.7314498, 45.5469984],
+      [13.7316288, 45.5470226],
+      [13.7318637, 45.5470541],
+      [13.7318819, 45.547058],
+      [13.7318828, 45.5470582]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "properties": {
+    "EID_ULICA": "110400000162158136",
+    "SIFRA": 1296,
+    "NAZIV": "Ulica Miroslava Turka",
+    "NAZIV_KRATKO": "Ulica Miroslava Turka",
+    "EID_OBCINA": "110200000110278491",
+    "EID_NASELJE": "110300000101100844",
+    "DATUM_SYS": "2022-05-30",
+    "NAZIV_DJ": null,
+    "SESTAVLJENA_SIFRA": 610111296
+  },
+  "bbox": [14.4497748, 46.0315999, 14.4499157, 46.0328558],
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [14.4497748, 46.0328558],
+      [14.4497761, 46.0328462],
+      [14.4498291, 46.032424],
+      [14.4499157, 46.0315999]
+    ]
+  }
+}
