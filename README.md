@@ -91,8 +91,7 @@ Posamezni koraki / Individual steps:
 ```bash
 $ make download  # prenos iz vira / download from the source
 $ make hscsv     # NASLOVI_HS.csv
-$ make geojson   # DRZAVNA_MEJA, OBCINE, NASELJA, UPRAVNE_ENOTE, STATISTICNE_REGIJE, KOHEZIJSKE_REGIJE, POSTNI_OKOLISI, SOLSKI_OKOLISI, ULICE
-$ make split     # CETRTNE_SKUPNOSTI, KRAJEVNE_SKUPNOSTI, VASKE_SKUPNOSTI, VOLILNE_ENOTE_DZ, VOLILNI_OKRAJI, DZ_VOLISCA, DZ_VOLISCA_lokacije, LOKALNE_VOLILNE_ENOTE, LOKALNA_VOLISCA, LOKALNA_VOLISCA_lokacije
+$ make geojson   # GeoJSON in CSV vseh slojev / GeoJSON and CSV of all the layers
 ```
 
 Pretvorbo v GeoJSON in CSV opravi [convert.sh](convert.sh) / The conversion to GeoJSON and CSV is done by [convert.sh](convert.sh).

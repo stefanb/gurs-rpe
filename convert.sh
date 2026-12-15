@@ -1,15 +1,17 @@
 #!/bin/bash
 # Converts the downloaded shapefiles of the spatial units to GeoJSON and CSV.
 #
-# Usage: convert.sh TMP_FOLDER DATA_FOLDER geojson|split
-#   geojson  the units that cover the country once: municipalities, settlements, streets...,
-#            and the national border
-#   split    the units the source used to publish mixed in one layer (ODO, VDV, VLV)
+# Usage: convert.sh TMP_FOLDER DATA_FOLDER
+#   TMP_FOLDER   where getSource.sh has extracted the downloads
+#   DATA_FOLDER  where the GeoJSON and CSV of every layer go
 set -euo pipefail
 
+if [ "$#" -ne 2 ]; then
+	echo "Usage: $0 TMP_FOLDER DATA_FOLDER" >&2
+	exit 1
+fi
 TMP="${1}"
 DATA="${2}"
-WHAT="${3}"
 
 # convert [--point X_FIELD,Y_FIELD] SOURCE OUTPUT DESCRIPTION [SHORT=FULL...]
 #   --point      the geometry is a point made of these two fields of the source (coordinates in
@@ -136,59 +138,50 @@ function convert() {
 	fi
 }
 
-case "${WHAT}" in
-geojson)
-	convert PROSTORSKE_ENOTE_obcine OBCINE "Občine" \
-		OZNAKA_MES=OZNAKA_MESTNE_OBCINE
-	convert PROSTORSKE_ENOTE_naselja NASELJA "Naselja" \
-		EID_NASELJ=EID_NASELJE NAZIV_KRAT=NAZIV_KRATKO EID_UPRAVN=EID_UPRAVNA_ENOTA \
-		ULICNI_SIS=ULICNI_SISTEM SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_upravne_enote UPRAVNE_ENOTE "Upravne enote" \
-		EID_UPRAVN=EID_UPRAVNA_ENOTA
-	convert PROSTORSKE_ENOTE_statisticne_regije STATISTICNE_REGIJE "Statistične regije" \
-		EID_STATIS=EID_STATISTICNA_REGIJA EID_KOHEZI=EID_KOHEZIJSKA_REGIJA
-	convert PROSTORSKE_ENOTE_kohezijske_regije KOHEZIJSKE_REGIJE "Kohezijske regije" \
-		EID_KOHEZI=EID_KOHEZIJSKA_REGIJA
-	convert PROSTORSKE_ENOTE_postni_okolisi POSTNI_OKOLISI "Poštni okoliši" \
-		EID_POSTNI=EID_POSTNI_OKOLIS
-	convert PROSTORSKE_ENOTE_solski_okolisi SOLSKI_OKOLISI "Šolski okoliši" \
-		EID_SOLSKI=EID_SOLSKI_OKOLIS SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert ULICE_ulice ULICE "Ulice" \
-		NAZIV_KRAT=NAZIV_KRATKO EID_NASELJ=EID_NASELJE SESTAVLJEN=SESTAVLJENA_SIFRA
+convert PROSTORSKE_ENOTE_obcine OBCINE "Občine" \
+	OZNAKA_MES=OZNAKA_MESTNE_OBCINE
+convert PROSTORSKE_ENOTE_naselja NASELJA "Naselja" \
+	EID_NASELJ=EID_NASELJE NAZIV_KRAT=NAZIV_KRATKO EID_UPRAVN=EID_UPRAVNA_ENOTA \
+	ULICNI_SIS=ULICNI_SISTEM SESTAVLJEN=SESTAVLJENA_SIFRA
+convert PROSTORSKE_ENOTE_upravne_enote UPRAVNE_ENOTE "Upravne enote" \
+	EID_UPRAVN=EID_UPRAVNA_ENOTA
+convert PROSTORSKE_ENOTE_statisticne_regije STATISTICNE_REGIJE "Statistične regije" \
+	EID_STATIS=EID_STATISTICNA_REGIJA EID_KOHEZI=EID_KOHEZIJSKA_REGIJA
+convert PROSTORSKE_ENOTE_kohezijske_regije KOHEZIJSKE_REGIJE "Kohezijske regije" \
+	EID_KOHEZI=EID_KOHEZIJSKA_REGIJA
+convert PROSTORSKE_ENOTE_postni_okolisi POSTNI_OKOLISI "Poštni okoliši" \
+	EID_POSTNI=EID_POSTNI_OKOLIS
+convert PROSTORSKE_ENOTE_solski_okolisi SOLSKI_OKOLISI "Šolski okoliši" \
+	EID_SOLSKI=EID_SOLSKI_OKOLIS SESTAVLJEN=SESTAVLJENA_SIFRA
+convert ULICE_ulice ULICE "Ulice" \
+	NAZIV_KRAT=NAZIV_KRATKO EID_NASELJ=EID_NASELJE SESTAVLJEN=SESTAVLJENA_SIFRA
 
-	# "Evidenca državne meje", not a part of the register of spatial units: a line for each stretch
-	# of the border, with the neighbouring country (SOSED) and its length in metres (L[m])
-	convert DRZAVNA_MEJA/EDM-mejna_crta.shp DRZAVNA_MEJA "Državna meja"
-	;;
-split)
-	convert PROSTORSKE_ENOTE_cetrtne_skupnosti CETRTNE_SKUPNOSTI "Četrtne skupnosti" \
-		EID_CETRTN=EID_CETRTNA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_krajevne_skupnosti KRAJEVNE_SKUPNOSTI "Krajevne skupnosti" \
-		EID_KRAJEV=EID_KRAJEVNA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
-	convert PROSTORSKE_ENOTE_vaske_skupnosti VASKE_SKUPNOSTI "Vaške skupnosti" \
-		EID_VASKA_=EID_VASKA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
+# "Evidenca državne meje", not a part of the register of spatial units: a line for each stretch
+# of the border, with the neighbouring country (SOSED) and its length in metres (L[m])
+convert DRZAVNA_MEJA/EDM-mejna_crta.shp DRZAVNA_MEJA "Državna meja"
 
-	convert PROSTORSKE_ENOTE_volilne_enote_dz VOLILNE_ENOTE_DZ "Državnozborske volilne enote" \
-		EID_VOLILN=EID_VOLILNA_ENOTA_DZ
-	convert PROSTORSKE_ENOTE_volilni_okraji VOLILNI_OKRAJI "Državnozborski volilni okraji" \
-		EID_VOLILN=EID_VOLILNI_OKRAJ EID_VOLIL0=EID_VOLILNA_ENOTA_DZ SESTAVLJEN=SESTAVLJENA_SIFRA
-	# the polling stations twice: the area each one serves, and the place where it is
-	# (E_VOLISCA, N_VOLISCA) as a point, with the same fields
-	dzVolisca=(EID_DZ_VOL=EID_DZ_VOLISCE EID_VOLILN=EID_VOLILNA_ENOTA_DZ EID_VOLIL0=EID_VOLILNI_OKRAJ
-		LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
-	convert PROSTORSKE_ENOTE_dz_volisca DZ_VOLISCA "Državnozborska volišča" "${dzVolisca[@]}"
-	convert --point E_VOLISCA,N_VOLISCA \
-		PROSTORSKE_ENOTE_dz_volisca DZ_VOLISCA_lokacije "Lokacije državnozborskih volišč" "${dzVolisca[@]}"
+convert PROSTORSKE_ENOTE_cetrtne_skupnosti CETRTNE_SKUPNOSTI "Četrtne skupnosti" \
+	EID_CETRTN=EID_CETRTNA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
+convert PROSTORSKE_ENOTE_krajevne_skupnosti KRAJEVNE_SKUPNOSTI "Krajevne skupnosti" \
+	EID_KRAJEV=EID_KRAJEVNA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
+convert PROSTORSKE_ENOTE_vaske_skupnosti VASKE_SKUPNOSTI "Vaške skupnosti" \
+	EID_VASKA_=EID_VASKA_SKUPNOST SESTAVLJEN=SESTAVLJENA_SIFRA
 
-	convert PROSTORSKE_ENOTE_lokalne_volilne_enote LOKALNE_VOLILNE_ENOTE "Lokalne volilne enote" \
-		EID_LOKALN=EID_LOKALNA_VOLILNA_ENOTA SESTAVLJEN=SESTAVLJENA_SIFRA
-	lokalnaVolisca=(EID_LOKALN=EID_LOKALNO_VOLISCE LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
-	convert PROSTORSKE_ENOTE_lokalna_volisca LOKALNA_VOLISCA "Lokalna volišča" "${lokalnaVolisca[@]}"
-	convert --point E_VOLISCA,N_VOLISCA \
-		PROSTORSKE_ENOTE_lokalna_volisca LOKALNA_VOLISCA_lokacije "Lokacije lokalnih volišč" "${lokalnaVolisca[@]}"
-	;;
-*)
-	echo "Usage: $0 TMP_FOLDER DATA_FOLDER geojson|split" >&2
-	exit 1
-	;;
-esac
+convert PROSTORSKE_ENOTE_volilne_enote_dz VOLILNE_ENOTE_DZ "Državnozborske volilne enote" \
+	EID_VOLILN=EID_VOLILNA_ENOTA_DZ
+convert PROSTORSKE_ENOTE_volilni_okraji VOLILNI_OKRAJI "Državnozborski volilni okraji" \
+	EID_VOLILN=EID_VOLILNI_OKRAJ EID_VOLIL0=EID_VOLILNA_ENOTA_DZ SESTAVLJEN=SESTAVLJENA_SIFRA
+# the polling stations twice: the area each one serves, and the place where it is
+# (E_VOLISCA, N_VOLISCA) as a point, with the same fields
+dzVolisca=(EID_DZ_VOL=EID_DZ_VOLISCE EID_VOLILN=EID_VOLILNA_ENOTA_DZ EID_VOLIL0=EID_VOLILNI_OKRAJ
+	LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
+convert PROSTORSKE_ENOTE_dz_volisca DZ_VOLISCA "Državnozborska volišča" "${dzVolisca[@]}"
+convert --point E_VOLISCA,N_VOLISCA \
+	PROSTORSKE_ENOTE_dz_volisca DZ_VOLISCA_lokacije "Lokacije državnozborskih volišč" "${dzVolisca[@]}"
+
+convert PROSTORSKE_ENOTE_lokalne_volilne_enote LOKALNE_VOLILNE_ENOTE "Lokalne volilne enote" \
+	EID_LOKALN=EID_LOKALNA_VOLILNA_ENOTA SESTAVLJEN=SESTAVLJENA_SIFRA
+lokalnaVolisca=(EID_LOKALN=EID_LOKALNO_VOLISCE LOKACIJA_V=LOKACIJA_VOLISCA SESTAVLJEN=SESTAVLJENA_SIFRA)
+convert PROSTORSKE_ENOTE_lokalna_volisca LOKALNA_VOLISCA "Lokalna volišča" "${lokalnaVolisca[@]}"
+convert --point E_VOLISCA,N_VOLISCA \
+	PROSTORSKE_ENOTE_lokalna_volisca LOKALNA_VOLISCA_lokacije "Lokacije lokalnih volišč" "${lokalnaVolisca[@]}"

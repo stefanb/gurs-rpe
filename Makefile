@@ -6,7 +6,7 @@ DOCFOLDER = docs/
 TS = $$(cat $(TMP)timestamp.txt)
 TSYYYY = $$(cat $(TMP)timestamp.txt | cut -b 1-4)
 
-all: download hscsv geojson split
+all: download hscsv geojson
 
 .PHONY: download
 download:
@@ -37,11 +37,7 @@ hscsv:
 
 .PHONY: geojson
 geojson:
-	./convert.sh $(TMP) $(DATAFOLDER) geojson
-
-.PHONY: split
-split:
-	./convert.sh $(TMP) $(DATAFOLDER) split
+	./convert.sh $(TMP) $(DATAFOLDER)
 
 .PHONY: clean
 clean:
