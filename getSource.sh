@@ -3,7 +3,8 @@ set -e
 DownloadDest="${1}"
 TempDest="${2}"
 DocsDest="${3:-}"
-maxAge=240
+# minutes: a download is reused for a day
+maxAge=1440
 
 SEDCMD="sed"
 STATCMD="stat"
@@ -204,6 +205,10 @@ if [ "$countTooOld" -gt "0" ]; then
 	downloadFile 121 141 RPE_HS.ZIP
 	# "Evidenca državne meje": not a part of the register of spatial units
 	downloadStaticFile 117 493 DRZAVNA_MEJA.ZIP
+	# GitHub Actions: there is something new to keep in the cache
+	if [ -n "${GITHUB_OUTPUT:-}" ]; then
+		echo "downloaded=true" >>"${GITHUB_OUTPUT}"
+	fi
 else
 	echo "No need to download anything (source files are already there and not older than $maxAge minutes)"
 fi
