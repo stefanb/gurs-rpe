@@ -69,6 +69,9 @@ jobs:
     - name: Run make geojson
       run: make geojson
 
+    - name: Run make split
+      run: make split
+
     - name: update timestamp if needed
       run: |
         # git status and not git diff: a new file is a change too

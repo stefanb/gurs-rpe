@@ -6,7 +6,7 @@ DOCFOLDER = docs/
 TS = $$(cat $(TMP)timestamp.txt)
 TSYYYY = $$(cat $(TMP)timestamp.txt | cut -b 1-4)
 
-all: download hscsv geojson
+all: download hscsv geojson split
 
 .PHONY: download
 download:
@@ -38,6 +38,16 @@ hscsv:
 .PHONY: geojson
 geojson:
 	./convert.sh $(TMP) $(DATAFOLDER)
+
+# The layers whose units are published one a file as well: those of the register of
+# spatial units, without the points of the polling stations
+SPLITLAYERS = OBCINE NASELJA UPRAVNE_ENOTE STATISTICNE_REGIJE KOHEZIJSKE_REGIJE \
+	POSTNI_OKOLISI SOLSKI_OKOLISI ULICE CETRTNE_SKUPNOSTI KRAJEVNE_SKUPNOSTI VASKE_SKUPNOSTI \
+	VOLILNE_ENOTE_DZ VOLILNI_OKRAJI DZ_VOLISCA LOKALNE_VOLILNE_ENOTE LOKALNA_VOLISCA
+
+.PHONY: split
+split:
+	./split.py $(DATAFOLDER) $(SPLITLAYERS)
 
 .PHONY: clean
 clean:
