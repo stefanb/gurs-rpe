@@ -59,7 +59,7 @@ Shapefiles as obtained from the source are mirrored and published in this reposi
 
 [Geodetska Uprava Republike Slovenije](https://www.gov.si/drzavni-organi/organi-v-sestavi/geodetska-uprava/) / [Surveying and Mapping Authority of the Republic of Slovenia](https://www.gov.si/en/state-authorities/bodies-within-ministries/surveying-and-mapping-authority/)
 
-Register prostorskih enot / Register od Spatial Units
+Register prostorskih enot / Register of Spatial Units
 
 Evidenca državne meje / National border record
 
