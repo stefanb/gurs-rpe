@@ -1,0 +1,29 @@
+# Lokalna volišča / Local elections polling stations: Kamnik (občina / municipality)
+
+[Lokalna volišča / Local elections polling stations](../README.md) · [Občine / Municipalities](../../OBCINE/README.md): [Kamnik](../../OBCINE/37/110200000110277337.geojson) · Število enot / Units: 23
+
+| Naziv / Name | Šifra / Code |
+|---|---|
+| [GASILSKI DOM SREDNJA VAS](../36/111600000180330036.geojson) | 6 |
+| [GIMNAZIJA IN SREDNJA ŠOLA RUDOLFA MAISTRA KAMNIK](../43/111600000180331943.geojson) | 23 |
+| [KRAJEVNI DOM MOTNIK](../33/111600000180329533.geojson) | 1 |
+| [KS GODIČ](../49/111600000180330549.geojson) | 11 |
+| [KS PŠAJNOVICA, Mali Rakitovec 15](../62/111600000180329962.geojson) | 5 |
+| [KULTURNA DVORANA LAZE](../07/111600000180329707.geojson) | 3 |
+| [KULTURNI DOM PODGORJE](../64/111600000180332164.geojson) | 25 |
+| [KULTURNI DOM ŠMARCA](../04/111600000180331604.geojson) | 20 |
+| [KULTURNI DOM ŠMARTNO](../89/111600000180329889.geojson) | 4 |
+| [KULTURNI DOM ŠPITALIČ](../16/111600000180329616.geojson) | 2 |
+| [KULTURNI DOM VOLČJI POTOK](../86/111600000180331786.geojson) | 21 |
+| [OBČINA KAMNIK, Glavni trg 24](../69/111600000180331869.geojson) | 22 |
+| [OSNOVNA ŠOLA FRANA ALBREHTA, podružnica NEVLJE](../00/111600000180330200.geojson) | 8 |
+| [OSNOVNA ŠOLA FRANA ALBREHTA, podružnica TUNJICE](../56/111600000180331356.geojson) | 17 |
+| [OSNOVNA ŠOLA FRANA ALBREHTA,podružnica VRANJA PEČ](../65/111600000180330465.geojson) | 10 |
+| [OSNOVNA ŠOLA FRANA ALBREHTA, Šolska ulica 1](../48/111600000180332248.geojson) | 26 |
+| [OSNOVNA ŠOLA MARIJE VERE](../30/111600000180331430.geojson) | 18 |
+| [OSNOVNA ŠOLA MARIJE VERE](../00/111600000180441700.geojson) | 19 |
+| [OSNOVNA ŠOLA STRANJE](../90/111600000180331190.geojson) | 15 |
+| [OSNOVNA ŠOLA STRANJE, podružnica GOZD](../95/111600000180330895.geojson) | 13 |
+| [PODRUŽNIČNA ŠOLA SELA pri KAMNIKU](../19/111600000180330119.geojson) | 7 |
+| [ŠKD MEKINJE](../73/111600000180331273.geojson) | 16 |
+| [VRTEC SNEGULJČICA, Kovinarska cesta 11](../81/111600000180332081.geojson) | 24 |

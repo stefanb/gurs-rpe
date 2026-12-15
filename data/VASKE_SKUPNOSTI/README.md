@@ -13,6 +13,12 @@ by name. A name is a link to the GeoJSON file of the unit.
   [VASKE\_SKUPNOSTI.csv](../VASKE_SKUPNOSTI.csv)
 - Vsi sloji / All the layers: [README.md](../../README.md)
 
+## Občine / Municipalities
+
+[Brda](OBCINE/brda.md) (14) · [Cerklje na Gorenjskem](OBCINE/cerklje-na-gorenjskem.md) (25) · [Dobrepolje](OBCINE/dobrepolje.md) (24) · [Dolenjske Toplice](OBCINE/dolenjske-toplice.md) (2) · [Duplek](OBCINE/duplek.md) (6) · [Komen](OBCINE/komen.md) (19) · [Kostel](OBCINE/kostel.md) (4) · [Kungota](OBCINE/kungota.md) (4) · [Makole](OBCINE/makole.md) (13) · [Medvode](OBCINE/medvode.md) (2) · [Mislinja](OBCINE/mislinja.md) (3) · [Osilnica](OBCINE/osilnica.md) (4) · [Pivka](OBCINE/pivka.md) (29) · [Podvelka](OBCINE/podvelka.md) (5) · [Ravne na Koroškem](OBCINE/ravne-na-koroskem.md) (3) · [Slovenj Gradec](OBCINE/slovenj-gradec.md) (10) · [Šenčur](OBCINE/sencur.md) (3) · [Škofljica](OBCINE/skofljica.md) (1) · [Trnovska vas](OBCINE/trnovska-vas.md) (7) · [Vitanje](OBCINE/vitanje.md) (8)
+
+## Po nazivu / By name
+
 | Naziv / Name | Šifra / Code | [Občine / Municipalities](../OBCINE/README.md) |
 |---|---|---|
 | [Adergas](25/110600000165326225.geojson) | 1 | Cerklje na Gorenjskem |

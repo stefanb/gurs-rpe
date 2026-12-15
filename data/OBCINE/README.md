@@ -13,217 +13,217 @@ by name. A name is a link to the GeoJSON file of the unit.
   [OBCINE.csv](../OBCINE.csv)
 - Vsi sloji / All the layers: [README.md](../../README.md)
 
-| Naziv / Name | Šifra / Code |
-|---|---|
-| [Ajdovščina](67/110200000110265167.geojson) | 1 |
-| [Ankaran](63/110200000240635263.geojson) | 213 |
-| [Apače](79/110200000214364379.geojson) | 195 |
-| [Beltinci](41/110200000110265241.geojson) | 2 |
-| [Benedikt](43/110200000214276243.geojson) | 148 |
-| [Bistrica ob Sotli](26/110200000214276326.geojson) | 149 |
-| [Bled](24/110200000110265324.geojson) | 3 |
-| [Bloke](99/110200000214276599.geojson) | 150 |
-| [Bohinj](97/110200000110265597.geojson) | 4 |
-| [Borovnica](70/110200000110265670.geojson) | 5 |
-| [Bovec](53/110200000110265753.geojson) | 6 |
-| [Braslovče](72/110200000214276672.geojson) | 151 |
-| [Brda](37/110200000110265837.geojson) | 7 |
-| [Brezovica](10/110200000110265910.geojson) | 8 |
-| [Brežice](58/110200000110266058.geojson) | 9 |
-| [Cankova](55/110200000214276755.geojson) | 152 |
-| [Celje](15/110200000110266215.geojson) | 11 |
-| [Cerklje na Gorenjskem](06/110200000110266306.geojson) | 12 |
-| [Cerknica](88/110200000110266488.geojson) | 13 |
-| [Cerkno](61/110200000110266561.geojson) | 14 |
-| [Cerkvenjak](39/110200000214276839.geojson) | 153 |
-| [Cirkulane](52/110200000214364452.geojson) | 196 |
-| [Črenšovci](45/110200000110266645.geojson) | 15 |
-| [Črna na Koroškem](28/110200000110266728.geojson) | 16 |
-| [Črnomelj](91/110200000110266991.geojson) | 17 |
-| [Destrnik](23/110200000110267023.geojson) | 18 |
-| [Divača](96/110200000110267296.geojson) | 19 |
-| [Dobje](12/110200000214276912.geojson) | 154 |
-| [Dobrepolje](79/110200000110267379.geojson) | 20 |
-| [Dobrna](50/110200000214277050.geojson) | 155 |
-| [Dobrova-Polhov Gradec](52/110200000110267452.geojson) | 21 |
-| [Dobrovnik](34/110200000214277134.geojson) | 156 |
-| [Dol pri Ljubljani](36/110200000110267536.geojson) | 22 |
-| [Dolenjske Toplice](17/110200000214277217.geojson) | 157 |
-| [Domžale](19/110200000110267619.geojson) | 23 |
-| [Dornava](00/110200000110267700.geojson) | 24 |
-| [Dravograd](82/110200000110267882.geojson) | 25 |
-| [Duplek](65/110200000110267965.geojson) | 26 |
-| [Gorenja vas-Poljane](05/110200000110268005.geojson) | 27 |
-| [Gorišnica](87/110200000110268187.geojson) | 28 |
-| [Gorje](13/110200000240634613.geojson) | 207 |
-| [Gornja Radgona](60/110200000110268260.geojson) | 29 |
-| [Gornji Grad](44/110200000110268344.geojson) | 30 |
-| [Gornji Petrovci](27/110200000110268427.geojson) | 31 |
-| [Grad](08/110200000214277308.geojson) | 158 |
-| [Grosuplje](90/110200000110268690.geojson) | 32 |
-| [Hajdina](80/110200000214277480.geojson) | 159 |
-| [Hoče-Slivnica](63/110200000214277563.geojson) | 160 |
-| [Hodoš](47/110200000214277647.geojson) | 161 |
-| [Horjul](20/110200000214277720.geojson) | 162 |
-| [Hrastnik](56/110200000110268856.geojson) | 34 |
-| [Hrpelje-Kozina](97/110200000110277097.geojson) | 35 |
-| [Idrija](30/110200000110268930.geojson) | 36 |
-| [Ig](78/110200000110269078.geojson) | 37 |
-| [Ilirska Bistrica](70/110200000110277170.geojson) | 38 |
-| [Ivančna Gorica](51/110200000110269151.geojson) | 39 |
-| [Izola](35/110200000110269235.geojson) | 40 |
-| [Jesenice](53/110200000110277253.geojson) | 41 |
-| [Jezersko](93/110200000214277993.geojson) | 163 |
-| [Juršinci](18/110200000110269318.geojson) | 42 |
-| [Kamnik](37/110200000110277337.geojson) | 43 |
-| [Kanal](09/110200000110269409.geojson) | 44 |
-| [Kidričevo](10/110200000110277410.geojson) | 45 |
-| [Kobarid](81/110200000110269581.geojson) | 46 |
-| [Kobilje](01/110200000110277501.geojson) | 47 |
-| [Kočevje](64/110200000110269664.geojson) | 48 |
-| [Komen](83/110200000110277683.geojson) | 49 |
-| [Komenda](25/110200000214278025.geojson) | 164 |
-| [Koper](66/110200000110277766.geojson) | 50 |
-| [Kostanjevica na Krki](36/110200000214364536.geojson) | 197 |
-| [Kostel](98/110200000214278298.geojson) | 165 |
-| [Kozje](48/110200000110269748.geojson) | 51 |
-| [Kranj](40/110200000110277840.geojson) | 52 |
-| [Kranjska Gora](23/110200000110277923.geojson) | 53 |
-| [Križevci](71/110200000214278371.geojson) | 166 |
-| [Krško](21/110200000110269821.geojson) | 54 |
-| [Kungota](84/110200000110270084.geojson) | 55 |
-| [Kuzma](61/110200000110278061.geojson) | 56 |
-| [Laško](45/110200000110278145.geojson) | 57 |
-| [Lenart](67/110200000110270167.geojson) | 58 |
-| [Lendava](28/110200000110278228.geojson) | 59 |
-| [Litija](41/110200000110270241.geojson) | 60 |
-| [Ljubljana](91/110200000110278491.geojson) | 61 |
-| [Ljubno](24/110200000110270324.geojson) | 62 |
-| [Ljutomer](74/110200000110278574.geojson) | 63 |
-| [Log-Dragomer](04/110200000240634704.geojson) | 208 |
-| [Logatec](97/110200000110270597.geojson) | 64 |
-| [Loška dolina](57/110200000110278657.geojson) | 65 |
-| [Loški Potok](70/110200000110270670.geojson) | 66 |
-| [Lovrenc na Pohorju](54/110200000214278454.geojson) | 167 |
-| [Luče](53/110200000110270753.geojson) | 67 |
-| [Lukovica](31/110200000110278731.geojson) | 68 |
-| [Majšperk](37/110200000110270837.geojson) | 69 |
-| [Makole](19/110200000214364619.geojson) | 198 |
-| [Maribor](14/110200000110278814.geojson) | 70 |
-| [Markovci](95/110200000214280195.geojson) | 168 |
-| [Medvode](05/110200000110278905.geojson) | 71 |
-| [Mengeš](10/110200000110270910.geojson) | 72 |
-| [Metlika](36/110200000110279036.geojson) | 73 |
-| [Mežica](58/110200000110271058.geojson) | 74 |
-| [Miklavž na Dravskem polju](78/110200000214280278.geojson) | 169 |
-| [Miren-Kostanjevica](19/110200000110279119.geojson) | 75 |
-| [Mirna](80/110200000240635180.geojson) | 212 |
-| [Mirna Peč](38/110200000214278538.geojson) | 170 |
-| [Mislinja](32/110200000110271132.geojson) | 76 |
-| [Mokronog-Trebelno](00/110200000214364700.geojson) | 199 |
-| [Moravče](15/110200000110271215.geojson) | 77 |
-| [Moravske Toplice](06/110200000110271306.geojson) | 78 |
-| [Mozirje](00/110200000110279200.geojson) | 79 |
-| [Murska Sobota](88/110200000110271488.geojson) | 80 |
-| [Muta](82/110200000110279382.geojson) | 81 |
-| [Naklo](65/110200000110279465.geojson) | 82 |
-| [Nazarje](49/110200000110279549.geojson) | 83 |
-| [Nova Gorica](61/110200000110271561.geojson) | 84 |
-| [Novo mesto](22/110200000110279622.geojson) | 85 |
-| [Odranci](45/110200000110271645.geojson) | 86 |
-| [Oplotnica](11/110200000214278611.geojson) | 171 |
-| [Ormož](28/110200000110271728.geojson) | 87 |
-| [Osilnica](95/110200000110279895.geojson) | 88 |
-| [Pesnica](91/110200000110271991.geojson) | 89 |
-| [Piran](78/110200000110279978.geojson) | 90 |
-| [Pivka](42/110200000110280042.geojson) | 91 |
-| [Podčetrtek](23/110200000110272023.geojson) | 92 |
-| [Podlehnik](02/110200000214278702.geojson) | 172 |
-| [Podvelka](25/110200000110280125.geojson) | 93 |
-| [Poljčane](82/110200000214364882.geojson) | 200 |
-| [Polzela](51/110200000214280351.geojson) | 173 |
-| [Postojna](96/110200000110272296.geojson) | 94 |
-| [Prebold](84/110200000214278884.geojson) | 174 |
-| [Preddvor](79/110200000110272379.geojson) | 95 |
-| [Prevalje](35/110200000214280435.geojson) | 175 |
-| [Ptuj](98/110200000110280398.geojson) | 96 |
-| [Puconci](71/110200000110280471.geojson) | 97 |
-| [Rače-Fram](52/110200000110272452.geojson) | 98 |
-| [Radeče](54/110200000110280554.geojson) | 99 |
-| [Radenci](36/110200000110272536.geojson) | 100 |
-| [Radlje ob Dravi](19/110200000110272619.geojson) | 101 |
-| [Radovljica](00/110200000110272700.geojson) | 102 |
-| [Ravne na Koroškem](82/110200000110272882.geojson) | 103 |
-| [Razkrižje](67/110200000214278967.geojson) | 176 |
-| [Rečica ob Savinji](86/110200000240634886.geojson) | 209 |
-| [Renče-Vogrsko](30/110200000240634530.geojson) | 201 |
-| [Ribnica](65/110200000110272965.geojson) | 104 |
-| [Ribnica na Pohorju](18/110200000214280518.geojson) | 177 |
-| [Rogaška Slatina](60/110200000110273260.geojson) | 106 |
-| [Rogašovci](87/110200000110273187.geojson) | 105 |
-| [Rogatec](05/110200000110273005.geojson) | 107 |
-| [Ruše](44/110200000110273344.geojson) | 108 |
-| [Selnica ob Dravi](07/110200000214279007.geojson) | 178 |
-| [Semič](27/110200000110273427.geojson) | 109 |
-| [Sevnica](90/110200000110273690.geojson) | 110 |
-| [Sežana](73/110200000110273773.geojson) | 111 |
-| [Slovenj Gradec](56/110200000110273856.geojson) | 112 |
-| [Slovenska Bistrica](30/110200000110273930.geojson) | 113 |
-| [Slovenske Konjice](78/110200000110274078.geojson) | 114 |
-| [Sodražica](09/110200000214280609.geojson) | 179 |
-| [Solčava](89/110200000214279189.geojson) | 180 |
-| [Središče ob Dravi](28/110200000214336328.geojson) | 202 |
-| [Starše](51/110200000110274151.geojson) | 115 |
-| [Straža](91/110200000214336591.geojson) | 203 |
-| [Sveta Ana](81/110200000214280781.geojson) | 181 |
-| [Sveta Trojica v Slovenskih goricah](74/110200000214336674.geojson) | 204 |
-| [Sveti Andraž v Slov. goricah](64/110200000214280864.geojson) | 182 |
-| [Sveti Jurij ob Ščavnici](35/110200000110274235.geojson) | 116 |
-| [Sveti Jurij v Slovenskih goricah](69/110200000240634969.geojson) | 210 |
-| [Sveti Tomaž](57/110200000214336757.geojson) | 205 |
-| [Šalovci](73/110200000110268773.geojson) | 33 |
-| [Šempeter-Vrtojba](62/110200000214279262.geojson) | 183 |
-| [Šenčur](18/110200000110274318.geojson) | 117 |
-| [Šentilj](09/110200000110274409.geojson) | 118 |
-| [Šentjernej](81/110200000110274581.geojson) | 119 |
-| [Šentjur](64/110200000110274664.geojson) | 120 |
-| [Šentrupert](08/110200000240635008.geojson) | 211 |
-| [Škocjan](48/110200000110274748.geojson) | 121 |
-| [Škofja Loka](21/110200000110274821.geojson) | 122 |
-| [Škofljica](42/110200000110275042.geojson) | 123 |
-| [Šmarje pri Jelšah](25/110200000110275125.geojson) | 124 |
-| [Šmarješke Toplice](31/110200000214336831.geojson) | 206 |
-| [Šmartno ob Paki](98/110200000110275398.geojson) | 125 |
-| [Šmartno pri Litiji](47/110200000214282647.geojson) | 194 |
-| [Šoštanj](71/110200000110275471.geojson) | 126 |
-| [Štore](54/110200000110275554.geojson) | 127 |
-| [Tabor](46/110200000214279346.geojson) | 184 |
-| [Tišina](32/110200000110266132.geojson) | 10 |
-| [Tolmin](38/110200000110275638.geojson) | 128 |
-| [Trbovlje](11/110200000110275711.geojson) | 129 |
-| [Trebnje](02/110200000110275802.geojson) | 130 |
-| [Trnovska vas](29/110200000214279429.geojson) | 185 |
-| [Trzin](92/110200000214279692.geojson) | 186 |
-| [Tržič](84/110200000110275984.geojson) | 131 |
-| [Turnišče](16/110200000110276016.geojson) | 132 |
-| [Velenje](07/110200000110276107.geojson) | 133 |
-| [Velika Polana](48/110200000214280948.geojson) | 187 |
-| [Velike Lašče](89/110200000110276289.geojson) | 134 |
-| [Veržej](75/110200000214279775.geojson) | 188 |
-| [Videm](38/110200000110280638.geojson) | 135 |
-| [Vipava](62/110200000110276362.geojson) | 136 |
-| [Vitanje](11/110200000110280711.geojson) | 137 |
-| [Vodice](46/110200000110276446.geojson) | 138 |
-| [Vojnik](02/110200000110280802.geojson) | 139 |
-| [Vransko](86/110200000214281086.geojson) | 189 |
-| [Vrhnika](29/110200000110276529.geojson) | 140 |
-| [Vuzenica](84/110200000110280984.geojson) | 141 |
-| [Zagorje ob Savi](92/110200000110276792.geojson) | 142 |
-| [Zavrč](16/110200000110281016.geojson) | 143 |
-| [Zreče](75/110200000110276875.geojson) | 144 |
-| [Žalec](43/110200000214281243.geojson) | 190 |
-| [Železniki](89/110200000110281289.geojson) | 146 |
-| [Žetale](58/110200000214279858.geojson) | 191 |
-| [Žiri](58/110200000110276958.geojson) | 147 |
-| [Žirovnica](69/110200000214281169.geojson) | 192 |
-| [Žužemberk](32/110200000214279932.geojson) | 193 |
+| Naziv / Name | Šifra / Code | [Naselja / Settlements](../NASELJA/README.md) | [Šolski okoliši / School districts](../SOLSKI_OKOLISI/README.md) | [Ulice / Streets](../ULICE/README.md) | [Četrtne skupnosti / District communities](../CETRTNE_SKUPNOSTI/README.md) | [Krajevne skupnosti / Local communities](../KRAJEVNE_SKUPNOSTI/README.md) | [Vaške skupnosti / Village communities](../VASKE_SKUPNOSTI/README.md) | [Lokalne volilne enote / Voting units for local elections](../LOKALNE_VOLILNE_ENOTE/README.md) | [Lokalna volišča / Local elections polling stations](../LOKALNA_VOLISCA/README.md) |
+|---|---|---|---|---|---|---|---|---|---|
+| [Ajdovščina](67/110200000110265167.geojson) | 1 | [45](../NASELJA/OBCINE/ajdovscina.md) | [12](../SOLSKI_OKOLISI/OBCINE/ajdovscina.md) | [44](../ULICE/OBCINE/ajdovscina.md) |  | [28](../KRAJEVNE_SKUPNOSTI/OBCINE/ajdovscina.md) |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/ajdovscina.md) | [35](../LOKALNA_VOLISCA/OBCINE/ajdovscina.md) |
+| [Ankaran](63/110200000240635263.geojson) | 213 | [1](../NASELJA/OBCINE/ankaran.md) |  | [25](../ULICE/OBCINE/ankaran.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ankaran.md) | [3](../LOKALNA_VOLISCA/OBCINE/ankaran.md) |
+| [Apače](79/110200000214364379.geojson) | 195 | [21](../NASELJA/OBCINE/apace.md) |  |  |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/apace.md) | [7](../LOKALNA_VOLISCA/OBCINE/apace.md) |
+| [Beltinci](41/110200000110265241.geojson) | 2 | [8](../NASELJA/OBCINE/beltinci.md) | [2](../SOLSKI_OKOLISI/OBCINE/beltinci.md) | [43](../ULICE/OBCINE/beltinci.md) |  | [8](../KRAJEVNE_SKUPNOSTI/OBCINE/beltinci.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/beltinci.md) | [9](../LOKALNA_VOLISCA/OBCINE/beltinci.md) |
+| [Benedikt](43/110200000214276243.geojson) | 148 | [13](../NASELJA/OBCINE/benedikt.md) | [1](../SOLSKI_OKOLISI/OBCINE/benedikt.md) | [23](../ULICE/OBCINE/benedikt.md) |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/benedikt.md) | [3](../LOKALNA_VOLISCA/OBCINE/benedikt.md) |
+| [Bistrica ob Sotli](26/110200000214276326.geojson) | 149 | [11](../NASELJA/OBCINE/bistrica-ob-sotli.md) | [1](../SOLSKI_OKOLISI/OBCINE/bistrica-ob-sotli.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/bistrica-ob-sotli.md) | [1](../LOKALNA_VOLISCA/OBCINE/bistrica-ob-sotli.md) |
+| [Bled](24/110200000110265324.geojson) | 3 | [10](../NASELJA/OBCINE/bled.md) | [4](../SOLSKI_OKOLISI/OBCINE/bled.md) | [99](../ULICE/OBCINE/bled.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/bled.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/bled.md) | [10](../LOKALNA_VOLISCA/OBCINE/bled.md) |
+| [Bloke](99/110200000214276599.geojson) | 150 | [45](../NASELJA/OBCINE/bloke.md) | [1](../SOLSKI_OKOLISI/OBCINE/bloke.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/bloke.md) | [4](../LOKALNA_VOLISCA/OBCINE/bloke.md) |
+| [Bohinj](97/110200000110265597.geojson) | 4 | [24](../NASELJA/OBCINE/bohinj.md) | [2](../SOLSKI_OKOLISI/OBCINE/bohinj.md) | [24](../ULICE/OBCINE/bohinj.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/bohinj.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/bohinj.md) | [14](../LOKALNA_VOLISCA/OBCINE/bohinj.md) |
+| [Borovnica](70/110200000110265670.geojson) | 5 | [12](../NASELJA/OBCINE/borovnica.md) | [1](../SOLSKI_OKOLISI/OBCINE/borovnica.md) | [22](../ULICE/OBCINE/borovnica.md) |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/borovnica.md) | [6](../LOKALNA_VOLISCA/OBCINE/borovnica.md) |
+| [Bovec](53/110200000110265753.geojson) | 6 | [13](../NASELJA/OBCINE/bovec.md) | [3](../SOLSKI_OKOLISI/OBCINE/bovec.md) | [14](../ULICE/OBCINE/bovec.md) |  | [7](../KRAJEVNE_SKUPNOSTI/OBCINE/bovec.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/bovec.md) | [10](../LOKALNA_VOLISCA/OBCINE/bovec.md) |
+| [Braslovče](72/110200000214276672.geojson) | 151 | [22](../NASELJA/OBCINE/braslovce.md) | [4](../SOLSKI_OKOLISI/OBCINE/braslovce.md) |  |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/braslovce.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/braslovce.md) | [9](../LOKALNA_VOLISCA/OBCINE/braslovce.md) |
+| [Brda](37/110200000110265837.geojson) | 7 | [45](../NASELJA/OBCINE/brda.md) | [2](../SOLSKI_OKOLISI/OBCINE/brda.md) | [7](../ULICE/OBCINE/brda.md) |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/brda.md) | [14](../VASKE_SKUPNOSTI/OBCINE/brda.md) | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/brda.md) | [17](../LOKALNA_VOLISCA/OBCINE/brda.md) |
+| [Brezovica](10/110200000110265910.geojson) | 8 | [16](../NASELJA/OBCINE/brezovica.md) | [5](../SOLSKI_OKOLISI/OBCINE/brezovica.md) | [64](../ULICE/OBCINE/brezovica.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/brezovica.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/brezovica.md) | [11](../LOKALNA_VOLISCA/OBCINE/brezovica.md) |
+| [Brežice](58/110200000110266058.geojson) | 9 | [109](../NASELJA/OBCINE/brezice.md) | [10](../SOLSKI_OKOLISI/OBCINE/brezice.md) | [146](../ULICE/OBCINE/brezice.md) |  | [20](../KRAJEVNE_SKUPNOSTI/OBCINE/brezice.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/brezice.md) | [49](../LOKALNA_VOLISCA/OBCINE/brezice.md) |
+| [Cankova](55/110200000214276755.geojson) | 152 | [8](../NASELJA/OBCINE/cankova.md) | [1](../SOLSKI_OKOLISI/OBCINE/cankova.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/cankova.md) | [8](../LOKALNA_VOLISCA/OBCINE/cankova.md) |
+| [Celje](15/110200000110266215.geojson) | 11 | [39](../NASELJA/OBCINE/celje.md) | [19](../SOLSKI_OKOLISI/OBCINE/celje.md) | [317](../ULICE/OBCINE/celje.md) | [10](../CETRTNE_SKUPNOSTI/OBCINE/celje.md) | [9](../KRAJEVNE_SKUPNOSTI/OBCINE/celje.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/celje.md) | [35](../LOKALNA_VOLISCA/OBCINE/celje.md) |
+| [Cerklje na Gorenjskem](06/110200000110266306.geojson) | 12 | [30](../NASELJA/OBCINE/cerklje-na-gorenjskem.md) | [3](../SOLSKI_OKOLISI/OBCINE/cerklje-na-gorenjskem.md) | [19](../ULICE/OBCINE/cerklje-na-gorenjskem.md) |  |  | [25](../VASKE_SKUPNOSTI/OBCINE/cerklje-na-gorenjskem.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/cerklje-na-gorenjskem.md) | [14](../LOKALNA_VOLISCA/OBCINE/cerklje-na-gorenjskem.md) |
+| [Cerknica](88/110200000110266488.geojson) | 13 | [65](../NASELJA/OBCINE/cerknica.md) | [5](../SOLSKI_OKOLISI/OBCINE/cerknica.md) | [53](../ULICE/OBCINE/cerknica.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/cerknica.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/cerknica.md) | [19](../LOKALNA_VOLISCA/OBCINE/cerknica.md) |
+| [Cerkno](61/110200000110266561.geojson) | 14 | [30](../NASELJA/OBCINE/cerkno.md) | [4](../SOLSKI_OKOLISI/OBCINE/cerkno.md) | [22](../ULICE/OBCINE/cerkno.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/cerkno.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/cerkno.md) | [16](../LOKALNA_VOLISCA/OBCINE/cerkno.md) |
+| [Cerkvenjak](39/110200000214276839.geojson) | 153 | [15](../NASELJA/OBCINE/cerkvenjak.md) | [2](../SOLSKI_OKOLISI/OBCINE/cerkvenjak.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/cerkvenjak.md) | [4](../LOKALNA_VOLISCA/OBCINE/cerkvenjak.md) |
+| [Cirkulane](52/110200000214364452.geojson) | 196 | [13](../NASELJA/OBCINE/cirkulane.md) |  |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/cirkulane.md) | [13](../LOKALNA_VOLISCA/OBCINE/cirkulane.md) |
+| [Črenšovci](45/110200000110266645.geojson) | 15 | [6](../NASELJA/OBCINE/crensovci.md) | [2](../SOLSKI_OKOLISI/OBCINE/crensovci.md) | [15](../ULICE/OBCINE/crensovci.md) |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/crensovci.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/crensovci.md) | [7](../LOKALNA_VOLISCA/OBCINE/crensovci.md) |
+| [Črna na Koroškem](28/110200000110266728.geojson) | 16 | [9](../NASELJA/OBCINE/crna-na-koroskem.md) | [4](../SOLSKI_OKOLISI/OBCINE/crna-na-koroskem.md) | [6](../ULICE/OBCINE/crna-na-koroskem.md) |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/crna-na-koroskem.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/crna-na-koroskem.md) | [10](../LOKALNA_VOLISCA/OBCINE/crna-na-koroskem.md) |
+| [Črnomelj](91/110200000110266991.geojson) | 17 | [122](../NASELJA/OBCINE/crnomelj.md) | [8](../SOLSKI_OKOLISI/OBCINE/crnomelj.md) | [66](../ULICE/OBCINE/crnomelj.md) |  | [14](../KRAJEVNE_SKUPNOSTI/OBCINE/crnomelj.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/crnomelj.md) | [33](../LOKALNA_VOLISCA/OBCINE/crnomelj.md) |
+| [Destrnik](23/110200000110267023.geojson) | 18 | [17](../NASELJA/OBCINE/destrnik.md) | [2](../SOLSKI_OKOLISI/OBCINE/destrnik.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/destrnik.md) | [15](../LOKALNA_VOLISCA/OBCINE/destrnik.md) |
+| [Divača](96/110200000110267296.geojson) | 19 | [31](../NASELJA/OBCINE/divaca.md) | [4](../SOLSKI_OKOLISI/OBCINE/divaca.md) | [31](../ULICE/OBCINE/divaca.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/divaca.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/divaca.md) | [10](../LOKALNA_VOLISCA/OBCINE/divaca.md) |
+| [Dobje](12/110200000214276912.geojson) | 154 | [13](../NASELJA/OBCINE/dobje.md) | [1](../SOLSKI_OKOLISI/OBCINE/dobje.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dobje.md) | [2](../LOKALNA_VOLISCA/OBCINE/dobje.md) |
+| [Dobrepolje](79/110200000110267379.geojson) | 20 | [24](../NASELJA/OBCINE/dobrepolje.md) | [4](../SOLSKI_OKOLISI/OBCINE/dobrepolje.md) |  |  |  | [24](../VASKE_SKUPNOSTI/OBCINE/dobrepolje.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dobrepolje.md) | [6](../LOKALNA_VOLISCA/OBCINE/dobrepolje.md) |
+| [Dobrna](50/110200000214277050.geojson) | 155 | [11](../NASELJA/OBCINE/dobrna.md) |  |  |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/dobrna.md) | [5](../LOKALNA_VOLISCA/OBCINE/dobrna.md) |
+| [Dobrova-Polhov Gradec](52/110200000110267452.geojson) | 21 | [33](../NASELJA/OBCINE/dobrova-polhov-gradec.md) | [4](../SOLSKI_OKOLISI/OBCINE/dobrova-polhov-gradec.md) | [15](../ULICE/OBCINE/dobrova-polhov-gradec.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/dobrova-polhov-gradec.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dobrova-polhov-gradec.md) | [11](../LOKALNA_VOLISCA/OBCINE/dobrova-polhov-gradec.md) |
+| [Dobrovnik](34/110200000214277134.geojson) | 156 | [3](../NASELJA/OBCINE/dobrovnik.md) | [1](../SOLSKI_OKOLISI/OBCINE/dobrovnik.md) |  |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/dobrovnik.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dobrovnik.md) | [4](../LOKALNA_VOLISCA/OBCINE/dobrovnik.md) |
+| [Dol pri Ljubljani](36/110200000110267536.geojson) | 22 | [19](../NASELJA/OBCINE/dol-pri-ljubljani.md) | [3](../SOLSKI_OKOLISI/OBCINE/dol-pri-ljubljani.md) |  |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/dol-pri-ljubljani.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dol-pri-ljubljani.md) | [8](../LOKALNA_VOLISCA/OBCINE/dol-pri-ljubljani.md) |
+| [Dolenjske Toplice](17/110200000214277217.geojson) | 157 | [29](../NASELJA/OBCINE/dolenjske-toplice.md) | [1](../SOLSKI_OKOLISI/OBCINE/dolenjske-toplice.md) | [17](../ULICE/OBCINE/dolenjske-toplice.md) |  |  | [2](../VASKE_SKUPNOSTI/OBCINE/dolenjske-toplice.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dolenjske-toplice.md) | [5](../LOKALNA_VOLISCA/OBCINE/dolenjske-toplice.md) |
+| [Domžale](19/110200000110267619.geojson) | 23 | [50](../NASELJA/OBCINE/domzale.md) | [9](../SOLSKI_OKOLISI/OBCINE/domzale.md) | [293](../ULICE/OBCINE/domzale.md) |  | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/domzale.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/domzale.md) | [29](../LOKALNA_VOLISCA/OBCINE/domzale.md) |
+| [Dornava](00/110200000110267700.geojson) | 24 | [12](../NASELJA/OBCINE/dornava.md) | [2](../SOLSKI_OKOLISI/OBCINE/dornava.md) |  |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/dornava.md) | [5](../LOKALNA_VOLISCA/OBCINE/dornava.md) |
+| [Dravograd](82/110200000110267882.geojson) | 25 | [25](../NASELJA/OBCINE/dravograd.md) | [6](../SOLSKI_OKOLISI/OBCINE/dravograd.md) | [10](../ULICE/OBCINE/dravograd.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/dravograd.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/dravograd.md) | [13](../LOKALNA_VOLISCA/OBCINE/dravograd.md) |
+| [Duplek](65/110200000110267965.geojson) | 26 | [10](../NASELJA/OBCINE/duplek.md) | [4](../SOLSKI_OKOLISI/OBCINE/duplek.md) | [39](../ULICE/OBCINE/duplek.md) |  |  | [6](../VASKE_SKUPNOSTI/OBCINE/duplek.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/duplek.md) | [6](../LOKALNA_VOLISCA/OBCINE/duplek.md) |
+| [Gorenja vas-Poljane](05/110200000110268005.geojson) | 27 | [73](../NASELJA/OBCINE/gorenja-vas-poljane.md) | [5](../SOLSKI_OKOLISI/OBCINE/gorenja-vas-poljane.md) | [11](../ULICE/OBCINE/gorenja-vas-poljane.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/gorenja-vas-poljane.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/gorenja-vas-poljane.md) | [12](../LOKALNA_VOLISCA/OBCINE/gorenja-vas-poljane.md) |
+| [Gorišnica](87/110200000110268187.geojson) | 28 | [11](../NASELJA/OBCINE/gorisnica.md) | [3](../SOLSKI_OKOLISI/OBCINE/gorisnica.md) |  |  |  |  | [6](../LOKALNE_VOLILNE_ENOTE/OBCINE/gorisnica.md) | [10](../LOKALNA_VOLISCA/OBCINE/gorisnica.md) |
+| [Gorje](13/110200000240634613.geojson) | 207 | [13](../NASELJA/OBCINE/gorje.md) |  |  |  |  |  | [6](../LOKALNE_VOLILNE_ENOTE/OBCINE/gorje.md) | [6](../LOKALNA_VOLISCA/OBCINE/gorje.md) |
+| [Gornja Radgona](60/110200000110268260.geojson) | 29 | [30](../NASELJA/OBCINE/gornja-radgona.md) | [5](../SOLSKI_OKOLISI/OBCINE/gornja-radgona.md) | [56](../ULICE/OBCINE/gornja-radgona.md) |  | [7](../KRAJEVNE_SKUPNOSTI/OBCINE/gornja-radgona.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/gornja-radgona.md) | [11](../LOKALNA_VOLISCA/OBCINE/gornja-radgona.md) |
+| [Gornji Grad](44/110200000110268344.geojson) | 30 | [6](../NASELJA/OBCINE/gornji-grad.md) | [3](../SOLSKI_OKOLISI/OBCINE/gornji-grad.md) | [23](../ULICE/OBCINE/gornji-grad.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/gornji-grad.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/gornji-grad.md) | [4](../LOKALNA_VOLISCA/OBCINE/gornji-grad.md) |
+| [Gornji Petrovci](27/110200000110268427.geojson) | 31 | [14](../NASELJA/OBCINE/gornji-petrovci.md) | [1](../SOLSKI_OKOLISI/OBCINE/gornji-petrovci.md) |  |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/gornji-petrovci.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/gornji-petrovci.md) | [14](../LOKALNA_VOLISCA/OBCINE/gornji-petrovci.md) |
+| [Grad](08/110200000214277308.geojson) | 158 | [7](../NASELJA/OBCINE/grad.md) | [1](../SOLSKI_OKOLISI/OBCINE/grad.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/grad.md) | [7](../LOKALNA_VOLISCA/OBCINE/grad.md) |
+| [Grosuplje](90/110200000110268690.geojson) | 32 | [67](../NASELJA/OBCINE/grosuplje.md) | [11](../SOLSKI_OKOLISI/OBCINE/grosuplje.md) | [92](../ULICE/OBCINE/grosuplje.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/grosuplje.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/grosuplje.md) | [18](../LOKALNA_VOLISCA/OBCINE/grosuplje.md) |
+| [Hajdina](80/110200000214277480.geojson) | 159 | [7](../NASELJA/OBCINE/hajdina.md) | [2](../SOLSKI_OKOLISI/OBCINE/hajdina.md) |  |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/hajdina.md) | [7](../LOKALNA_VOLISCA/OBCINE/hajdina.md) |
+| [Hoče-Slivnica](63/110200000214277563.geojson) | 160 | [13](../NASELJA/OBCINE/hoce-slivnica.md) | [3](../SOLSKI_OKOLISI/OBCINE/hoce-slivnica.md) | [156](../ULICE/OBCINE/hoce-slivnica.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/hoce-slivnica.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/hoce-slivnica.md) | [12](../LOKALNA_VOLISCA/OBCINE/hoce-slivnica.md) |
+| [Hodoš](47/110200000214277647.geojson) | 161 | [2](../NASELJA/OBCINE/hodos.md) |  |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/hodos.md) | [2](../LOKALNA_VOLISCA/OBCINE/hodos.md) |
+| [Horjul](20/110200000214277720.geojson) | 162 | [9](../NASELJA/OBCINE/horjul.md) | [1](../SOLSKI_OKOLISI/OBCINE/horjul.md) | [24](../ULICE/OBCINE/horjul.md) |  |  |  | [9](../LOKALNE_VOLILNE_ENOTE/OBCINE/horjul.md) | [9](../LOKALNA_VOLISCA/OBCINE/horjul.md) |
+| [Hrastnik](56/110200000110268856.geojson) | 34 | [19](../NASELJA/OBCINE/hrastnik.md) | [2](../SOLSKI_OKOLISI/OBCINE/hrastnik.md) | [37](../ULICE/OBCINE/hrastnik.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/hrastnik.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/hrastnik.md) | [19](../LOKALNA_VOLISCA/OBCINE/hrastnik.md) |
+| [Hrpelje-Kozina](97/110200000110277097.geojson) | 35 | [39](../NASELJA/OBCINE/hrpelje-kozina.md) | [4](../SOLSKI_OKOLISI/OBCINE/hrpelje-kozina.md) | [40](../ULICE/OBCINE/hrpelje-kozina.md) |  | [15](../KRAJEVNE_SKUPNOSTI/OBCINE/hrpelje-kozina.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/hrpelje-kozina.md) | [18](../LOKALNA_VOLISCA/OBCINE/hrpelje-kozina.md) |
+| [Idrija](30/110200000110268930.geojson) | 36 | [38](../NASELJA/OBCINE/idrija.md) | [10](../SOLSKI_OKOLISI/OBCINE/idrija.md) | [68](../ULICE/OBCINE/idrija.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/idrija.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/idrija.md) | [21](../LOKALNA_VOLISCA/OBCINE/idrija.md) |
+| [Ig](78/110200000110269078.geojson) | 37 | [25](../NASELJA/OBCINE/ig.md) | [4](../SOLSKI_OKOLISI/OBCINE/ig.md) | [32](../ULICE/OBCINE/ig.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ig.md) | [12](../LOKALNA_VOLISCA/OBCINE/ig.md) |
+| [Ilirska Bistrica](70/110200000110277170.geojson) | 38 | [64](../NASELJA/OBCINE/ilirska-bistrica.md) | [7](../SOLSKI_OKOLISI/OBCINE/ilirska-bistrica.md) | [43](../ULICE/OBCINE/ilirska-bistrica.md) |  | [22](../KRAJEVNE_SKUPNOSTI/OBCINE/ilirska-bistrica.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ilirska-bistrica.md) | [50](../LOKALNA_VOLISCA/OBCINE/ilirska-bistrica.md) |
+| [Ivančna Gorica](51/110200000110269151.geojson) | 39 | [137](../NASELJA/OBCINE/ivancna-gorica.md) | [11](../SOLSKI_OKOLISI/OBCINE/ivancna-gorica.md) | [46](../ULICE/OBCINE/ivancna-gorica.md) |  | [12](../KRAJEVNE_SKUPNOSTI/OBCINE/ivancna-gorica.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/ivancna-gorica.md) | [21](../LOKALNA_VOLISCA/OBCINE/ivancna-gorica.md) |
+| [Izola](35/110200000110269235.geojson) | 40 | [9](../NASELJA/OBCINE/izola.md) | [4](../SOLSKI_OKOLISI/OBCINE/izola.md) | [137](../ULICE/OBCINE/izola.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/izola.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/izola.md) | [14](../LOKALNA_VOLISCA/OBCINE/izola.md) |
+| [Jesenice](53/110200000110277253.geojson) | 41 | [13](../NASELJA/OBCINE/jesenice.md) | [3](../SOLSKI_OKOLISI/OBCINE/jesenice.md) | [81](../ULICE/OBCINE/jesenice.md) |  | [7](../KRAJEVNE_SKUPNOSTI/OBCINE/jesenice.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/jesenice.md) | [23](../LOKALNA_VOLISCA/OBCINE/jesenice.md) |
+| [Jezersko](93/110200000214277993.geojson) | 163 | [2](../NASELJA/OBCINE/jezersko.md) |  |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/jezersko.md) | [2](../LOKALNA_VOLISCA/OBCINE/jezersko.md) |
+| [Juršinci](18/110200000110269318.geojson) | 42 | [13](../NASELJA/OBCINE/jursinci.md) | [1](../SOLSKI_OKOLISI/OBCINE/jursinci.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/jursinci.md) | [11](../LOKALNA_VOLISCA/OBCINE/jursinci.md) |
+| [Kamnik](37/110200000110277337.geojson) | 43 | [102](../NASELJA/OBCINE/kamnik.md) | [15](../SOLSKI_OKOLISI/OBCINE/kamnik.md) | [154](../ULICE/OBCINE/kamnik.md) |  | [22](../KRAJEVNE_SKUPNOSTI/OBCINE/kamnik.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/kamnik.md) | [23](../LOKALNA_VOLISCA/OBCINE/kamnik.md) |
+| [Kanal](09/110200000110269409.geojson) | 44 | [35](../NASELJA/OBCINE/kanal.md) | [5](../SOLSKI_OKOLISI/OBCINE/kanal.md) | [67](../ULICE/OBCINE/kanal.md) |  | [8](../KRAJEVNE_SKUPNOSTI/OBCINE/kanal.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/kanal.md) | [17](../LOKALNA_VOLISCA/OBCINE/kanal.md) |
+| [Kidričevo](10/110200000110277410.geojson) | 45 | [18](../NASELJA/OBCINE/kidricevo.md) | [3](../SOLSKI_OKOLISI/OBCINE/kidricevo.md) | [22](../ULICE/OBCINE/kidricevo.md) |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/kidricevo.md) | [17](../LOKALNA_VOLISCA/OBCINE/kidricevo.md) |
+| [Kobarid](81/110200000110269581.geojson) | 46 | [33](../NASELJA/OBCINE/kobarid.md) | [5](../SOLSKI_OKOLISI/OBCINE/kobarid.md) | [18](../ULICE/OBCINE/kobarid.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/kobarid.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kobarid.md) | [26](../LOKALNA_VOLISCA/OBCINE/kobarid.md) |
+| [Kobilje](01/110200000110277501.geojson) | 47 | [1](../NASELJA/OBCINE/kobilje.md) | [1](../SOLSKI_OKOLISI/OBCINE/kobilje.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kobilje.md) | [1](../LOKALNA_VOLISCA/OBCINE/kobilje.md) |
+| [Kočevje](64/110200000110269664.geojson) | 48 | [86](../NASELJA/OBCINE/kocevje.md) | [6](../SOLSKI_OKOLISI/OBCINE/kocevje.md) | [77](../ULICE/OBCINE/kocevje.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/kocevje.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kocevje.md) | [40](../LOKALNA_VOLISCA/OBCINE/kocevje.md) |
+| [Komen](83/110200000110277683.geojson) | 49 | [35](../NASELJA/OBCINE/komen.md) | [2](../SOLSKI_OKOLISI/OBCINE/komen.md) |  |  |  | [19](../VASKE_SKUPNOSTI/OBCINE/komen.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/komen.md) | [14](../LOKALNA_VOLISCA/OBCINE/komen.md) |
+| [Komenda](25/110200000214278025.geojson) | 164 | [15](../NASELJA/OBCINE/komenda.md) | [1](../SOLSKI_OKOLISI/OBCINE/komenda.md) | [25](../ULICE/OBCINE/komenda.md) |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/komenda.md) | [3](../LOKALNA_VOLISCA/OBCINE/komenda.md) |
+| [Koper](66/110200000110277766.geojson) | 50 | [104](../NASELJA/OBCINE/koper.md) | [15](../SOLSKI_OKOLISI/OBCINE/koper.md) | [253](../ULICE/OBCINE/koper.md) |  | [22](../KRAJEVNE_SKUPNOSTI/OBCINE/koper.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/koper.md) | [82](../LOKALNA_VOLISCA/OBCINE/koper.md) |
+| [Kostanjevica na Krki](36/110200000214364536.geojson) | 197 | [28](../NASELJA/OBCINE/kostanjevica-na-krki.md) |  | [11](../ULICE/OBCINE/kostanjevica-na-krki.md) |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/kostanjevica-na-krki.md) | [7](../LOKALNA_VOLISCA/OBCINE/kostanjevica-na-krki.md) |
+| [Kostel](98/110200000214278298.geojson) | 165 | [54](../NASELJA/OBCINE/kostel.md) | [2](../SOLSKI_OKOLISI/OBCINE/kostel.md) |  |  |  | [4](../VASKE_SKUPNOSTI/OBCINE/kostel.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kostel.md) | [4](../LOKALNA_VOLISCA/OBCINE/kostel.md) |
+| [Kozje](48/110200000110269748.geojson) | 51 | [23](../NASELJA/OBCINE/kozje.md) | [2](../SOLSKI_OKOLISI/OBCINE/kozje.md) |  |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/kozje.md) |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/kozje.md) | [6](../LOKALNA_VOLISCA/OBCINE/kozje.md) |
+| [Kranj](40/110200000110277840.geojson) | 52 | [49](../NASELJA/OBCINE/kranj.md) | [17](../SOLSKI_OKOLISI/OBCINE/kranj.md) | [229](../ULICE/OBCINE/kranj.md) |  | [25](../KRAJEVNE_SKUPNOSTI/OBCINE/kranj.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kranj.md) | [41](../LOKALNA_VOLISCA/OBCINE/kranj.md) |
+| [Kranjska Gora](23/110200000110277923.geojson) | 53 | [10](../NASELJA/OBCINE/kranjska-gora.md) | [2](../SOLSKI_OKOLISI/OBCINE/kranjska-gora.md) | [39](../ULICE/OBCINE/kranjska-gora.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/kranjska-gora.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kranjska-gora.md) | [10](../LOKALNA_VOLISCA/OBCINE/kranjska-gora.md) |
+| [Križevci](71/110200000214278371.geojson) | 166 | [16](../NASELJA/OBCINE/krizevci.md) |  |  |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/krizevci.md) | [7](../LOKALNA_VOLISCA/OBCINE/krizevci.md) |
+| [Krško](21/110200000110269821.geojson) | 54 | [158](../NASELJA/OBCINE/krsko.md) | [9](../SOLSKI_OKOLISI/OBCINE/krsko.md) | [135](../ULICE/OBCINE/krsko.md) | [2](../CETRTNE_SKUPNOSTI/OBCINE/krsko.md) | [14](../KRAJEVNE_SKUPNOSTI/OBCINE/krsko.md) |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/krsko.md) | [48](../LOKALNA_VOLISCA/OBCINE/krsko.md) |
+| [Kungota](84/110200000110270084.geojson) | 55 | [19](../NASELJA/OBCINE/kungota.md) | [3](../SOLSKI_OKOLISI/OBCINE/kungota.md) |  |  |  | [4](../VASKE_SKUPNOSTI/OBCINE/kungota.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kungota.md) | [6](../LOKALNA_VOLISCA/OBCINE/kungota.md) |
+| [Kuzma](61/110200000110278061.geojson) | 56 | [5](../NASELJA/OBCINE/kuzma.md) | [1](../SOLSKI_OKOLISI/OBCINE/kuzma.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/kuzma.md) | [5](../LOKALNA_VOLISCA/OBCINE/kuzma.md) |
+| [Laško](45/110200000110278145.geojson) | 57 | [85](../NASELJA/OBCINE/lasko.md) | [11](../SOLSKI_OKOLISI/OBCINE/lasko.md) | [64](../ULICE/OBCINE/lasko.md) |  | [9](../KRAJEVNE_SKUPNOSTI/OBCINE/lasko.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/lasko.md) | [23](../LOKALNA_VOLISCA/OBCINE/lasko.md) |
+| [Lenart](67/110200000110270167.geojson) | 58 | [22](../NASELJA/OBCINE/lenart.md) | [4](../SOLSKI_OKOLISI/OBCINE/lenart.md) | [37](../ULICE/OBCINE/lenart.md) |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/lenart.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/lenart.md) | [8](../LOKALNA_VOLISCA/OBCINE/lenart.md) |
+| [Lendava](28/110200000110278228.geojson) | 59 | [22](../NASELJA/OBCINE/lendava.md) | [7](../SOLSKI_OKOLISI/OBCINE/lendava.md) | [131](../ULICE/OBCINE/lendava.md) |  | [18](../KRAJEVNE_SKUPNOSTI/OBCINE/lendava.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/lendava.md) | [23](../LOKALNA_VOLISCA/OBCINE/lendava.md) |
+| [Litija](41/110200000110270241.geojson) | 60 | [107](../NASELJA/OBCINE/litija.md) | [16](../SOLSKI_OKOLISI/OBCINE/litija.md) | [55](../ULICE/OBCINE/litija.md) | [1](../CETRTNE_SKUPNOSTI/OBCINE/litija.md) | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/litija.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/litija.md) | [24](../LOKALNA_VOLISCA/OBCINE/litija.md) |
+| [Ljubljana](91/110200000110278491.geojson) | 61 | [38](../NASELJA/OBCINE/ljubljana.md) | [53](../SOLSKI_OKOLISI/OBCINE/ljubljana.md) | [1604](../ULICE/OBCINE/ljubljana.md) | [17](../CETRTNE_SKUPNOSTI/OBCINE/ljubljana.md) |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ljubljana.md) | [239](../LOKALNA_VOLISCA/OBCINE/ljubljana.md) |
+| [Ljubno](24/110200000110270324.geojson) | 62 | [9](../NASELJA/OBCINE/ljubno.md) | [1](../SOLSKI_OKOLISI/OBCINE/ljubno.md) | [13](../ULICE/OBCINE/ljubno.md) |  |  |  | [6](../LOKALNE_VOLILNE_ENOTE/OBCINE/ljubno.md) | [6](../LOKALNA_VOLISCA/OBCINE/ljubno.md) |
+| [Ljutomer](74/110200000110278574.geojson) | 63 | [44](../NASELJA/OBCINE/ljutomer.md) | [5](../SOLSKI_OKOLISI/OBCINE/ljutomer.md) | [54](../ULICE/OBCINE/ljutomer.md) |  | [9](../KRAJEVNE_SKUPNOSTI/OBCINE/ljutomer.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ljutomer.md) | [21](../LOKALNA_VOLISCA/OBCINE/ljutomer.md) |
+| [Log-Dragomer](04/110200000240634704.geojson) | 208 | [3](../NASELJA/OBCINE/log-dragomer.md) |  | [53](../ULICE/OBCINE/log-dragomer.md) |  |  |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/log-dragomer.md) | [4](../LOKALNA_VOLISCA/OBCINE/log-dragomer.md) |
+| [Logatec](97/110200000110270597.geojson) | 64 | [19](../NASELJA/OBCINE/logatec.md) | [7](../SOLSKI_OKOLISI/OBCINE/logatec.md) | [80](../ULICE/OBCINE/logatec.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/logatec.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/logatec.md) | [15](../LOKALNA_VOLISCA/OBCINE/logatec.md) |
+| [Loška dolina](57/110200000110278657.geojson) | 65 | [21](../NASELJA/OBCINE/loska-dolina.md) | [2](../SOLSKI_OKOLISI/OBCINE/loska-dolina.md) | [10](../ULICE/OBCINE/loska-dolina.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/loska-dolina.md) | [7](../LOKALNA_VOLISCA/OBCINE/loska-dolina.md) |
+| [Loški Potok](70/110200000110270670.geojson) | 66 | [17](../NASELJA/OBCINE/loski-potok.md) | [2](../SOLSKI_OKOLISI/OBCINE/loski-potok.md) |  |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/loski-potok.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/loski-potok.md) | [7](../LOKALNA_VOLISCA/OBCINE/loski-potok.md) |
+| [Lovrenc na Pohorju](54/110200000214278454.geojson) | 167 | [7](../NASELJA/OBCINE/lovrenc-na-pohorju.md) | [1](../SOLSKI_OKOLISI/OBCINE/lovrenc-na-pohorju.md) | [33](../ULICE/OBCINE/lovrenc-na-pohorju.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/lovrenc-na-pohorju.md) | [4](../LOKALNA_VOLISCA/OBCINE/lovrenc-na-pohorju.md) |
+| [Luče](53/110200000110270753.geojson) | 67 | [7](../NASELJA/OBCINE/luce.md) | [1](../SOLSKI_OKOLISI/OBCINE/luce.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/luce.md) | [1](../LOKALNA_VOLISCA/OBCINE/luce.md) |
+| [Lukovica](31/110200000110278731.geojson) | 68 | [66](../NASELJA/OBCINE/lukovica.md) | [3](../SOLSKI_OKOLISI/OBCINE/lukovica.md) | [58](../ULICE/OBCINE/lukovica.md) |  | [8](../KRAJEVNE_SKUPNOSTI/OBCINE/lukovica.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/lukovica.md) | [8](../LOKALNA_VOLISCA/OBCINE/lukovica.md) |
+| [Majšperk](37/110200000110270837.geojson) | 69 | [26](../NASELJA/OBCINE/majsperk.md) | [3](../SOLSKI_OKOLISI/OBCINE/majsperk.md) |  |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/majsperk.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/majsperk.md) | [7](../LOKALNA_VOLISCA/OBCINE/majsperk.md) |
+| [Makole](19/110200000214364619.geojson) | 198 | [13](../NASELJA/OBCINE/makole.md) |  |  |  |  | [13](../VASKE_SKUPNOSTI/OBCINE/makole.md) | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/makole.md) | [8](../LOKALNA_VOLISCA/OBCINE/makole.md) |
+| [Maribor](14/110200000110278814.geojson) | 70 | [32](../NASELJA/OBCINE/maribor.md) | [10](../SOLSKI_OKOLISI/OBCINE/maribor.md) | [902](../ULICE/OBCINE/maribor.md) | [11](../CETRTNE_SKUPNOSTI/OBCINE/maribor.md) | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/maribor.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/maribor.md) | [88](../LOKALNA_VOLISCA/OBCINE/maribor.md) |
+| [Markovci](95/110200000214280195.geojson) | 168 | [9](../NASELJA/OBCINE/markovci.md) | [1](../SOLSKI_OKOLISI/OBCINE/markovci.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/markovci.md) | [11](../LOKALNA_VOLISCA/OBCINE/markovci.md) |
+| [Medvode](05/110200000110278905.geojson) | 71 | [31](../NASELJA/OBCINE/medvode.md) | [6](../SOLSKI_OKOLISI/OBCINE/medvode.md) | [55](../ULICE/OBCINE/medvode.md) |  | [11](../KRAJEVNE_SKUPNOSTI/OBCINE/medvode.md) | [2](../VASKE_SKUPNOSTI/OBCINE/medvode.md) | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/medvode.md) | [22](../LOKALNA_VOLISCA/OBCINE/medvode.md) |
+| [Mengeš](10/110200000110270910.geojson) | 72 | [4](../NASELJA/OBCINE/menges.md) | [1](../SOLSKI_OKOLISI/OBCINE/menges.md) | [82](../ULICE/OBCINE/menges.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/menges.md) | [9](../LOKALNA_VOLISCA/OBCINE/menges.md) |
+| [Metlika](36/110200000110279036.geojson) | 73 | [59](../NASELJA/OBCINE/metlika.md) | [3](../SOLSKI_OKOLISI/OBCINE/metlika.md) | [57](../ULICE/OBCINE/metlika.md) | [1](../CETRTNE_SKUPNOSTI/OBCINE/metlika.md) | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/metlika.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/metlika.md) | [18](../LOKALNA_VOLISCA/OBCINE/metlika.md) |
+| [Mežica](58/110200000110271058.geojson) | 74 | [6](../NASELJA/OBCINE/mezica.md) | [1](../SOLSKI_OKOLISI/OBCINE/mezica.md) | [27](../ULICE/OBCINE/mezica.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/mezica.md) | [4](../LOKALNA_VOLISCA/OBCINE/mezica.md) |
+| [Miklavž na Dravskem polju](78/110200000214280278.geojson) | 169 | [4](../NASELJA/OBCINE/miklavz-na-dravskem-polju.md) | [2](../SOLSKI_OKOLISI/OBCINE/miklavz-na-dravskem-polju.md) | [122](../ULICE/OBCINE/miklavz-na-dravskem-polju.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/miklavz-na-dravskem-polju.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/miklavz-na-dravskem-polju.md) | [6](../LOKALNA_VOLISCA/OBCINE/miklavz-na-dravskem-polju.md) |
+| [Miren-Kostanjevica](19/110200000110279119.geojson) | 75 | [15](../NASELJA/OBCINE/miren-kostanjevica.md) | [3](../SOLSKI_OKOLISI/OBCINE/miren-kostanjevica.md) |  |  | [8](../KRAJEVNE_SKUPNOSTI/OBCINE/miren-kostanjevica.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/miren-kostanjevica.md) | [10](../LOKALNA_VOLISCA/OBCINE/miren-kostanjevica.md) |
+| [Mirna](80/110200000240635180.geojson) | 212 | [22](../NASELJA/OBCINE/mirna.md) | [1](../SOLSKI_OKOLISI/OBCINE/mirna.md) | [16](../ULICE/OBCINE/mirna.md) |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/mirna.md) | [5](../LOKALNA_VOLISCA/OBCINE/mirna.md) |
+| [Mirna Peč](38/110200000214278538.geojson) | 170 | [28](../NASELJA/OBCINE/mirna-pec.md) | [1](../SOLSKI_OKOLISI/OBCINE/mirna-pec.md) | [16](../ULICE/OBCINE/mirna-pec.md) |  |  |  | [6](../LOKALNE_VOLILNE_ENOTE/OBCINE/mirna-pec.md) | [6](../LOKALNA_VOLISCA/OBCINE/mirna-pec.md) |
+| [Mislinja](32/110200000110271132.geojson) | 76 | [11](../NASELJA/OBCINE/mislinja.md) | [4](../SOLSKI_OKOLISI/OBCINE/mislinja.md) | [11](../ULICE/OBCINE/mislinja.md) |  |  | [3](../VASKE_SKUPNOSTI/OBCINE/mislinja.md) | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/mislinja.md) | [6](../LOKALNA_VOLISCA/OBCINE/mislinja.md) |
+| [Mokronog-Trebelno](00/110200000214364700.geojson) | 199 | [43](../NASELJA/OBCINE/mokronog-trebelno.md) | [2](../SOLSKI_OKOLISI/OBCINE/mokronog-trebelno.md) | [13](../ULICE/OBCINE/mokronog-trebelno.md) |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/mokronog-trebelno.md) | [5](../LOKALNA_VOLISCA/OBCINE/mokronog-trebelno.md) |
+| [Moravče](15/110200000110271215.geojson) | 77 | [49](../NASELJA/OBCINE/moravce.md) | [2](../SOLSKI_OKOLISI/OBCINE/moravce.md) | [12](../ULICE/OBCINE/moravce.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/moravce.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/moravce.md) | [8](../LOKALNA_VOLISCA/OBCINE/moravce.md) |
+| [Moravske Toplice](06/110200000110271306.geojson) | 78 | [28](../NASELJA/OBCINE/moravske-toplice.md) | [7](../SOLSKI_OKOLISI/OBCINE/moravske-toplice.md) | [15](../ULICE/OBCINE/moravske-toplice.md) |  | [27](../KRAJEVNE_SKUPNOSTI/OBCINE/moravske-toplice.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/moravske-toplice.md) | [28](../LOKALNA_VOLISCA/OBCINE/moravske-toplice.md) |
+| [Mozirje](00/110200000110279200.geojson) | 79 | [8](../NASELJA/OBCINE/mozirje.md) | [4](../SOLSKI_OKOLISI/OBCINE/mozirje.md) | [27](../ULICE/OBCINE/mozirje.md) |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/mozirje.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/mozirje.md) | [6](../LOKALNA_VOLISCA/OBCINE/mozirje.md) |
+| [Murska Sobota](88/110200000110271488.geojson) | 80 | [12](../NASELJA/OBCINE/murska-sobota.md) | [7](../SOLSKI_OKOLISI/OBCINE/murska-sobota.md) | [159](../ULICE/OBCINE/murska-sobota.md) | [5](../CETRTNE_SKUPNOSTI/OBCINE/murska-sobota.md) | [11](../KRAJEVNE_SKUPNOSTI/OBCINE/murska-sobota.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/murska-sobota.md) | [24](../LOKALNA_VOLISCA/OBCINE/murska-sobota.md) |
+| [Muta](82/110200000110279382.geojson) | 81 | [6](../NASELJA/OBCINE/muta.md) | [3](../SOLSKI_OKOLISI/OBCINE/muta.md) | [26](../ULICE/OBCINE/muta.md) |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/muta.md) | [4](../LOKALNA_VOLISCA/OBCINE/muta.md) |
+| [Naklo](65/110200000110279465.geojson) | 82 | [13](../NASELJA/OBCINE/naklo.md) | [3](../SOLSKI_OKOLISI/OBCINE/naklo.md) | [20](../ULICE/OBCINE/naklo.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/naklo.md) | [4](../LOKALNA_VOLISCA/OBCINE/naklo.md) |
+| [Nazarje](49/110200000110279549.geojson) | 83 | [15](../NASELJA/OBCINE/nazarje.md) | [2](../SOLSKI_OKOLISI/OBCINE/nazarje.md) | [13](../ULICE/OBCINE/nazarje.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/nazarje.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/nazarje.md) | [3](../LOKALNA_VOLISCA/OBCINE/nazarje.md) |
+| [Nova Gorica](61/110200000110271561.geojson) | 84 | [44](../NASELJA/OBCINE/nova-gorica.md) | [16](../SOLSKI_OKOLISI/OBCINE/nova-gorica.md) | [139](../ULICE/OBCINE/nova-gorica.md) |  | [19](../KRAJEVNE_SKUPNOSTI/OBCINE/nova-gorica.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/nova-gorica.md) | [46](../LOKALNA_VOLISCA/OBCINE/nova-gorica.md) |
+| [Novo mesto](22/110200000110279622.geojson) | 85 | [98](../NASELJA/OBCINE/novo-mesto.md) | [14](../SOLSKI_OKOLISI/OBCINE/novo-mesto.md) | [240](../ULICE/OBCINE/novo-mesto.md) |  | [23](../KRAJEVNE_SKUPNOSTI/OBCINE/novo-mesto.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/novo-mesto.md) | [36](../LOKALNA_VOLISCA/OBCINE/novo-mesto.md) |
+| [Odranci](45/110200000110271645.geojson) | 86 | [1](../NASELJA/OBCINE/odranci.md) |  | [23](../ULICE/OBCINE/odranci.md) |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/odranci.md) | [3](../LOKALNA_VOLISCA/OBCINE/odranci.md) |
+| [Oplotnica](11/110200000214278611.geojson) | 171 | [21](../NASELJA/OBCINE/oplotnica.md) | [3](../SOLSKI_OKOLISI/OBCINE/oplotnica.md) | [18](../ULICE/OBCINE/oplotnica.md) |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/oplotnica.md) | [11](../LOKALNA_VOLISCA/OBCINE/oplotnica.md) |
+| [Ormož](28/110200000110271728.geojson) | 87 | [61](../NASELJA/OBCINE/ormoz.md) | [8](../SOLSKI_OKOLISI/OBCINE/ormoz.md) | [39](../ULICE/OBCINE/ormoz.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/ormoz.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/ormoz.md) | [38](../LOKALNA_VOLISCA/OBCINE/ormoz.md) |
+| [Osilnica](95/110200000110279895.geojson) | 88 | [19](../NASELJA/OBCINE/osilnica.md) |  |  |  |  | [4](../VASKE_SKUPNOSTI/OBCINE/osilnica.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/osilnica.md) | [1](../LOKALNA_VOLISCA/OBCINE/osilnica.md) |
+| [Pesnica](91/110200000110271991.geojson) | 89 | [30](../NASELJA/OBCINE/pesnica.md) | [5](../SOLSKI_OKOLISI/OBCINE/pesnica.md) |  |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/pesnica.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/pesnica.md) | [7](../LOKALNA_VOLISCA/OBCINE/pesnica.md) |
+| [Piran](78/110200000110279978.geojson) | 90 | [11](../NASELJA/OBCINE/piran.md) | [6](../SOLSKI_OKOLISI/OBCINE/piran.md) | [138](../ULICE/OBCINE/piran.md) |  | [9](../KRAJEVNE_SKUPNOSTI/OBCINE/piran.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/piran.md) | [16](../LOKALNA_VOLISCA/OBCINE/piran.md) |
+| [Pivka](42/110200000110280042.geojson) | 91 | [29](../NASELJA/OBCINE/pivka.md) | [4](../SOLSKI_OKOLISI/OBCINE/pivka.md) | [20](../ULICE/OBCINE/pivka.md) |  |  | [29](../VASKE_SKUPNOSTI/OBCINE/pivka.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/pivka.md) | [14](../LOKALNA_VOLISCA/OBCINE/pivka.md) |
+| [Podčetrtek](23/110200000110272023.geojson) | 92 | [26](../NASELJA/OBCINE/podcetrtek.md) | [2](../SOLSKI_OKOLISI/OBCINE/podcetrtek.md) | [6](../ULICE/OBCINE/podcetrtek.md) |  | [5](../KRAJEVNE_SKUPNOSTI/OBCINE/podcetrtek.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/podcetrtek.md) | [5](../LOKALNA_VOLISCA/OBCINE/podcetrtek.md) |
+| [Podlehnik](02/110200000214278702.geojson) | 172 | [13](../NASELJA/OBCINE/podlehnik.md) | [1](../SOLSKI_OKOLISI/OBCINE/podlehnik.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/podlehnik.md) | [13](../LOKALNA_VOLISCA/OBCINE/podlehnik.md) |
+| [Podvelka](25/110200000110280125.geojson) | 93 | [11](../NASELJA/OBCINE/podvelka.md) | [4](../SOLSKI_OKOLISI/OBCINE/podvelka.md) |  |  |  | [5](../VASKE_SKUPNOSTI/OBCINE/podvelka.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/podvelka.md) | [5](../LOKALNA_VOLISCA/OBCINE/podvelka.md) |
+| [Poljčane](82/110200000214364882.geojson) | 200 | [18](../NASELJA/OBCINE/poljcane.md) |  | [36](../ULICE/OBCINE/poljcane.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/poljcane.md) | [5](../LOKALNA_VOLISCA/OBCINE/poljcane.md) |
+| [Polzela](51/110200000214280351.geojson) | 173 | [8](../NASELJA/OBCINE/polzela.md) | [2](../SOLSKI_OKOLISI/OBCINE/polzela.md) | [40](../ULICE/OBCINE/polzela.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/polzela.md) | [6](../LOKALNA_VOLISCA/OBCINE/polzela.md) |
+| [Postojna](96/110200000110272296.geojson) | 94 | [40](../NASELJA/OBCINE/postojna.md) | [7](../SOLSKI_OKOLISI/OBCINE/postojna.md) | [77](../ULICE/OBCINE/postojna.md) |  | [15](../KRAJEVNE_SKUPNOSTI/OBCINE/postojna.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/postojna.md) | [28](../LOKALNA_VOLISCA/OBCINE/postojna.md) |
+| [Prebold](84/110200000214278884.geojson) | 174 | [8](../NASELJA/OBCINE/prebold.md) | [1](../SOLSKI_OKOLISI/OBCINE/prebold.md) | [14](../ULICE/OBCINE/prebold.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/prebold.md) | [8](../LOKALNA_VOLISCA/OBCINE/prebold.md) |
+| [Preddvor](79/110200000110272379.geojson) | 95 | [14](../NASELJA/OBCINE/preddvor.md) | [3](../SOLSKI_OKOLISI/OBCINE/preddvor.md) | [11](../ULICE/OBCINE/preddvor.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/preddvor.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/preddvor.md) | [6](../LOKALNA_VOLISCA/OBCINE/preddvor.md) |
+| [Prevalje](35/110200000214280435.geojson) | 175 | [13](../NASELJA/OBCINE/prevalje.md) | [4](../SOLSKI_OKOLISI/OBCINE/prevalje.md) | [16](../ULICE/OBCINE/prevalje.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/prevalje.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/prevalje.md) | [10](../LOKALNA_VOLISCA/OBCINE/prevalje.md) |
+| [Ptuj](98/110200000110280398.geojson) | 96 | [10](../NASELJA/OBCINE/ptuj.md) | [2](../SOLSKI_OKOLISI/OBCINE/ptuj.md) | [204](../ULICE/OBCINE/ptuj.md) | [8](../CETRTNE_SKUPNOSTI/OBCINE/ptuj.md) |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ptuj.md) | [36](../LOKALNA_VOLISCA/OBCINE/ptuj.md) |
+| [Puconci](71/110200000110280471.geojson) | 97 | [23](../NASELJA/OBCINE/puconci.md) | [4](../SOLSKI_OKOLISI/OBCINE/puconci.md) |  |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/puconci.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/puconci.md) | [23](../LOKALNA_VOLISCA/OBCINE/puconci.md) |
+| [Rače-Fram](52/110200000110272452.geojson) | 98 | [14](../NASELJA/OBCINE/race-fram.md) | [2](../SOLSKI_OKOLISI/OBCINE/race-fram.md) | [90](../ULICE/OBCINE/race-fram.md) |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/race-fram.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/race-fram.md) | [14](../LOKALNA_VOLISCA/OBCINE/race-fram.md) |
+| [Radeče](54/110200000110280554.geojson) | 99 | [23](../NASELJA/OBCINE/radece.md) | [2](../SOLSKI_OKOLISI/OBCINE/radece.md) | [32](../ULICE/OBCINE/radece.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/radece.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/radece.md) | [10](../LOKALNA_VOLISCA/OBCINE/radece.md) |
+| [Radenci](36/110200000110272536.geojson) | 100 | [22](../NASELJA/OBCINE/radenci.md) | [2](../SOLSKI_OKOLISI/OBCINE/radenci.md) | [44](../ULICE/OBCINE/radenci.md) |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/radenci.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/radenci.md) | [13](../LOKALNA_VOLISCA/OBCINE/radenci.md) |
+| [Radlje ob Dravi](19/110200000110272619.geojson) | 101 | [14](../NASELJA/OBCINE/radlje-ob-dravi.md) | [5](../SOLSKI_OKOLISI/OBCINE/radlje-ob-dravi.md) | [23](../ULICE/OBCINE/radlje-ob-dravi.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/radlje-ob-dravi.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/radlje-ob-dravi.md) | [10](../LOKALNA_VOLISCA/OBCINE/radlje-ob-dravi.md) |
+| [Radovljica](00/110200000110272700.geojson) | 102 | [52](../NASELJA/OBCINE/radovljica.md) | [7](../SOLSKI_OKOLISI/OBCINE/radovljica.md) | [70](../ULICE/OBCINE/radovljica.md) |  | [12](../KRAJEVNE_SKUPNOSTI/OBCINE/radovljica.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/radovljica.md) | [26](../LOKALNA_VOLISCA/OBCINE/radovljica.md) |
+| [Ravne na Koroškem](82/110200000110272882.geojson) | 103 | [15](../NASELJA/OBCINE/ravne-na-koroskem.md) | [4](../SOLSKI_OKOLISI/OBCINE/ravne-na-koroskem.md) | [18](../ULICE/OBCINE/ravne-na-koroskem.md) | [4](../CETRTNE_SKUPNOSTI/OBCINE/ravne-na-koroskem.md) | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/ravne-na-koroskem.md) | [3](../VASKE_SKUPNOSTI/OBCINE/ravne-na-koroskem.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ravne-na-koroskem.md) | [17](../LOKALNA_VOLISCA/OBCINE/ravne-na-koroskem.md) |
+| [Razkrižje](67/110200000214278967.geojson) | 176 | [6](../NASELJA/OBCINE/razkrizje.md) | [1](../SOLSKI_OKOLISI/OBCINE/razkrizje.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/razkrizje.md) | [2](../LOKALNA_VOLISCA/OBCINE/razkrizje.md) |
+| [Rečica ob Savinji](86/110200000240634886.geojson) | 209 | [12](../NASELJA/OBCINE/recica-ob-savinji.md) |  |  |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/recica-ob-savinji.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/recica-ob-savinji.md) | [6](../LOKALNA_VOLISCA/OBCINE/recica-ob-savinji.md) |
+| [Renče-Vogrsko](30/110200000240634530.geojson) | 201 | [6](../NASELJA/OBCINE/rence-vogrsko.md) |  | [10](../ULICE/OBCINE/rence-vogrsko.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/rence-vogrsko.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/rence-vogrsko.md) | [3](../LOKALNA_VOLISCA/OBCINE/rence-vogrsko.md) |
+| [Ribnica](65/110200000110272965.geojson) | 104 | [64](../NASELJA/OBCINE/ribnica.md) | [3](../SOLSKI_OKOLISI/OBCINE/ribnica.md) | [60](../ULICE/OBCINE/ribnica.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/ribnica.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/ribnica.md) | [26](../LOKALNA_VOLISCA/OBCINE/ribnica.md) |
+| [Ribnica na Pohorju](18/110200000214280518.geojson) | 177 | [6](../NASELJA/OBCINE/ribnica-na-pohorju.md) | [1](../SOLSKI_OKOLISI/OBCINE/ribnica-na-pohorju.md) |  |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/ribnica-na-pohorju.md) | [3](../LOKALNA_VOLISCA/OBCINE/ribnica-na-pohorju.md) |
+| [Rogaška Slatina](60/110200000110273260.geojson) | 106 | [41](../NASELJA/OBCINE/rogaska-slatina.md) | [4](../SOLSKI_OKOLISI/OBCINE/rogaska-slatina.md) | [55](../ULICE/OBCINE/rogaska-slatina.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/rogaska-slatina.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/rogaska-slatina.md) | [14](../LOKALNA_VOLISCA/OBCINE/rogaska-slatina.md) |
+| [Rogašovci](87/110200000110273187.geojson) | 105 | [11](../NASELJA/OBCINE/rogasovci.md) |  |  |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/rogasovci.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/rogasovci.md) | [11](../LOKALNA_VOLISCA/OBCINE/rogasovci.md) |
+| [Rogatec](05/110200000110273005.geojson) | 107 | [9](../NASELJA/OBCINE/rogatec.md) | [3](../SOLSKI_OKOLISI/OBCINE/rogatec.md) | [26](../ULICE/OBCINE/rogatec.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/rogatec.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/rogatec.md) | [3](../LOKALNA_VOLISCA/OBCINE/rogatec.md) |
+| [Ruše](44/110200000110273344.geojson) | 108 | [7](../NASELJA/OBCINE/ruse.md) | [1](../SOLSKI_OKOLISI/OBCINE/ruse.md) | [105](../ULICE/OBCINE/ruse.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ruse.md) | [9](../LOKALNA_VOLISCA/OBCINE/ruse.md) |
+| [Selnica ob Dravi](07/110200000214279007.geojson) | 178 | [14](../NASELJA/OBCINE/selnica-ob-dravi.md) | [3](../SOLSKI_OKOLISI/OBCINE/selnica-ob-dravi.md) | [30](../ULICE/OBCINE/selnica-ob-dravi.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/selnica-ob-dravi.md) | [6](../LOKALNA_VOLISCA/OBCINE/selnica-ob-dravi.md) |
+| [Semič](27/110200000110273427.geojson) | 109 | [47](../NASELJA/OBCINE/semic.md) | [2](../SOLSKI_OKOLISI/OBCINE/semic.md) | [45](../ULICE/OBCINE/semic.md) |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/semic.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/semic.md) | [9](../LOKALNA_VOLISCA/OBCINE/semic.md) |
+| [Sevnica](90/110200000110273690.geojson) | 110 | [119](../NASELJA/OBCINE/sevnica.md) | [8](../SOLSKI_OKOLISI/OBCINE/sevnica.md) | [32](../ULICE/OBCINE/sevnica.md) |  | [11](../KRAJEVNE_SKUPNOSTI/OBCINE/sevnica.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/sevnica.md) | [38](../LOKALNA_VOLISCA/OBCINE/sevnica.md) |
+| [Sežana](73/110200000110273773.geojson) | 111 | [64](../NASELJA/OBCINE/sezana.md) | [5](../SOLSKI_OKOLISI/OBCINE/sezana.md) | [83](../ULICE/OBCINE/sezana.md) |  | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/sezana.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sezana.md) | [24](../LOKALNA_VOLISCA/OBCINE/sezana.md) |
+| [Slovenj Gradec](56/110200000110273856.geojson) | 112 | [22](../NASELJA/OBCINE/slovenj-gradec.md) | [8](../SOLSKI_OKOLISI/OBCINE/slovenj-gradec.md) | [59](../ULICE/OBCINE/slovenj-gradec.md) | [5](../CETRTNE_SKUPNOSTI/OBCINE/slovenj-gradec.md) |  | [10](../VASKE_SKUPNOSTI/OBCINE/slovenj-gradec.md) | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/slovenj-gradec.md) | [20](../LOKALNA_VOLISCA/OBCINE/slovenj-gradec.md) |
+| [Slovenska Bistrica](30/110200000110273930.geojson) | 113 | [79](../NASELJA/OBCINE/slovenska-bistrica.md) | [13](../SOLSKI_OKOLISI/OBCINE/slovenska-bistrica.md) | [187](../ULICE/OBCINE/slovenska-bistrica.md) |  | [15](../KRAJEVNE_SKUPNOSTI/OBCINE/slovenska-bistrica.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/slovenska-bistrica.md) | [50](../LOKALNA_VOLISCA/OBCINE/slovenska-bistrica.md) |
+| [Slovenske Konjice](78/110200000110274078.geojson) | 114 | [58](../NASELJA/OBCINE/slovenske-konjice.md) | [7](../SOLSKI_OKOLISI/OBCINE/slovenske-konjice.md) | [64](../ULICE/OBCINE/slovenske-konjice.md) |  | [16](../KRAJEVNE_SKUPNOSTI/OBCINE/slovenske-konjice.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/slovenske-konjice.md) | [23](../LOKALNA_VOLISCA/OBCINE/slovenske-konjice.md) |
+| [Sodražica](09/110200000214280609.geojson) | 179 | [23](../NASELJA/OBCINE/sodrazica.md) | [2](../SOLSKI_OKOLISI/OBCINE/sodrazica.md) | [13](../ULICE/OBCINE/sodrazica.md) |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/sodrazica.md) | [10](../LOKALNA_VOLISCA/OBCINE/sodrazica.md) |
+| [Solčava](89/110200000214279189.geojson) | 180 | [4](../NASELJA/OBCINE/solcava.md) | [1](../SOLSKI_OKOLISI/OBCINE/solcava.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/solcava.md) | [1](../LOKALNA_VOLISCA/OBCINE/solcava.md) |
+| [Središče ob Dravi](28/110200000214336328.geojson) | 202 | [5](../NASELJA/OBCINE/sredisce-ob-dravi.md) |  | [20](../ULICE/OBCINE/sredisce-ob-dravi.md) |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/sredisce-ob-dravi.md) | [6](../LOKALNA_VOLISCA/OBCINE/sredisce-ob-dravi.md) |
+| [Starše](51/110200000110274151.geojson) | 115 | [8](../NASELJA/OBCINE/starse.md) | [2](../SOLSKI_OKOLISI/OBCINE/starse.md) |  |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/starse.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/starse.md) | [8](../LOKALNA_VOLISCA/OBCINE/starse.md) |
+| [Straža](91/110200000214336591.geojson) | 203 | [11](../NASELJA/OBCINE/straza.md) | [1](../SOLSKI_OKOLISI/OBCINE/straza.md) | [16](../ULICE/OBCINE/straza.md) |  |  |  | [8](../LOKALNE_VOLILNE_ENOTE/OBCINE/straza.md) | [8](../LOKALNA_VOLISCA/OBCINE/straza.md) |
+| [Sveta Ana](81/110200000214280781.geojson) | 181 | [12](../NASELJA/OBCINE/sveta-ana.md) | [2](../SOLSKI_OKOLISI/OBCINE/sveta-ana.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/sveta-ana.md) | [4](../LOKALNA_VOLISCA/OBCINE/sveta-ana.md) |
+| [Sveta Trojica v Slovenskih goricah](74/110200000214336674.geojson) | 204 | [8](../NASELJA/OBCINE/sveta-trojica-v-slovenskih-goricah.md) |  | [27](../ULICE/OBCINE/sveta-trojica-v-slovenskih-goricah.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sveta-trojica-v-slovenskih-goricah.md) | [5](../LOKALNA_VOLISCA/OBCINE/sveta-trojica-v-slovenskih-goricah.md) |
+| [Sveti Andraž v Slov. goricah](64/110200000214280864.geojson) | 182 | [7](../NASELJA/OBCINE/sveti-andraz-v-slov-goricah.md) |  |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sveti-andraz-v-slov-goricah.md) | [3](../LOKALNA_VOLISCA/OBCINE/sveti-andraz-v-slov-goricah.md) |
+| [Sveti Jurij ob Ščavnici](35/110200000110274235.geojson) | 116 | [27](../NASELJA/OBCINE/sveti-jurij-ob-scavnici.md) | [5](../SOLSKI_OKOLISI/OBCINE/sveti-jurij-ob-scavnici.md) | [4](../ULICE/OBCINE/sveti-jurij-ob-scavnici.md) |  |  |  | [6](../LOKALNE_VOLILNE_ENOTE/OBCINE/sveti-jurij-ob-scavnici.md) | [11](../LOKALNA_VOLISCA/OBCINE/sveti-jurij-ob-scavnici.md) |
+| [Sveti Jurij v Slovenskih goricah](69/110200000240634969.geojson) | 210 | [8](../NASELJA/OBCINE/sveti-jurij-v-slovenskih-goricah.md) |  |  |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/sveti-jurij-v-slovenskih-goricah.md) | [3](../LOKALNA_VOLISCA/OBCINE/sveti-jurij-v-slovenskih-goricah.md) |
+| [Sveti Tomaž](57/110200000214336757.geojson) | 205 | [17](../NASELJA/OBCINE/sveti-tomaz.md) |  |  |  |  |  | [6](../LOKALNE_VOLILNE_ENOTE/OBCINE/sveti-tomaz.md) | [7](../LOKALNA_VOLISCA/OBCINE/sveti-tomaz.md) |
+| [Šalovci](73/110200000110268773.geojson) | 33 | [6](../NASELJA/OBCINE/salovci.md) | [3](../SOLSKI_OKOLISI/OBCINE/salovci.md) |  |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/salovci.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/salovci.md) | [6](../LOKALNA_VOLISCA/OBCINE/salovci.md) |
+| [Šempeter-Vrtojba](62/110200000214279262.geojson) | 183 | [2](../NASELJA/OBCINE/sempeter-vrtojba.md) |  | [41](../ULICE/OBCINE/sempeter-vrtojba.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sempeter-vrtojba.md) | [6](../LOKALNA_VOLISCA/OBCINE/sempeter-vrtojba.md) |
+| [Šenčur](18/110200000110274318.geojson) | 117 | [12](../NASELJA/OBCINE/sencur.md) | [4](../SOLSKI_OKOLISI/OBCINE/sencur.md) | [38](../ULICE/OBCINE/sencur.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/sencur.md) | [3](../VASKE_SKUPNOSTI/OBCINE/sencur.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sencur.md) | [11](../LOKALNA_VOLISCA/OBCINE/sencur.md) |
+| [Šentilj](09/110200000110274409.geojson) | 118 | [22](../NASELJA/OBCINE/sentilj.md) | [4](../SOLSKI_OKOLISI/OBCINE/sentilj.md) | [67](../ULICE/OBCINE/sentilj.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/sentilj.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sentilj.md) | [10](../LOKALNA_VOLISCA/OBCINE/sentilj.md) |
+| [Šentjernej](81/110200000110274581.geojson) | 119 | [58](../NASELJA/OBCINE/sentjernej.md) | [2](../SOLSKI_OKOLISI/OBCINE/sentjernej.md) | [19](../ULICE/OBCINE/sentjernej.md) |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/sentjernej.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sentjernej.md) | [16](../LOKALNA_VOLISCA/OBCINE/sentjernej.md) |
+| [Šentjur](64/110200000110274664.geojson) | 120 | [108](../NASELJA/OBCINE/sentjur.md) | [10](../SOLSKI_OKOLISI/OBCINE/sentjur.md) | [66](../ULICE/OBCINE/sentjur.md) |  | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/sentjur.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/sentjur.md) | [32](../LOKALNA_VOLISCA/OBCINE/sentjur.md) |
+| [Šentrupert](08/110200000240635008.geojson) | 211 | [25](../NASELJA/OBCINE/sentrupert.md) | [1](../SOLSKI_OKOLISI/OBCINE/sentrupert.md) |  |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/sentrupert.md) | [4](../LOKALNA_VOLISCA/OBCINE/sentrupert.md) |
+| [Škocjan](48/110200000110274748.geojson) | 121 | [39](../NASELJA/OBCINE/skocjan.md) | [2](../SOLSKI_OKOLISI/OBCINE/skocjan.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/skocjan.md) | [7](../LOKALNA_VOLISCA/OBCINE/skocjan.md) |
+| [Škofja Loka](21/110200000110274821.geojson) | 122 | [62](../NASELJA/OBCINE/skofja-loka.md) | [7](../SOLSKI_OKOLISI/OBCINE/skofja-loka.md) | [31](../ULICE/OBCINE/skofja-loka.md) |  | [11](../KRAJEVNE_SKUPNOSTI/OBCINE/skofja-loka.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/skofja-loka.md) | [26](../LOKALNA_VOLISCA/OBCINE/skofja-loka.md) |
+| [Škofljica](42/110200000110275042.geojson) | 123 | [18](../NASELJA/OBCINE/skofljica.md) | [3](../SOLSKI_OKOLISI/OBCINE/skofljica.md) | [83](../ULICE/OBCINE/skofljica.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/skofljica.md) | [1](../VASKE_SKUPNOSTI/OBCINE/skofljica.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/skofljica.md) | [10](../LOKALNA_VOLISCA/OBCINE/skofljica.md) |
+| [Šmarje pri Jelšah](25/110200000110275125.geojson) | 124 | [77](../NASELJA/OBCINE/smarje-pri-jelsah.md) | [7](../SOLSKI_OKOLISI/OBCINE/smarje-pri-jelsah.md) | [34](../ULICE/OBCINE/smarje-pri-jelsah.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/smarje-pri-jelsah.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/smarje-pri-jelsah.md) | [18](../LOKALNA_VOLISCA/OBCINE/smarje-pri-jelsah.md) |
+| [Šmarješke Toplice](31/110200000214336831.geojson) | 206 | [24](../NASELJA/OBCINE/smarjeske-toplice.md) | [1](../SOLSKI_OKOLISI/OBCINE/smarjeske-toplice.md) |  |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/smarjeske-toplice.md) | [5](../LOKALNA_VOLISCA/OBCINE/smarjeske-toplice.md) |
+| [Šmartno ob Paki](98/110200000110275398.geojson) | 125 | [10](../NASELJA/OBCINE/smartno-ob-paki.md) | [1](../SOLSKI_OKOLISI/OBCINE/smartno-ob-paki.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/smartno-ob-paki.md) | [5](../LOKALNA_VOLISCA/OBCINE/smartno-ob-paki.md) |
+| [Šmartno pri Litiji](47/110200000214282647.geojson) | 194 | [54](../NASELJA/OBCINE/smartno-pri-litiji.md) |  | [19](../ULICE/OBCINE/smartno-pri-litiji.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/smartno-pri-litiji.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/smartno-pri-litiji.md) | [12](../LOKALNA_VOLISCA/OBCINE/smartno-pri-litiji.md) |
+| [Šoštanj](71/110200000110275471.geojson) | 126 | [11](../NASELJA/OBCINE/sostanj.md) | [4](../SOLSKI_OKOLISI/OBCINE/sostanj.md) | [26](../ULICE/OBCINE/sostanj.md) |  | [9](../KRAJEVNE_SKUPNOSTI/OBCINE/sostanj.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/sostanj.md) | [12](../LOKALNA_VOLISCA/OBCINE/sostanj.md) |
+| [Štore](54/110200000110275554.geojson) | 127 | [12](../NASELJA/OBCINE/store.md) | [2](../SOLSKI_OKOLISI/OBCINE/store.md) | [17](../ULICE/OBCINE/store.md) |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/store.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/store.md) | [8](../LOKALNA_VOLISCA/OBCINE/store.md) |
+| [Tabor](46/110200000214279346.geojson) | 184 | [7](../NASELJA/OBCINE/tabor.md) |  |  |  |  |  | [8](../LOKALNE_VOLILNE_ENOTE/OBCINE/tabor.md) | [3](../LOKALNA_VOLISCA/OBCINE/tabor.md) |
+| [Tišina](32/110200000110266132.geojson) | 10 | [12](../NASELJA/OBCINE/tisina.md) | [2](../SOLSKI_OKOLISI/OBCINE/tisina.md) | [7](../ULICE/OBCINE/tisina.md) |  | [2](../KRAJEVNE_SKUPNOSTI/OBCINE/tisina.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/tisina.md) | [12](../LOKALNA_VOLISCA/OBCINE/tisina.md) |
+| [Tolmin](38/110200000110275638.geojson) | 128 | [72](../NASELJA/OBCINE/tolmin.md) | [9](../SOLSKI_OKOLISI/OBCINE/tolmin.md) | [44](../ULICE/OBCINE/tolmin.md) |  | [23](../KRAJEVNE_SKUPNOSTI/OBCINE/tolmin.md) |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/tolmin.md) | [43](../LOKALNA_VOLISCA/OBCINE/tolmin.md) |
+| [Trbovlje](11/110200000110275711.geojson) | 129 | [18](../NASELJA/OBCINE/trbovlje.md) | [5](../SOLSKI_OKOLISI/OBCINE/trbovlje.md) | [41](../ULICE/OBCINE/trbovlje.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/trbovlje.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/trbovlje.md) | [22](../LOKALNA_VOLISCA/OBCINE/trbovlje.md) |
+| [Trebnje](02/110200000110275802.geojson) | 130 | [133](../NASELJA/OBCINE/trebnje.md) | [4](../SOLSKI_OKOLISI/OBCINE/trebnje.md) | [50](../ULICE/OBCINE/trebnje.md) |  | [12](../KRAJEVNE_SKUPNOSTI/OBCINE/trebnje.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/trebnje.md) | [23](../LOKALNA_VOLISCA/OBCINE/trebnje.md) |
+| [Trnovska vas](29/110200000214279429.geojson) | 185 | [7](../NASELJA/OBCINE/trnovska-vas.md) |  |  |  |  | [7](../VASKE_SKUPNOSTI/OBCINE/trnovska-vas.md) | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/trnovska-vas.md) | [7](../LOKALNA_VOLISCA/OBCINE/trnovska-vas.md) |
+| [Trzin](92/110200000214279692.geojson) | 186 | [1](../NASELJA/OBCINE/trzin.md) | [1](../SOLSKI_OKOLISI/OBCINE/trzin.md) | [43](../ULICE/OBCINE/trzin.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/trzin.md) | [3](../LOKALNA_VOLISCA/OBCINE/trzin.md) |
+| [Tržič](84/110200000110275984.geojson) | 131 | [35](../NASELJA/OBCINE/trzic.md) | [6](../SOLSKI_OKOLISI/OBCINE/trzic.md) | [69](../ULICE/OBCINE/trzic.md) |  | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/trzic.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/trzic.md) | [15](../LOKALNA_VOLISCA/OBCINE/trzic.md) |
+| [Turnišče](16/110200000110276016.geojson) | 132 | [4](../NASELJA/OBCINE/turnisce.md) | [1](../SOLSKI_OKOLISI/OBCINE/turnisce.md) | [27](../ULICE/OBCINE/turnisce.md) |  | [4](../KRAJEVNE_SKUPNOSTI/OBCINE/turnisce.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/turnisce.md) | [5](../LOKALNA_VOLISCA/OBCINE/turnisce.md) |
+| [Velenje](07/110200000110276107.geojson) | 133 | [25](../NASELJA/OBCINE/velenje.md) | [11](../SOLSKI_OKOLISI/OBCINE/velenje.md) | [107](../ULICE/OBCINE/velenje.md) | [3](../CETRTNE_SKUPNOSTI/OBCINE/velenje.md) | [16](../KRAJEVNE_SKUPNOSTI/OBCINE/velenje.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/velenje.md) | [32](../LOKALNA_VOLISCA/OBCINE/velenje.md) |
+| [Velika Polana](48/110200000214280948.geojson) | 187 | [3](../NASELJA/OBCINE/velika-polana.md) | [1](../SOLSKI_OKOLISI/OBCINE/velika-polana.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/velika-polana.md) | [3](../LOKALNA_VOLISCA/OBCINE/velika-polana.md) |
+| [Velike Lašče](89/110200000110276289.geojson) | 134 | [88](../NASELJA/OBCINE/velike-lasce.md) | [4](../SOLSKI_OKOLISI/OBCINE/velike-lasce.md) | [19](../ULICE/OBCINE/velike-lasce.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/velike-lasce.md) | [4](../LOKALNA_VOLISCA/OBCINE/velike-lasce.md) |
+| [Veržej](75/110200000214279775.geojson) | 188 | [3](../NASELJA/OBCINE/verzej.md) | [1](../SOLSKI_OKOLISI/OBCINE/verzej.md) | [20](../ULICE/OBCINE/verzej.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/verzej.md) | [4](../LOKALNA_VOLISCA/OBCINE/verzej.md) |
+| [Videm](38/110200000110280638.geojson) | 135 | [30](../NASELJA/OBCINE/videm.md) | [3](../SOLSKI_OKOLISI/OBCINE/videm.md) |  |  | [8](../KRAJEVNE_SKUPNOSTI/OBCINE/videm.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/videm.md) | [13](../LOKALNA_VOLISCA/OBCINE/videm.md) |
+| [Vipava](62/110200000110276362.geojson) | 136 | [20](../NASELJA/OBCINE/vipava.md) | [5](../SOLSKI_OKOLISI/OBCINE/vipava.md) | [25](../ULICE/OBCINE/vipava.md) |  | [11](../KRAJEVNE_SKUPNOSTI/OBCINE/vipava.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/vipava.md) | [13](../LOKALNA_VOLISCA/OBCINE/vipava.md) |
+| [Vitanje](11/110200000110280711.geojson) | 137 | [8](../NASELJA/OBCINE/vitanje.md) | [1](../SOLSKI_OKOLISI/OBCINE/vitanje.md) | [13](../ULICE/OBCINE/vitanje.md) |  |  | [8](../VASKE_SKUPNOSTI/OBCINE/vitanje.md) | [8](../LOKALNE_VOLILNE_ENOTE/OBCINE/vitanje.md) | [8](../LOKALNA_VOLISCA/OBCINE/vitanje.md) |
+| [Vodice](46/110200000110276446.geojson) | 138 | [16](../NASELJA/OBCINE/vodice.md) | [2](../SOLSKI_OKOLISI/OBCINE/vodice.md) | [25](../ULICE/OBCINE/vodice.md) |  |  |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/vodice.md) | [7](../LOKALNA_VOLISCA/OBCINE/vodice.md) |
+| [Vojnik](02/110200000110280802.geojson) | 139 | [56](../NASELJA/OBCINE/vojnik.md) | [6](../SOLSKI_OKOLISI/OBCINE/vojnik.md) | [31](../ULICE/OBCINE/vojnik.md) |  | [3](../KRAJEVNE_SKUPNOSTI/OBCINE/vojnik.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/vojnik.md) | [11](../LOKALNA_VOLISCA/OBCINE/vojnik.md) |
+| [Vransko](86/110200000214281086.geojson) | 189 | [16](../NASELJA/OBCINE/vransko.md) | [2](../SOLSKI_OKOLISI/OBCINE/vransko.md) |  |  |  |  | [5](../LOKALNE_VOLILNE_ENOTE/OBCINE/vransko.md) | [7](../LOKALNA_VOLISCA/OBCINE/vransko.md) |
+| [Vrhnika](29/110200000110276529.geojson) | 140 | [25](../NASELJA/OBCINE/vrhnika.md) | [5](../SOLSKI_OKOLISI/OBCINE/vrhnika.md) | [89](../ULICE/OBCINE/vrhnika.md) |  | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/vrhnika.md) |  | [2](../LOKALNE_VOLILNE_ENOTE/OBCINE/vrhnika.md) | [21](../LOKALNA_VOLISCA/OBCINE/vrhnika.md) |
+| [Vuzenica](84/110200000110280984.geojson) | 141 | [5](../NASELJA/OBCINE/vuzenica.md) | [2](../SOLSKI_OKOLISI/OBCINE/vuzenica.md) | [12](../ULICE/OBCINE/vuzenica.md) |  |  |  | [4](../LOKALNE_VOLILNE_ENOTE/OBCINE/vuzenica.md) | [7](../LOKALNA_VOLISCA/OBCINE/vuzenica.md) |
+| [Zagorje ob Savi](92/110200000110276792.geojson) | 142 | [78](../NASELJA/OBCINE/zagorje-ob-savi.md) | [8](../SOLSKI_OKOLISI/OBCINE/zagorje-ob-savi.md) | [59](../ULICE/OBCINE/zagorje-ob-savi.md) |  | [13](../KRAJEVNE_SKUPNOSTI/OBCINE/zagorje-ob-savi.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zagorje-ob-savi.md) | [30](../LOKALNA_VOLISCA/OBCINE/zagorje-ob-savi.md) |
+| [Zavrč](16/110200000110281016.geojson) | 143 | [9](../NASELJA/OBCINE/zavrc.md) |  |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zavrc.md) | [4](../LOKALNA_VOLISCA/OBCINE/zavrc.md) |
+| [Zreče](75/110200000110276875.geojson) | 144 | [27](../NASELJA/OBCINE/zrece.md) | [3](../SOLSKI_OKOLISI/OBCINE/zrece.md) | [41](../ULICE/OBCINE/zrece.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/zrece.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zrece.md) | [10](../LOKALNA_VOLISCA/OBCINE/zrece.md) |
+| [Žalec](43/110200000214281243.geojson) | 190 | [39](../NASELJA/OBCINE/zalec.md) | [8](../SOLSKI_OKOLISI/OBCINE/zalec.md) | [85](../ULICE/OBCINE/zalec.md) |  | [10](../KRAJEVNE_SKUPNOSTI/OBCINE/zalec.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zalec.md) | [24](../LOKALNA_VOLISCA/OBCINE/zalec.md) |
+| [Železniki](89/110200000110281289.geojson) | 146 | [29](../NASELJA/OBCINE/zelezniki.md) | [5](../SOLSKI_OKOLISI/OBCINE/zelezniki.md) | [10](../ULICE/OBCINE/zelezniki.md) |  | [6](../KRAJEVNE_SKUPNOSTI/OBCINE/zelezniki.md) |  | [3](../LOKALNE_VOLILNE_ENOTE/OBCINE/zelezniki.md) | [16](../LOKALNA_VOLISCA/OBCINE/zelezniki.md) |
+| [Žetale](58/110200000214279858.geojson) | 191 | [5](../NASELJA/OBCINE/zetale.md) | [1](../SOLSKI_OKOLISI/OBCINE/zetale.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zetale.md) | [5](../LOKALNA_VOLISCA/OBCINE/zetale.md) |
+| [Žiri](58/110200000110276958.geojson) | 147 | [18](../NASELJA/OBCINE/ziri.md) | [1](../SOLSKI_OKOLISI/OBCINE/ziri.md) | [47](../ULICE/OBCINE/ziri.md) |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/ziri.md) | [7](../LOKALNA_VOLISCA/OBCINE/ziri.md) |
+| [Žirovnica](69/110200000214281169.geojson) | 192 | [10](../NASELJA/OBCINE/zirovnica.md) | [1](../SOLSKI_OKOLISI/OBCINE/zirovnica.md) |  |  |  |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zirovnica.md) | [6](../LOKALNA_VOLISCA/OBCINE/zirovnica.md) |
+| [Žužemberk](32/110200000214279932.geojson) | 193 | [51](../NASELJA/OBCINE/zuzemberk.md) | [5](../SOLSKI_OKOLISI/OBCINE/zuzemberk.md) | [11](../ULICE/OBCINE/zuzemberk.md) |  | [1](../KRAJEVNE_SKUPNOSTI/OBCINE/zuzemberk.md) |  | [1](../LOKALNE_VOLILNE_ENOTE/OBCINE/zuzemberk.md) | [11](../LOKALNA_VOLISCA/OBCINE/zuzemberk.md) |

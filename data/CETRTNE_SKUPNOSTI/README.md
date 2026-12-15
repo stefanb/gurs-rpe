@@ -13,6 +13,12 @@ by name. A name is a link to the GeoJSON file of the unit.
   [CETRTNE\_SKUPNOSTI.csv](../CETRTNE_SKUPNOSTI.csv)
 - Vsi sloji / All the layers: [README.md](../../README.md)
 
+## Občine / Municipalities
+
+[Celje](OBCINE/celje.md) (10) · [Krško](OBCINE/krsko.md) (2) · [Litija](OBCINE/litija.md) (1) · [Ljubljana](OBCINE/ljubljana.md) (17) · [Maribor](OBCINE/maribor.md) (11) · [Metlika](OBCINE/metlika.md) (1) · [Murska Sobota](OBCINE/murska-sobota.md) (5) · [Ptuj](OBCINE/ptuj.md) (8) · [Ravne na Koroškem](OBCINE/ravne-na-koroskem.md) (4) · [Slovenj Gradec](OBCINE/slovenj-gradec.md) (5) · [Velenje](OBCINE/velenje.md) (3)
+
+## Po nazivu / By name
+
 | Naziv / Name | Šifra / Code | [Občine / Municipalities](../OBCINE/README.md) |
 |---|---|---|
 | [Brezje-Dogoše-Zrkovci](57/110700000165310657.geojson) | 303 | Maribor |
