@@ -130,7 +130,20 @@ function downloadStaticFile() {
 #   KN/Struktura_naslovi_HS.xlsx  the fields of the addresses, which NASLOVI_HS.csv is cut from
 #   DRZ_MEJA/Drzavna_meja_obrazlozitev_zarisa_meje.docx  how the national border was drawn
 #   Preberi_me.docx               the general terms of use
+#
+# They come from another host than the data, and it turns requests away at times (429 to a
+# runner of GitHub's). A document is not worth losing the update of the data for: one that
+# cannot be had after a few tries keeps its copy in git as it is, and the run goes on with a
+# warning.
 DocsOrigin="https://www.e-prostor.gov.si/fileadmin/struktura"
+
+# a problem that does not stop the run; GitHub Actions shows it with the run
+function warn() {
+	echo "Warning: $*" >&2
+	if [ -n "${GITHUB_ACTIONS:-}" ]; then
+		echo "::warning::$*"
+	fi
+}
 
 # pass the document's path below DocsOrigin
 function downloadDoc() {
@@ -138,19 +151,21 @@ function downloadDoc() {
 	name=$(basename "$1")
 	mkdir -p "${DownloadDest}" "${DocsDest}"
 	echo "Downloading ${DocsDest}${name}..."
-	jgpCurl "${DocsOrigin}/$1" \
+	# --retry: again after a timeout, a 429 or a 5xx, at most a minute and a half in all
+	if ! jgpCurl "${DocsOrigin}/$1" \
 		--compressed \
 		--output "${DownloadDest}${name}" \
 		--fail \
-		--progress-bar || {
-		echo "Failed to download ${name}" >&2
-		exit 1
-	}
+		--retry 4 --retry-delay 15 --retry-max-time 90 \
+		--progress-bar; then
+		warn "${name}: download failed, the copy in ${DocsDest} stays as it is"
+		return 0
+	fi
 	# all of them are zip containers: an error page served in their place must not get into git
-	unzip -tq "${DownloadDest}${name}" >/dev/null || {
-		echo "${name}: what was downloaded is not a document" >&2
-		exit 1
-	}
+	if ! unzip -tq "${DownloadDest}${name}" >/dev/null; then
+		warn "${name}: what was downloaded is not a document, the copy in ${DocsDest} stays as it is"
+		return 0
+	fi
 	cp "${DownloadDest}${name}" "${DocsDest}${name}"
 }
 
