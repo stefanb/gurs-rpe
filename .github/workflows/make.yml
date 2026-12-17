@@ -16,6 +16,10 @@ on:
     - cron:  '0 7 * * 0'
   workflow_dispatch:
 
+# All that the workflow needs: checkout, and the push of the data
+permissions:
+  contents: write
+
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   # This workflow contains a single job called "build"
