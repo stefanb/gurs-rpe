@@ -91,13 +91,16 @@ jobs:
         git diff --stat
         git diff data/STATISTICNE_REGIJE.csv
 
-    # Git commit + push, see https://github.com/github-actions-x/commit
+    # Pushes with the token that actions/checkout sets up for git. Such a push
+    # does not start another run.
     - name: Publish changes to git
       if: github.ref == 'refs/heads/master'
-      uses: github-actions-x/commit@v2.9
-      with:
-        github-token: ${{ secrets.GITHUB_TOKEN }}
-        push-branch: 'master'
-        commit-message: 'Data update 🤖'
-        files: data/ docs/
-        name: GURS RPE update bot
+      run: |
+        git add -A -- data/ docs/
+        if git diff --cached --quiet; then
+          echo 'no git changes, nothing to publish'
+          exit 0
+        fi
+        git -c user.name='GURS RPE update bot' -c user.email='' commit --quiet -m 'Data update 🤖'
+        git show --shortstat --format='%h %an: %s'
+        git push origin HEAD:master
