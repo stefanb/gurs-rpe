@@ -71,7 +71,7 @@
 | [Podbrezje, Kulturni dom, Podbrezje 147, Naklo](99/111600000164910399.geojson) | 3 | Naklo |
 | [PODGORJE - GASILSKI DOM, Podgorje 9b](66/111600000164813866.geojson) | 5 | Apače |
 | [Podgrad 38 - Gasilski dom](68/111600000164922568.geojson) | 33 | Novo mesto |
-| [Podgradje-gasilski dom, Podgradje 17](97/111600000164879297.geojson) | 20 | Ljutomer |
+| [Podgradje-gasilski dom, Podgradje 17](34/111600000243638334.geojson) | 20 | Ljutomer |
 | [Podgrajšek Jože, Zlakova 12, Zreče](81/111600000165829481.geojson) | 6 | Zreče |
 | [Podhosta - Prosvetni dom](42/111600000164922642.geojson) | 4 | Dolenjske Toplice |
 | [Podjetje MEGATERM, Kromberk, Cesta 25. junija 1 g](89/111600000197798589.geojson) | 19 | Nova Gorica |

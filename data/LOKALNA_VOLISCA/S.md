@@ -171,7 +171,7 @@
 | [STREHOVCI, vaško-gasilski dom, Strehovci 29](28/111600000164868928.geojson) | 2 | Dobrovnik |
 | [Strelišče večnamenske dvorane, Trnovska vas 38](57/111600000210105457.geojson) | 6 | Trnovska vas |
 | [Strelski dom, Mala Breza 37c](77/111600000169146577.geojson) | 10 | Laško |
-| [Stročja vas-Osnovna šola, Stročja vas 101](29/111600000164878729.geojson) | 18 | Ljutomer |
+| [Stročja vas-Osnovna šola, Stročja vas 101](26/111600000243638326.geojson) | 18 | Ljutomer |
 | [STRUKOVCI - gasilski dom, Strukovci 26b](81/111600000164943481.geojson) | 19 | Puconci |
 | [Struževo, Dom krajevne skupnosti, Struževo 14j](64/111600000164849464.geojson) | 19 | Kranj |
 | [Suhi vrh, vaško-gasilski dom. Suhi vrh 35](22/111600000164904822.geojson) | 26 | Moravske Toplice |

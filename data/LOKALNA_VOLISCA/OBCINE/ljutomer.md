@@ -15,13 +15,13 @@
 | [Moravci v Slov. Goricah - Bioterme M. Nedelja](../74/111600000243636874.geojson) | 14 |
 | [Mota-gasilski dom, Mota 16b](../52/111600000164874652.geojson) | 4 |
 | [Noršinci-gasilski dom, Noršinci pri Ljutomeru 8](../17/111600000193484317.geojson) | 11 |
-| [Podgradje-gasilski dom, Podgradje 17](../97/111600000164879297.geojson) | 20 |
+| [Podgradje-gasilski dom, Podgradje 17](../34/111600000243638334.geojson) | 20 |
 | [Precetinci - gasilski dom, Precetinci 37a](../11/111600000164877911.geojson) | 16 |
 | [Pristava-gasilski dom, Pristava 30d](../92/111600000164878992.geojson) | 19 |
 | [Radomerje-gasilski dom, Radomerje 2](../01/111600000164879701.geojson) | 21 |
 | [Radoslavci-gasilski dom, Radoslavci 15c](../38/111600000164877838.geojson) | 15 |
 | [Sp. Kamenščak-gasilski dom, Sp.Kamenščak 35f](../08/111600000164876608.geojson) | 12 |
 | [Stara cesta-gasilski dom Mekotnjak, Mekotnjak 29](../46/111600000164878646.geojson) | 17 |
-| [Stročja vas-Osnovna šola, Stročja vas 101](../29/111600000164878729.geojson) | 18 |
+| [Stročja vas-Osnovna šola, Stročja vas 101](../26/111600000243638326.geojson) | 18 |
 | [Šalinci-gasilski dom, Šalinci 29](../00/111600000164874900.geojson) | 6 |
 | [Vogričevci-gasilski dom, Vogričevci 13a](../23/111600000164874223.geojson) | 2 |
